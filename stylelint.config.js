@@ -2,9 +2,15 @@
  * Heliograph token guard.
  *
  * Component CSS must use semantic tokens (see CLAUDE.md "Tokens over primitives").
- * This config fails on raw colours, primitive colour tokens and raw type, radius,
- * spacing values in components/**. Raw shadow colours are caught by the rgb()/hex rules. Token files (tokens/*.css) are where
- * raw values belong, so they are not linted here.
+ * This config fails on raw colours, primitive tokens and raw type, radius and
+ * spacing values in components/**. Token files (tokens/*.css) are where raw
+ * values belong, so they are not linted here.
+ *
+ * Shorthands (background, border, outline, box-shadow) mix tokens with raw
+ * widths and keywords, e.g. `1px solid var(--divider-on-light)`, so they are not
+ * forced to be a single token. Any raw colour inside them still fails through
+ * color-no-hex, color-named and function-disallowed-list, which apply to every
+ * property.
  */
 const KEYWORDS = [
   "inherit", "initial", "50%", "unset", "revert", "currentColor", "currentcolor",
@@ -15,8 +21,11 @@ module.exports = {
   plugins: ["stylelint-declaration-strict-value"],
   ignoreFiles: ["node_modules/**", "tokens/**"],
   rules: {
-    // No raw hex anywhere in component CSS.
+    // No raw hex anywhere in component CSS, including inside shorthands.
     "color-no-hex": true,
+    // No named colours (red, white…) anywhere, including inside border/outline/background shorthands.
+    // Mask gradients use black/white as alpha stops, not visible colour, so masks are exempt.
+    "color-named": ["never", { ignoreProperties: ["/^mask/", "/^-webkit-mask/"] }],
     // No raw rgb()/hsl() colours; colours come from tokens.
     "function-disallowed-list": ["rgb", "rgba", "hsl", "hsla"],
     // No primitive tokens in components: use the semantic layer instead.
