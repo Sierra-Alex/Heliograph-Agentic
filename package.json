@@ -1,0 +1,32 @@
+{
+  "name": "heliograph",
+  "version": "1.0.0",
+  "description": "",
+  "main": "_ds_bundle.js",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "stylelint": "^17.16.0",
+    "stylelint-declaration-strict-value": "^1.13.0"
+  },
+  "scripts": {
+    "lint": "npm run lint:css",
+    "lint:css": "stylelint \"components/**/*.css\"",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sierra-Alex/Heliograph-Agentic.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sierra-Alex/Heliograph-Agentic/issues"
+  },
+  "homepage": "https://github.com/Sierra-Alex/Heliograph-Agentic#readme",
+  "lint-staged": {
+    "components/**/*.css": "stylelint"
+  }
+}
