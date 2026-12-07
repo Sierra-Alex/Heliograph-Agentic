@@ -1,5 +1,5 @@
 import React from "react";
-import { Button } from "../core/Button.jsx";
+import { ButtonLockup } from "../patterns/ButtonLockup.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 export function LimitedTopNav({desktopSize="login-primary-secondary",viewport="desktop-plus",logoSrc="assets/logos/main-logo-gray-10.svg",primaryLabel="Click Me",secondaryLabel="Click Me",className,...props}){
   const showLogin=desktopSize==="login-primary-secondary";
@@ -11,10 +11,7 @@ export function LimitedTopNav({desktopSize="login-primary-secondary",viewport="d
     </div>
     {showPrimary&&<div className="ltn__right">
       {showLogin&&<button className="ltn__login">Login</button>}
-      <div className="ltn__actions">
-        <Button variant="primary" size="sm">{primaryLabel}</Button>
-        {showSecondary&&<Button variant="secondary" size="sm">{secondaryLabel}</Button>}
-      </div>
+      <ButtonLockup className="ltn__actions" size="sm" includeSecondary={showSecondary} primaryLabel={primaryLabel} secondaryLabel={secondaryLabel}/>
     </div>}
   </nav>);
 }

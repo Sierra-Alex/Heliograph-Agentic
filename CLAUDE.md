@@ -144,8 +144,8 @@ Components are organised into:
 - **`components/navigation/`** — Tabs, MenuItem, DropdownMenu, ContextMenu, Breadcrumb, Pagination, FooterLink
 - **`components/feedback/`** — Tooltip, InlineBanner, Toast, LinearProgressBar, SteppedProgressBar
 - **`components/data/`** — Table (with TableHeaderCell, TableRow, TableCell), FeatureTableRow
-- **`components/patterns/`** — CoreTypeLockups, HorizontalCoreType, AddedContent, LgResourceCards, MdResourceCards, SmResourceCard, MdProductCards, LogoCarousel, FAQ, ButtonLockup, Stat, ImageRatio, ContentCard, FormLockup, CarouselStep, LayoutGrid, CustomerLogo, HeroImage, BulletList, SmProductCard, AvatarGroup
-- **`components/sections/`** — FullTopNav, LimitedTopNav, Footer, SmHero, LgHero, MdProductCardLockup, ZLayout, LgProductSection, SmContentCardLockup, FAQs, Quotes, StatLockup, VideoLockup, LgContentCallout, LgProductCard
+- **`components/patterns/`** — CoreTypeLockups, HorizontalCoreType, AddedContent, LgResourceCards, MdResourceCards, SmResourceCard, MdProductCards, LogoCarousel, FAQ, ButtonLockup, Stat, ImageRatio, ContentCard, FormLockup, CarouselStep, LayoutGrid, CustomerLogo, HeroImage, BulletList, SmProductCard, AvatarGroup, FormCard (with FormField, FormRow, FormChoice, FormSwitchRow), CreateAccountForm, BillingDetailsForm, InviteTeammateForm, MultiStepForm, PricingCard, FeatureItem
+- **`components/sections/`** — FullTopNav, LimitedTopNav, Footer, SmHero, LgHero, MdProductCardLockup, ZLayout, LgProductSection, SmContentCardLockup, FAQs, Quotes, StatLockup, VideoLockup, LgContentCallout, LgProductCard, NewsletterSignup, FeatureGrid, FeatureRows
 
 ### Update checklist
 

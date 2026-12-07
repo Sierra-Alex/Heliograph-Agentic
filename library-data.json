@@ -913,7 +913,7 @@
           "name": "heading",
           "required": false,
           "type": "\"H1\" | \"H2\" | \"H3\" | \"H4\" | \"H5\" | \"H6\"",
-          "doc": "Visual heading size — selects the type scale.",
+          "doc": "Visual heading size \u2014 selects the type scale.",
           "def": "\"H1\""
         },
         {
@@ -1035,7 +1035,7 @@
           "name": "heading",
           "required": false,
           "type": "\"H1\" | \"H2\" | \"H3\" | \"H4\" | \"H5\" | \"H6\"",
-          "doc": "Visual heading size — selects the type scale.",
+          "doc": "Visual heading size \u2014 selects the type scale.",
           "def": "\"H1\""
         },
         {
@@ -1692,7 +1692,7 @@
       "name": "LogoCarousel",
       "group": "Patterns",
       "dir": "patterns",
-      "summary": "Customer logo strip; 36s linear loop, masked at both edges. Logo slots are 112x27 placeholders \u2014 swap in real customer marks when licensed.",
+      "summary": "Infinite-scrolling customer logo strip with edge mask.",
       "desc": "Infinite-scrolling customer logo strip with edge mask.",
       "extends": null,
       "props": [
@@ -1700,22 +1700,36 @@
           "name": "includeHeadline",
           "required": false,
           "type": "boolean",
-          "doc": null,
+          "doc": "",
           "def": "true"
         },
         {
           "name": "headline",
           "required": false,
           "type": "string",
-          "doc": null,
+          "doc": "",
+          "def": null
+        },
+        {
+          "name": "color",
+          "required": false,
+          "type": "\"light\" | \"default\" | \"muted\"",
+          "doc": "Neutral page surface. Omit to stay transparent on the parent (e.g. inside LgHero).",
           "def": null
         },
         {
           "name": "onDark",
           "required": false,
           "type": "boolean",
-          "doc": null,
+          "doc": "Dark surface in the chosen hue.",
           "def": "false"
+        },
+        {
+          "name": "hue",
+          "required": false,
+          "type": "\"purple\" | \"pool\" | \"mint\" | \"lava\" | \"mustard\" | \"grass\"",
+          "doc": "Dark surface and headline hue.",
+          "def": "\"purple\""
         },
         {
           "name": "size",
@@ -1735,25 +1749,32 @@
           "name": "logoCount",
           "required": false,
           "type": "number",
-          "doc": null,
+          "doc": "Number of placeholder slots when `logos` is not set.",
           "def": "11"
+        },
+        {
+          "name": "logos",
+          "required": false,
+          "type": "{ src: string",
+          "doc": "Customer logos to scroll. Single-colour SVGs; painted in the surface's logo colour. Overrides `logoCount`.",
+          "def": null
+        },
+        {
+          "name": "alt",
+          "required": true,
+          "type": "string }[]",
+          "doc": "",
+          "def": null
         },
         {
           "name": "className",
           "required": false,
           "type": "string",
-          "doc": null,
-          "def": null
-        },
-        {
-          "name": "logos",
-          "required": false,
-          "type": "{ src: string; alt: string }[]",
-          "doc": "Customer logos to scroll. Single-colour SVGs; painted in the surface's logo colour (gray-10 on light). Overrides logoCount.",
+          "doc": "",
           "def": null
         }
       ],
-      "example": "<LogoCarousel headline=\"Trusted by 29,000+ paying customers\" />",
+      "example": "<LogoCarousel headline=\"Trusted by 29,000+ paying customers\" />\n<LogoCarousel color=\"muted\" stackSizing=\"sm\" />\n<LogoCarousel onDark hue=\"pool\" size=\"tight\" />",
       "notes": "",
       "files": [
         "components/patterns/LogoCarousel.jsx",
@@ -3839,6 +3860,580 @@
       ]
     },
     {
+      "name": "FormCard",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Shared shell for the form patterns: white 16px card inside 8px border spacing.",
+      "desc": "Shared shell for the form patterns: white 16px card inside 8px border spacing.",
+      "extends": "React.FormHTMLAttributes<HTMLFormElement>",
+      "props": [
+        {
+          "name": "variant",
+          "required": false,
+          "type": "\"card\" | \"modal\"",
+          "doc": "card = stacked intro, fields and actions. modal = header with close, dividers, footer.",
+          "def": "\"card\""
+        },
+        {
+          "name": "framed",
+          "required": false,
+          "type": "boolean",
+          "doc": "Translucent glass border with a purple glow, for hero gradients.",
+          "def": "false"
+        },
+        {
+          "name": "size",
+          "required": false,
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "doc": "Max width: sm 458px, md 498px, lg 738px (outer frame included).",
+          "def": "\"md\""
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "H6 title.",
+          "def": null
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B4 description under the title.",
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "HTML tag for the title; follows page order, not visual size.",
+          "def": "\"h2\""
+        },
+        {
+          "name": "header",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Content above the intro (card variant), e.g. a progress block.",
+          "def": null
+        },
+        {
+          "name": "actions",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Buttons row.",
+          "def": null
+        },
+        {
+          "name": "actionsDivider",
+          "required": false,
+          "type": "boolean",
+          "doc": "Rule above the actions (card variant).",
+          "def": "false"
+        },
+        {
+          "name": "onClose",
+          "required": false,
+          "type": "() => void",
+          "doc": "Modal variant: shows the close button and calls this when clicked.",
+          "def": null
+        },
+        {
+          "name": "closeLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Close\""
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "phone tightens padding and stacks FormRow.",
+          "def": "\"desktop-plus\""
+        },
+        {
+          "name": "children",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": null
+        }
+      ],
+      "example": "<FormCard headline=\"Request access\" subhead=\"Tell us about your team.\" actions={<Button type=\"submit\">Request Access</Button>}>\n  <FormField label=\"Work email\" hint=\"Use your company address.\"><TextInput type=\"email\"/></FormField>\n  <FormRow>\n    <FormField label=\"City\"><TextInput/></FormField>\n    <FormField label=\"Postal code\"><TextInput/></FormField>\n  </FormRow>\n  <FormField label=\"Company size\" group><SegmentedController options={[\"1\u201350\",\"51\u2013500\",\"501+\"]}/></FormField>\n  <FormChoice control={<Checkbox/>}>Send me product updates</FormChoice>\n</FormCard>",
+      "notes": "",
+      "files": [
+        "components/patterns/FormCard.jsx",
+        "components/patterns/FormCard.css",
+        "components/patterns/FormCard.d.ts"
+      ]
+    },
+    {
+      "name": "CreateAccountForm",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Single-column sign-up form: name, work email, phone, company size, product-updates opt-in.",
+      "desc": "Single-column sign-up form: name, work email, phone, company size, product-updates opt-in.",
+      "extends": "React.FormHTMLAttributes<HTMLFormElement>",
+      "props": [
+        {
+          "name": "framed",
+          "required": false,
+          "type": "boolean",
+          "doc": "Glass frame with purple glow, for hero gradients.",
+          "def": "false"
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": "\"Create your account\""
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": "\"Tell us a little about you and your team.\""
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "",
+          "def": "\"h2\""
+        },
+        {
+          "name": "companySizes",
+          "required": false,
+          "type": "string[]",
+          "doc": "Company-size segments.",
+          "def": "[\"1\u201350\",\"51\u2013500\",\"501+\"]"
+        },
+        {
+          "name": "submitLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Create Account\""
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "",
+          "def": "\"desktop-plus\""
+        }
+      ],
+      "example": "<CreateAccountForm onSubmit={e => { e.preventDefault(); }} />\n<CreateAccountForm framed />",
+      "notes": "",
+      "files": [
+        "components/patterns/CreateAccountForm.jsx",
+        "components/patterns/CreateAccountForm.css",
+        "components/patterns/CreateAccountForm.d.ts"
+      ]
+    },
+    {
+      "name": "BillingDetailsForm",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Two-column billing form: name, email, phone, city, postal code, seats, invoice opt-in.",
+      "desc": "Two-column billing form: name, email, phone, city, postal code, seats, invoice opt-in.",
+      "extends": "React.FormHTMLAttributes<HTMLFormElement>",
+      "props": [
+        {
+          "name": "framed",
+          "required": false,
+          "type": "boolean",
+          "doc": "",
+          "def": "false"
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": "\"Billing details\""
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": "\"Used on invoices and receipts.\""
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "",
+          "def": "\"h2\""
+        },
+        {
+          "name": "defaultSeats",
+          "required": false,
+          "type": "number",
+          "doc": "Starting seat count.",
+          "def": "1"
+        },
+        {
+          "name": "submitLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Save Changes\""
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "phone stacks the two columns.",
+          "def": "\"desktop-plus\""
+        }
+      ],
+      "example": "<BillingDetailsForm />\n<BillingDetailsForm framed defaultSeats={12} />",
+      "notes": "",
+      "files": [
+        "components/patterns/BillingDetailsForm.jsx",
+        "components/patterns/BillingDetailsForm.css",
+        "components/patterns/BillingDetailsForm.d.ts"
+      ]
+    },
+    {
+      "name": "InviteTeammateForm",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Modal form for inviting a teammate: name, work email, phone, welcome-email opt-in.",
+      "desc": "Modal form for inviting a teammate: name, work email, phone, welcome-email opt-in.",
+      "extends": "React.FormHTMLAttributes<HTMLFormElement>",
+      "props": [
+        {
+          "name": "framed",
+          "required": false,
+          "type": "boolean",
+          "doc": "",
+          "def": "false"
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": "\"Invite a teammate\""
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "",
+          "def": "\"They get an email with a link to join this workspace.\""
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "",
+          "def": "\"h2\""
+        },
+        {
+          "name": "submitLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Invite\""
+        },
+        {
+          "name": "onClose",
+          "required": false,
+          "type": "() => void",
+          "doc": "Shows the close button in the header.",
+          "def": null
+        },
+        {
+          "name": "closeLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Close\""
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "",
+          "def": "\"desktop-plus\""
+        }
+      ],
+      "example": "<InviteTeammateForm onClose={() => setOpen(false)} />",
+      "notes": "",
+      "files": [
+        "components/patterns/InviteTeammateForm.jsx",
+        "components/patterns/InviteTeammateForm.css",
+        "components/patterns/InviteTeammateForm.d.ts"
+      ]
+    },
+    {
+      "name": "MultiStepForm",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Four-step onboarding wizard: details, workspace, preferences, review.",
+      "desc": "Four-step onboarding wizard: details, workspace, preferences, review.",
+      "extends": "Omit<React.FormHTMLAttributes<HTMLFormElement>,\"onSubmit\">",
+      "props": [
+        {
+          "name": "framed",
+          "required": false,
+          "type": "boolean",
+          "doc": "",
+          "def": "false"
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "",
+          "def": "\"h2\""
+        },
+        {
+          "name": "step",
+          "required": false,
+          "type": "number",
+          "doc": "Controlled step, 0 to 3.",
+          "def": null
+        },
+        {
+          "name": "defaultStep",
+          "required": false,
+          "type": "number",
+          "doc": "Starting step when uncontrolled.",
+          "def": "0"
+        },
+        {
+          "name": "onStepChange",
+          "required": false,
+          "type": "(step: number) => void",
+          "doc": "",
+          "def": null
+        },
+        {
+          "name": "defaultValues",
+          "required": false,
+          "type": "Partial<MultiStepFormValues>",
+          "doc": "Starting answers.",
+          "def": null
+        },
+        {
+          "name": "onComplete",
+          "required": false,
+          "type": "(values: MultiStepFormValues) => void",
+          "doc": "Called with every answer when the last step is submitted.",
+          "def": null
+        },
+        {
+          "name": "submitLabel",
+          "required": false,
+          "type": "string",
+          "doc": "Last-step button.",
+          "def": "\"Create Workspace\""
+        },
+        {
+          "name": "nextLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Continue\""
+        },
+        {
+          "name": "backLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Back\""
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "",
+          "def": "\"desktop-plus\""
+        }
+      ],
+      "example": "<MultiStepForm onComplete={values => save(values)} />\n<MultiStepForm framed defaultStep={3} defaultValues={{ fullName: \"Jordan Lee\", workspace: \"Northwind\" }} />",
+      "notes": "",
+      "files": [
+        "components/patterns/MultiStepForm.jsx",
+        "components/patterns/MultiStepForm.css",
+        "components/patterns/MultiStepForm.d.ts"
+      ]
+    },
+    {
+      "name": "PricingCard",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Pricing plan card with a glass frame: plan, tagline, price, description, CTA, customer logos.",
+      "desc": "Pricing plan card with a glass frame: plan, tagline, price, description, CTA, customer logos.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "planName",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "H6.",
+          "def": "\"Growth\""
+        },
+        {
+          "name": "tagline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B5 under the plan name.",
+          "def": "\"Make your competition sweat\""
+        },
+        {
+          "name": "price",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "H3.",
+          "def": "\"Starts at $0\""
+        },
+        {
+          "name": "description",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B5 under the price.",
+          "def": null
+        },
+        {
+          "name": "ctaLabel",
+          "required": false,
+          "type": "string",
+          "doc": "",
+          "def": "\"Get Started\""
+        },
+        {
+          "name": "onCtaClick",
+          "required": false,
+          "type": "React.MouseEventHandler<HTMLButtonElement>",
+          "doc": "",
+          "def": null
+        },
+        {
+          "name": "ctaVariant",
+          "required": false,
+          "type": "\"primary\" | \"secondary\"",
+          "doc": "",
+          "def": "\"primary\""
+        },
+        {
+          "name": "showLogos",
+          "required": false,
+          "type": "boolean",
+          "doc": "",
+          "def": "true"
+        },
+        {
+          "name": "logos",
+          "required": false,
+          "type": "{ src: string",
+          "doc": "Single-colour SVGs, painted in the headline colour.",
+          "def": "Coinbase, Zapier, Perplexity"
+        },
+        {
+          "name": "alt",
+          "required": true,
+          "type": "string }[]",
+          "doc": "",
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "HTML tag for the plan name.",
+          "def": "\"h3\""
+        }
+      ],
+      "example": "<PricingCard />\n<PricingCard planName=\"Enterprise\" tagline=\"Security and scale for large teams\" price=\"Custom\" ctaLabel=\"Contact Sales\" showLogos={false} />",
+      "notes": "",
+      "files": [
+        "components/patterns/PricingCard.jsx",
+        "components/patterns/PricingCard.css",
+        "components/patterns/PricingCard.d.ts"
+      ]
+    },
+    {
+      "name": "FeatureItem",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "IconTile with a CoreTypeLockups (H6). Stacked or inline.",
+      "desc": "One feature for feature grids and lists. Transparent; pass the section hue and onDark through.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "layout",
+          "required": false,
+          "type": "\"stacked\" | \"inline\"",
+          "doc": "\"stacked\" puts the icon above the text; \"inline\" puts it beside.",
+          "def": "\"stacked\""
+        },
+        {
+          "name": "icon",
+          "required": false,
+          "type": "React.ReactNode | string",
+          "doc": "IconTile glyph: an SVG element or an icon file path. Defaults to the target icon.",
+          "def": null
+        },
+        {
+          "name": "hue",
+          "required": false,
+          "type": "\"purple\" | \"pool\" | \"mint\" | \"lava\" | \"mustard\" | \"grass\"",
+          "doc": "Pass the parent section's hue.",
+          "def": "\"purple\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": null,
+          "def": "false"
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "HTML heading element; visual size stays H6.",
+          "def": "\"h3\""
+        },
+        {
+          "name": "className",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        }
+      ],
+      "example": "<FeatureItem hue=\"pool\" headline=\"Cohorts\" subhead=\"Group users by behaviour.\" />",
+      "notes": "Nests IconTile + CoreTypeLockups (H6, left). layout=\"inline\" puts the icon beside the text.",
+      "files": [
+        "components/patterns/FeatureItem.jsx",
+        "components/patterns/FeatureItem.css",
+        "components/patterns/FeatureItem.d.ts"
+      ]
+    },
+    {
       "name": "Table",
       "group": "Data",
       "dir": "data",
@@ -4003,6 +4598,330 @@
         "components/data/FeatureTableRow.jsx",
         "components/data/FeatureTableRow.css",
         "components/data/FeatureTableRow.d.ts"
+      ]
+    },
+    {
+      "name": "NewsletterSignup",
+      "group": "Sections",
+      "dir": "sections",
+      "summary": "Email signup: CoreTypeLockups (H4), TextInput + sm Button, legal line. Centred or split with an image.",
+      "desc": "Figma 09 Newsletter Signup. Uses the color / onDark / hue surface pattern.",
+      "extends": "React.HTMLAttributes<HTMLElement>",
+      "props": [
+        {
+          "name": "layout",
+          "required": false,
+          "type": "\"centered\" | \"split\"",
+          "doc": null,
+          "def": "\"centered\""
+        },
+        {
+          "name": "color",
+          "required": false,
+          "type": "\"light\" | \"default\" | \"muted\"",
+          "doc": "Neutral page surface, used when onDark is false.",
+          "def": "\"default\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Switches to the dark surface for `hue`.",
+          "def": "false"
+        },
+        {
+          "name": "hue",
+          "required": false,
+          "type": "\"purple\" | \"pool\" | \"mint\" | \"lava\" | \"mustard\" | \"grass\"",
+          "doc": "Accent hue: dark surface, headline, Tag and IconTile colour.",
+          "def": "\"purple\""
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "HTML heading element; visual size stays H4.",
+          "def": "\"h2\""
+        },
+        {
+          "name": "placeholder",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"you@company.com\""
+        },
+        {
+          "name": "submitLabel",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Sign Up\""
+        },
+        {
+          "name": "legal",
+          "required": false,
+          "type": "string",
+          "doc": "Small print under the field. Pass \"\" to hide.",
+          "def": null
+        },
+        {
+          "name": "onSubmit",
+          "required": false,
+          "type": "(email: string) => void",
+          "doc": "Called with the entered email on submit.",
+          "def": null
+        },
+        {
+          "name": "children",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Replaces the image placeholder in the split layout.",
+          "def": null
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "Breakpoint tier (prop-driven, no media queries).",
+          "def": "\"desktop-plus\""
+        },
+        {
+          "name": "className",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        }
+      ],
+      "example": "<NewsletterSignup layout=\"split\" onDark hue=\"pool\" />",
+      "notes": "Split stacks at tablet and phone; input and button stack at phone. Input has a visually hidden label.",
+      "files": [
+        "components/sections/NewsletterSignup.jsx",
+        "components/sections/NewsletterSignup.css",
+        "components/sections/NewsletterSignup.d.ts"
+      ]
+    },
+    {
+      "name": "FeatureGrid",
+      "group": "Sections",
+      "dir": "sections",
+      "summary": "Centred H3 intro over a grid of FeatureItems. Three columns by default, max four.",
+      "desc": "Figma 10 Section (FeatureGrid). Two columns at tablet, one at phone.",
+      "extends": "React.HTMLAttributes<HTMLElement>",
+      "props": [
+        {
+          "name": "color",
+          "required": false,
+          "type": "\"light\" | \"default\" | \"muted\"",
+          "doc": "Neutral page surface, used when onDark is false.",
+          "def": "\"default\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Switches to the dark surface for `hue`.",
+          "def": "false"
+        },
+        {
+          "name": "hue",
+          "required": false,
+          "type": "\"purple\" | \"pool\" | \"mint\" | \"lava\" | \"mustard\" | \"grass\"",
+          "doc": "Accent hue: dark surface, headline, Tag and IconTile colour.",
+          "def": "\"purple\""
+        },
+        {
+          "name": "tagText",
+          "required": false,
+          "type": "string",
+          "doc": "Tag above the headline. Pass \"\" to hide.",
+          "def": "\"Text\""
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\"",
+          "doc": "HTML heading element for the section headline. Feature headlines go one level below.",
+          "def": "\"h2\""
+        },
+        {
+          "name": "features",
+          "required": false,
+          "type": "Feature[]",
+          "doc": null,
+          "def": "six placeholder features"
+        },
+        {
+          "name": "columns",
+          "required": false,
+          "type": "1 | 2 | 3 | 4",
+          "doc": "Columns at desktop sizes, capped at 4.",
+          "def": "3"
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "Breakpoint tier (prop-driven, no media queries).",
+          "def": "\"desktop-plus\""
+        },
+        {
+          "name": "className",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        }
+      ],
+      "example": "<FeatureGrid onDark hue=\"mint\" tagText=\"Platform\" />",
+      "notes": "Row gap --stack-section-inner (64px). Hue flows to Tag, IconTiles and headlines.",
+      "files": [
+        "components/sections/FeatureGrid.jsx",
+        "components/sections/FeatureGrid.css",
+        "components/sections/FeatureGrid.d.ts"
+      ]
+    },
+    {
+      "name": "FeatureRows",
+      "group": "Sections",
+      "dir": "sections",
+      "summary": "H3 lockup with buttons beside a divided list of inline FeatureItems.",
+      "desc": "Figma Section (FeatureRows). Stacks vertically from tablet down.",
+      "extends": "React.HTMLAttributes<HTMLElement>",
+      "props": [
+        {
+          "name": "color",
+          "required": false,
+          "type": "\"light\" | \"default\" | \"muted\"",
+          "doc": "Neutral page surface, used when onDark is false.",
+          "def": "\"default\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Switches to the dark surface for `hue`.",
+          "def": "false"
+        },
+        {
+          "name": "hue",
+          "required": false,
+          "type": "\"purple\" | \"pool\" | \"mint\" | \"lava\" | \"mustard\" | \"grass\"",
+          "doc": "Accent hue: dark surface, headline, Tag and IconTile colour.",
+          "def": "\"purple\""
+        },
+        {
+          "name": "tagText",
+          "required": false,
+          "type": "string",
+          "doc": "Tag above the headline. Pass \"\" to hide.",
+          "def": "\"Text\""
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "subhead",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h1\" | \"h2\" | \"h3\"",
+          "doc": "HTML heading element for the section headline. Feature headlines go one level below.",
+          "def": "\"h2\""
+        },
+        {
+          "name": "button",
+          "required": false,
+          "type": "boolean",
+          "doc": "Show the button row.",
+          "def": "true"
+        },
+        {
+          "name": "includeSecondary",
+          "required": false,
+          "type": "boolean",
+          "doc": null,
+          "def": "true"
+        },
+        {
+          "name": "primaryLabel",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "secondaryLabel",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "features",
+          "required": false,
+          "type": "Feature[]",
+          "doc": null,
+          "def": "four placeholder features"
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "Breakpoint tier (prop-driven, no media queries).",
+          "def": "\"desktop-plus\""
+        },
+        {
+          "name": "className",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": null
+        }
+      ],
+      "example": "<FeatureRows color=\"muted\" tagText=\"Governance\" />",
+      "notes": "Dividers use --divider-on-light / --divider-on-dark.",
+      "files": [
+        "components/sections/FeatureRows.jsx",
+        "components/sections/FeatureRows.css",
+        "components/sections/FeatureRows.d.ts"
       ]
     }
   ],
@@ -10527,6 +11446,69 @@
     {
       "name": "--inset-avatar-group-step",
       "value": "20px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--cards-on-light-glass-fill",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--cards-on-light-glass-border",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--inset-form-field-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-form-actions-gap",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-modal-header-bottom",
+      "value": "20px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-pricing-card-plan-gap",
+      "value": "2px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-pricing-card-body-gap",
+      "value": "64px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-pricing-card-logo-gap",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--stack-section-inner",
+      "value": "64px",
       "kind": "spacing",
       "file": "semantic-layout.css",
       "group": "Semantic layout"

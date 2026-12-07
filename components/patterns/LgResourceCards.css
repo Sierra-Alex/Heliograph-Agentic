@@ -21,44 +21,12 @@
   min-width: 0;
 }
 
-.rc__lockup {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--generic-spacing-x-sm);
+/* Text block is a nested CoreTypeLockups (H4); these rules size it inside the card. */
+.rc .rc__lockup {
   max-width: 480px;
   width: 100%;
   margin: 0 auto;
   padding: 0 var(--generic-spacing-lg);
-}
-
-.rc__lockup-text {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
-  width: 100%;
-  text-align: center;
-}
-
-.rc__headline {
-  font: var(--headline-h4);
-  letter-spacing: var(--letter-spacing-negative-1);
-  color: var(--text-on-light-headline);
-  margin: 0;
-}
-
-.rc__subhead {
-  font: var(--body-b4);
-  letter-spacing: var(--letter-spacing-2);
-  color: var(--text-on-light-body);
-  margin: 0;
-}
-
-.rc__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
 }
 
 /* ---- Image ---- */
@@ -108,19 +76,11 @@
   border-color: var(--cards-on-dark-border);
 }
 
-.rc__headline--purple {
-  color: var(--text-on-dark-headline-purple);
-}
-
 /* ---- Color: Pool ---- */
 
 .rc--pool {
   background: var(--cards-on-dark-fill-pool);
   border-color: var(--cards-on-dark-border);
-}
-
-.rc__headline--pool {
-  color: var(--text-on-dark-headline-pool);
 }
 
 /* ---- Color: Mint ---- */
@@ -130,19 +90,11 @@
   border-color: var(--cards-on-dark-border);
 }
 
-.rc__headline--mint {
-  color: var(--text-on-dark-headline-mint);
-}
-
 /* ---- Color: Lava ---- */
 
 .rc--lava {
   background: var(--cards-on-dark-fill-lava);
   border-color: var(--cards-on-dark-border);
-}
-
-.rc__headline--lava {
-  color: var(--text-on-dark-headline-lava);
 }
 
 /* ---- Color: Mustard ---- */
@@ -152,25 +104,11 @@
   border-color: var(--cards-on-dark-border);
 }
 
-.rc__headline--mustard {
-  color: var(--text-on-dark-headline-mustard);
-}
-
 /* ---- Color: Grass ---- */
 
 .rc--grass {
   background: var(--cards-on-dark-fill-grass);
   border-color: var(--cards-on-dark-border);
-}
-
-.rc__headline--grass {
-  color: var(--text-on-dark-headline-grass);
-}
-
-/* ---- Dark body text ---- */
-
-.rc__subhead--dark {
-  color: var(--text-on-dark-body);
 }
 
 /* ---- Image position ---- */
@@ -183,11 +121,6 @@
 /* ---- Alignment ---- */
 
 .rc--align-left .rc__lockup {
-  align-items: flex-start;
   margin: 0;
 }
 
-.rc--align-left .rc__lockup-text {
-  align-items: flex-start;
-  text-align: left;
-}

@@ -1,10 +1,10 @@
 <!-- @dsCard group="Brand" viewport="1280x900" name="Library index" subtitle="Browsable reference of every component and token, with copy-ready names" -->
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heliograph Library</title>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=6">
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
-<script src="_ds_bundle.js?v=4"></script>
+<script src="_ds_bundle.js?v=6"></script>
 <script src="assets/product-imagery/_spot_constants.js?v=2"></script>
 <script src="assets/product-imagery/AgentChatPanel.global.js?v=1"></script>
 <style>
@@ -371,7 +371,7 @@ table{table-layout:auto}
 </head><body><div id="root"></div>
 <script type="text/babel">
 const NS=window.HeliographMixpanelDesignSystem_8500f4;
-const {Button,CircleCheck,ControlButton,LogoMark,Link,NavLink,PlayHead,RoundIconButton,RoundPlusButton,RoundMinusButton,Tag,Checkbox,Radio,Toggle,TextInput,SearchField,PhoneInput,NumberInput,SegmentedController,IconTile,Tabs,MenuItem,DropdownMenu,ContextMenu,Breadcrumb,Pagination,FooterLink,Tooltip,InlineBanner,Toast,LinearProgressBar,SteppedProgressBar,Avatar,AvatarGroup,Table,FeatureTableRow,AddedContent,BulletList,ButtonLockup,CarouselStep,ContentCard,CoreTypeLockups,CustomerLogo,FAQ,FormLockup,HeroImage,HorizontalCoreType,ImageRatio,Stat,LayoutGrid,LogoCarousel,MdResourceCards,MdProductCards,LgResourceCards,SmProductCard,SmResourceCard,SmContentCardLockup,FAQs,Footer,LgHero,LgProductCard,LgProductSection,LgContentCallout,MdProductCardLockup,Quotes,SmHero,FullTopNav,LimitedTopNav,StatLockup,VideoLockup,ZLayout}=NS;
+const {Button,CircleCheck,ControlButton,LogoMark,Link,NavLink,PlayHead,RoundIconButton,RoundPlusButton,RoundMinusButton,Tag,Checkbox,Radio,Toggle,TextInput,SearchField,PhoneInput,NumberInput,SegmentedController,IconTile,Tabs,MenuItem,DropdownMenu,ContextMenu,Breadcrumb,Pagination,FooterLink,Tooltip,InlineBanner,Toast,LinearProgressBar,SteppedProgressBar,Avatar,AvatarGroup,Table,FeatureTableRow,AddedContent,BulletList,ButtonLockup,CarouselStep,ContentCard,CoreTypeLockups,CustomerLogo,FAQ,FormLockup,HeroImage,HorizontalCoreType,ImageRatio,Stat,LayoutGrid,LogoCarousel,MdResourceCards,MdProductCards,LgResourceCards,SmProductCard,SmResourceCard,SmContentCardLockup,FAQs,Footer,LgHero,LgProductCard,LgProductSection,LgContentCallout,MdProductCardLockup,Quotes,SmHero,FullTopNav,LimitedTopNav,StatLockup,VideoLockup,ZLayout,FormCard,FormField,FormRow,FormChoice,FormSwitchRow,CreateAccountForm,BillingDetailsForm,InviteTeammateForm,MultiStepForm,PricingCard,FeatureItem,NewsletterSignup,FeatureGrid,FeatureRows}=NS;
 const {useState,useEffect,useMemo,useRef,useLayoutEffect}=React;
 
 /* Per-component preview: [designWidth|null, node]. null width = flows at natural size with padding. */
@@ -410,7 +410,14 @@ const PREVIEW={
   FeatureTableRow:[null,<div style={{width:"100%",maxWidth:1214,display:"flex",flexDirection:"column"}}><FeatureTableRow variant="plan-header" plans={["Free","Growth","Enterprise"]}/><FeatureTableRow variant="accordion-header" label="Reporting"/><FeatureTableRow label="Funnels" cells={[true,true,true]}/><FeatureTableRow color="muted" label="Retention" cells={[false,true,true]}/><FeatureTableRow label="Seats" cells={["5","Unlimited","Unlimited"]}/><FeatureTableRow variant="accordion-header" color="muted" label="Data governance" open={false}/></div>],
   CoreTypeLockups:[null,<div style={{maxWidth:520}}><CoreTypeLockups heading="H3" tag tagText="Label" button headline="Headline goes here" subhead="Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak."/></div>],
   HorizontalCoreType:[900,<HorizontalCoreType heading="H3" button includeSecondary headline="Headline goes here" subhead="Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham."/>],
-  LogoCarousel:[1200,<LogoCarousel stackSizing="sm"/>],
+  LogoCarousel:[1200,<div style={{display:"flex",flexDirection:"column"}}><LogoCarousel color="light" stackSizing="sm"/><LogoCarousel color="muted" stackSizing="sm" size="tight"/>{["purple","pool","mint","lava","mustard","grass"].map(h=><LogoCarousel key={h} onDark hue={h} stackSizing="sm" logoCount={8}/>)}</div>],
+  FormCard:[560,<FormCard headline="Request access" subhead="Tell us about your team." actions={<Button type="submit">Request Access</Button>} onSubmit={e=>e.preventDefault()}><FormField label="Work email" hint="Use your company address."><TextInput type="email" placeholder="you@company.com"/></FormField><FormRow><FormField label="City"><TextInput placeholder="Portland"/></FormField><FormField label="Postal code"><TextInput placeholder="97201"/></FormField></FormRow><FormChoice control={<Checkbox defaultChecked/>}>Send me product updates</FormChoice></FormCard>],
+  CreateAccountForm:[1040,<div style={{display:"flex",gap:24,alignItems:"flex-start",flexWrap:"wrap"}}><CreateAccountForm onSubmit={e=>e.preventDefault()}/><div style={{padding:24,borderRadius:"var(--border-radius-sm-outer)",background:"var(--container-fill-gradient-hero-light-purple)"}}><CreateAccountForm framed onSubmit={e=>e.preventDefault()}/></div></div>],
+  BillingDetailsForm:[800,<div style={{padding:24,borderRadius:"var(--border-radius-sm-outer)",background:"var(--container-fill-gradient-hero-light-purple)"}}><BillingDetailsForm framed onSubmit={e=>e.preventDefault()}/></div>],
+  InviteTeammateForm:[640,<div style={{padding:48,borderRadius:"var(--border-radius-sm-outer)",background:"var(--divider-strong-on-light)"}}><InviteTeammateForm onClose={()=>{}} onSubmit={e=>e.preventDefault()}/></div>],
+  MultiStepForm:[1120,<div style={{display:"flex",gap:24,alignItems:"flex-start",flexWrap:"wrap"}}><MultiStepForm/><div style={{padding:24,borderRadius:"var(--border-radius-sm-outer)",background:"var(--container-fill-gradient-hero-light-purple)"}}><MultiStepForm framed defaultStep={3} defaultValues={{fullName:"Jordan Lee",email:"jordan@example.com",phone:"555 0100",workspace:"Northwind",city:"Portland",postalCode:"97201",seats:12}}/></div></div>],
+  PricingCard:[880,<div style={{display:"flex",gap:24,alignItems:"flex-start",flexWrap:"wrap",padding:40,borderRadius:"var(--border-radius-sm-outer)",background:"var(--container-fill-gradient-hero-light-purple)"}}><PricingCard/><PricingCard planName="Enterprise" tagline="Security and scale for large teams" price="Custom" description="Everything in Growth plus advanced access controls, data governance, SSO and a dedicated success team." ctaLabel="Contact Sales" ctaVariant="secondary"/></div>],
+  FeatureItem:[880,<div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:32}}><FeatureItem headline="Cohorts" subhead="Group users by what they did and compare them over time."/><FeatureItem layout="inline" hue="pool" headline="AI insights" subhead="Ask a question in plain language and get a chart back."/></div>],
   MdProductCards:[1100,<MdProductCards color="pool" background="white"/>],
   LgResourceCards:[1100,<LgResourceCards color="purple" imagePosition="left" alignment="left" largeImage={false}/>],
   SmResourceCard:[null,<div style={{maxWidth:420}}><SmResourceCard color="gray" bigImage={true}/></div>],
@@ -421,6 +428,9 @@ const PREVIEW={
   SmHero:[1440,<SmHero color="mint" includeNav={false} tagText="Product" headline="Headline goes here"/>],
   ZLayout:[1440,<ZLayout color="pool" imagePosition="left" pageBackground="standard"/>],
   LgProductCard:[1440,<LgProductCard hue="purple" headline="Understand your users" tagText="Analytics"/>],
+  NewsletterSignup:[1040,<div style={{display:"flex",flexDirection:"column",gap:24}}><NewsletterSignup/><NewsletterSignup layout="split" onDark hue="pool"/></div>],
+  FeatureGrid:[1280,<FeatureGrid tagText="Platform"/>],
+  FeatureRows:[1280,<div style={{display:"flex",flexDirection:"column",gap:24}}><FeatureRows tagText="Governance"/><FeatureRows onDark hue="mint" tagText="Governance"/></div>],
   LgProductSection:[1440,<LgProductSection hue="purple" headline="Headline goes here" tagText="Platform"/>],
   MdProductCardLockup:[1440,<MdProductCardLockup color="lava"/>],
   Footer:[1440,<Footer color="purple" logoSrc="assets/logos/main-logo-absolute-white.svg" includeCta={false}/>],
@@ -1044,6 +1054,8 @@ const SEC_GROUPS=[
   {label:"Heroes",items:["SmHero","LgHero"]},
   {label:"Product",items:["MdProductCardLockup","ZLayout","LgProductSection","LgProductCard"]},
   {label:"Content",items:["SmContentCardLockup","LgContentCallout","VideoLockup","Quotes","StatLockup","FAQs"]},
+  {label:"Features",items:["FeatureGrid","FeatureRows"]},
+  {label:"Conversion",items:["NewsletterSignup"]},
 ];
 
 function SectionRow({name}){
@@ -1553,8 +1565,8 @@ function AgentView({data,resolvedMap}){
       <tr><td>Navigation</td><td>{"Tabs, MenuItem, DropdownMenu, ContextMenu, Breadcrumb, Pagination, FooterLink"}</td></tr>
       <tr><td>Feedback</td><td>{"Tooltip, InlineBanner, Toast, LinearProgressBar, SteppedProgressBar"}</td></tr>
       <tr><td>Data</td><td>{"Table, FeatureTableRow"}</td></tr>
-      <tr><td>Patterns</td><td>{"CoreTypeLockups, HorizontalCoreType, AddedContent, LgResourceCards, MdResourceCards, SmResourceCard, MdProductCards, LogoCarousel, FAQ, ButtonLockup, Stat, ImageRatio, ContentCard, FormLockup, CarouselStep, LayoutGrid, CustomerLogo, HeroImage, BulletList, SmProductCard, AvatarGroup"}</td></tr>
-      <tr><td>Sections</td><td>{"FullTopNav, LimitedTopNav, Footer, SmHero, LgHero, MdProductCardLockup, ZLayout, LgProductSection, SmContentCardLockup, FAQs, Quotes, StatLockup, VideoLockup, LgContentCallout, LgProductCard"}</td></tr>
+      <tr><td>Patterns</td><td>{"CoreTypeLockups, HorizontalCoreType, AddedContent, LgResourceCards, MdResourceCards, SmResourceCard, MdProductCards, LogoCarousel, FAQ, ButtonLockup, Stat, ImageRatio, ContentCard, FormLockup, FormCard, CreateAccountForm, BillingDetailsForm, InviteTeammateForm, MultiStepForm, PricingCard, FeatureItem, CarouselStep, LayoutGrid, CustomerLogo, HeroImage, BulletList, SmProductCard, AvatarGroup"}</td></tr>
+      <tr><td>Sections</td><td>{"FullTopNav, LimitedTopNav, Footer, SmHero, LgHero, MdProductCardLockup, ZLayout, LgProductSection, SmContentCardLockup, FAQs, Quotes, StatLockup, VideoLockup, LgContentCallout, LgProductCard, NewsletterSignup, FeatureGrid, FeatureRows"}</td></tr>
     </tbody></table>
 
     <div className="av-h3">### Key Props</div>

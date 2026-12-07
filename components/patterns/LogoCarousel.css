@@ -97,36 +97,54 @@
   margin: 0 auto;
 }
 
-/* ---- Theme: light ---- */
+/* ---- Surface (opt-in; omit color to sit on the parent surface) ---- */
 
-.lc--light .lc__headline {
+.lc--light { background: var(--surface-light); }
+.lc--default { background: var(--surface-default); }
+.lc--muted { background: var(--surface-muted); }
+
+/* ---- Theme: on light ---- */
+
+.lc--on-light .lc__headline {
   color: var(--text-on-light-headline);
 }
 
-.lc--light .lc__logo {
-  opacity: 1;
-}
-
-.lc--light .lc__logo--img {
+.lc--on-light .lc__logo--img {
   --lc-logo-color: var(--text-on-light-headline);
 }
 
-/* ---- Theme: dark ---- */
+/* ---- Theme: on dark ---- */
 
-.lc--dark .lc__headline {
+.lc--on-dark {
+  background: var(--surface-purple-dark);
+}
+
+.lc--on-dark .lc__headline {
   color: var(--text-on-dark-headline-purple);
 }
 
-.lc--dark .lc__logo {
+.lc--on-dark .lc__logo {
+  background: var(--surface-light);
   opacity: 0.3;
 }
 
-.lc--dark .lc__logo {
-  background: var(--surface-light);
-}
-
-.lc--dark .lc__logo--img {
+.lc--on-dark .lc__logo--img {
   --lc-logo-color: var(--text-on-dark-body);
   background: none;
   opacity: 1;
 }
+
+/* ---- Hue (dark surfaces) ---- */
+
+.lc--on-dark.lc--purple { background: var(--surface-purple-dark); }
+.lc--on-dark.lc--purple .lc__headline { color: var(--text-on-dark-headline-purple); }
+.lc--on-dark.lc--pool { background: var(--surface-pool-dark); }
+.lc--on-dark.lc--pool .lc__headline { color: var(--text-on-dark-headline-pool); }
+.lc--on-dark.lc--mint { background: var(--surface-mint-dark); }
+.lc--on-dark.lc--mint .lc__headline { color: var(--text-on-dark-headline-mint); }
+.lc--on-dark.lc--lava { background: var(--surface-lava-dark); }
+.lc--on-dark.lc--lava .lc__headline { color: var(--text-on-dark-headline-lava); }
+.lc--on-dark.lc--mustard { background: var(--surface-mustard-dark); }
+.lc--on-dark.lc--mustard .lc__headline { color: var(--text-on-dark-headline-mustard); }
+.lc--on-dark.lc--grass { background: var(--surface-grass-dark); }
+.lc--on-dark.lc--grass .lc__headline { color: var(--text-on-dark-headline-grass); }

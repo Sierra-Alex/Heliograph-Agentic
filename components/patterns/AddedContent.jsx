@@ -4,6 +4,7 @@ import { CircleCheck } from "../core/CircleCheck.jsx";
 import { TextInput } from "../forms/TextInput.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 export function AddedContent({content="logos",onDark=false,hue="purple",logoCount=4,headline="Trusted by",quote="“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.”",quoteName="Full Name",quoteTitle="Job Title",items=["Bullet point 01","Bullet point 02","Bullet point 03"],value="00",suffix="X",description="Short statement about the stat",submitLabel="Click Me",className,...props}){
+  const fieldId=React.useId();
   return (<div className={cx("ac","ac--"+content,onDark&&"ac--on-dark",onDark&&"ac--"+hue,className)} {...props}>
     {content==="logos"&&(<div className="ac__logos">
       <span className="ac__logos-label">{headline}</span>
@@ -26,8 +27,8 @@ export function AddedContent({content="logos",onDark=false,hue="purple",logoCoun
       </div>
     </div>)}
     {content==="form"&&(<div className="ac__form">
-      <label className="ac__form-label">Email<span className="ac__form-required">*</span></label>
-      <TextInput placeholder="Placeholder..."/>
+      <label className="ac__form-label" htmlFor={fieldId}>Email<span className="ac__form-required" aria-hidden="true">*</span></label>
+      <TextInput id={fieldId} type="email" required placeholder="you@company.com" onDark={onDark}/>
       <Button variant="primary" size="lg" onDark={onDark}>{submitLabel}</Button>
     </div>)}
     {content==="stats"&&(<div className="ac__stat">

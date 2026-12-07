@@ -58,12 +58,6 @@
 
 /* ---- Button group ---- */
 
-.ltn__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
-}
-
 /* ---- Responsive ---- */
 
 .ltn--desktop {

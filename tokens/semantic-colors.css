@@ -357,6 +357,8 @@
   --interactive-component-avatar-group-on-light-bg: rgba(255, 255, 255, 0.2);
   --interactive-component-avatar-group-on-light-border: rgba(255, 255, 255, 0.8);
   --interactive-component-avatar-group-on-light-highlight: rgba(255, 255, 255, 0.7);
+  --cards-on-light-glass-fill: rgba(255, 255, 255, 0.3);
+  --cards-on-light-glass-border: rgba(255, 255, 255, 0.8);
   --interactive-component-tertiary-on-light-text: #1f2023;
   --interactive-component-tertiary-on-light-bg-focus: #ffffff;
   --interactive-component-tertiary-on-light-border-focus: #7856ff;

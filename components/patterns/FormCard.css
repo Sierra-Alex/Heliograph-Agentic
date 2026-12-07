@@ -1,0 +1,192 @@
+/* FormCard — shared shell for the 04 Forms patterns (Figma 13443:33912).
+   8px border spacing around a white 16px-round card body; framed adds the
+   translucent glass border and a purple glow. */
+
+.fcard {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--inset-card-border-spacing);
+  border: var(--standard) solid transparent;
+  border-radius: var(--border-radius-sm-outer);
+}
+
+.fcard--sm { max-width: 458px; }
+.fcard--md { max-width: 498px; }
+.fcard--lg { max-width: 738px; }
+
+.fcard--framed {
+  background: var(--cards-on-light-glass-fill);
+  border-color: var(--cards-on-light-glass-border);
+  box-shadow: var(--shadow-glow-on-light-purple);
+}
+
+.fcard__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--generic-spacing-sm);
+  margin: 0;
+  padding: var(--generic-spacing-md);
+  background: var(--surface-light);
+  border: var(--standard) solid var(--cards-on-light-border);
+  border-radius: var(--border-radius-content);
+}
+
+/* ---- Intro ---- */
+
+/* Intro is a nested CoreTypeLockups (H6, left). */
+.fcard__intro {
+  min-width: 0;
+}
+
+/* ---- Fields ---- */
+
+.fcard__fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--generic-spacing-x-sm);
+}
+
+.fcard__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--inset-form-field-gap);
+  min-width: 0;
+}
+
+.fcard__label {
+  font: var(--body-b5-medium);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-headline);
+}
+
+.fcard__hint {
+  margin: 0;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-body);
+}
+
+/* Controls fill the field width. */
+.fcard__field > .text-input,
+.fcard__field > .segmented-controller {
+  width: 100%;
+}
+
+.fcard__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--generic-spacing-x-sm);
+}
+
+.fcard__choice {
+  display: flex;
+  align-items: center;
+  gap: var(--generic-spacing-xx-sm);
+  padding-top: var(--generic-spacing-xx-sm);
+}
+
+.fcard__choice + .fcard__choice { padding-top: 0; }
+
+.fcard__choice-label {
+  flex: 1 1 0;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-headline);
+  cursor: pointer;
+}
+
+.fcard__switch {
+  display: flex;
+  align-items: center;
+  gap: var(--generic-spacing-x-sm);
+}
+
+.fcard__switch-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.fcard__switch-title {
+  font: var(--body-b5-medium);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-headline);
+  cursor: pointer;
+}
+
+.fcard__switch-desc {
+  margin: 0;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-body);
+}
+
+/* ---- Actions ---- */
+
+.fcard__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--inset-form-actions-gap);
+}
+
+.fcard__divider {
+  height: var(--standard);
+  background: var(--divider-on-light);
+}
+
+/* ---- Modal ---- */
+
+.fcard--modal .fcard__body {
+  gap: 0;
+  padding: 0;
+}
+
+.fcard__modal-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--generic-spacing-xx-sm);
+  padding: var(--generic-spacing-sm) var(--generic-spacing-sm) var(--inset-modal-header-bottom);
+}
+
+.fcard__modal-header .fcard__intro { flex: 1 1 0; }
+
+.fcard__close {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--border-radius-control);
+  background: transparent;
+  color: var(--text-on-light-headline);
+  cursor: pointer;
+  transition: background-color 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.fcard__close:hover { background: var(--interactive-component-secondary-on-light-fill-standard); }
+
+.fcard__close:active { opacity: 0.8; }
+
+.fcard__close:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.fcard__modal-body { padding: var(--generic-spacing-sm); }
+
+.fcard__modal-footer { padding: var(--generic-spacing-x-sm) var(--generic-spacing-sm); }
+
+/* ---- Responsive (prop-driven) ---- */
+
+.fcard--phone .fcard__body { padding: var(--generic-spacing-sm); }
+
+.fcard--phone.fcard--modal .fcard__body { padding: 0; }
+
+.fcard--phone .fcard__row { grid-template-columns: 1fr; }

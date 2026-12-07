@@ -63,6 +63,7 @@
   --inset-card-border-spacing: 8px;
   --stack-section-md: 40px;
   --stack-section-lg: 80px;
+  --stack-section-inner: 64px; /* gap between a section intro and its content */
   --stack-page-top: 64px;
   --stack-page-bottom: 120px;
   --generic-spacing-xx-sm: 8px;
@@ -128,6 +129,12 @@
   --inset-avatar-group-padding: 4px; /* @kind spacing */
   --inset-avatar-group-overlap: 12px; /* @kind spacing */
   --inset-avatar-group-step: 20px; /* @kind spacing */
+  --inset-form-field-gap: 6px; /* @kind spacing */
+  --inset-form-actions-gap: 12px; /* @kind spacing */
+  --inset-modal-header-bottom: 20px; /* @kind spacing */
+  --inset-pricing-card-plan-gap: 2px; /* @kind spacing */
+  --inset-pricing-card-body-gap: 64px; /* @kind spacing */
+  --inset-pricing-card-logo-gap: 12px; /* @kind spacing */
   --border-radius-tooltip: 4px; /* @kind spacing */
   --border-radius-inline-banner: 4px; /* @kind spacing */
   --border-radius-toast: 4px; /* @kind spacing */

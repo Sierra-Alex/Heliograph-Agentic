@@ -1,0 +1,96 @@
+/* PricingCard — Figma 13283:3362. Glass frame around a #fafafa card body.
+   Designed to sit on a hero gradient. */
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 370px;
+  padding: var(--inset-card-border-spacing);
+  background: var(--cards-on-light-glass-fill);
+  border: var(--standard) solid var(--cards-on-light-glass-border);
+  border-radius: var(--border-radius-sm-outer);
+  box-shadow: var(--shadow-glow-on-light-purple);
+}
+
+.pricing-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--inset-pricing-card-body-gap);
+  padding: var(--generic-spacing-x-sm) var(--generic-spacing-x-sm) var(--generic-spacing-md);
+  background: var(--cards-on-light-fill-on-white);
+  border: var(--standard) solid var(--cards-on-light-border);
+  border-radius: var(--border-radius-content);
+}
+
+.pricing-card__plan {
+  display: flex;
+  flex-direction: column;
+  gap: var(--inset-pricing-card-plan-gap);
+}
+
+.pricing-card__name {
+  margin: 0;
+  font: var(--headline-h6);
+  letter-spacing: var(--letter-spacing-0);
+  color: var(--text-on-light-headline);
+}
+
+.pricing-card__tagline {
+  margin: 0;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-body);
+}
+
+.pricing-card__offer-proof {
+  display: flex;
+  flex-direction: column;
+  gap: var(--generic-spacing-lg);
+}
+
+.pricing-card__offer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--generic-spacing-sm);
+}
+
+.pricing-card__price-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--generic-spacing-x-sm);
+  color: var(--text-on-light-headline);
+}
+
+.pricing-card__price {
+  margin: 0;
+  font: var(--headline-h3);
+  letter-spacing: var(--letter-spacing-negative-2);
+}
+
+.pricing-card__desc {
+  margin: 0;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+/* ---- Customer logos ---- */
+
+.pricing-card__logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--inset-pricing-card-logo-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pricing-card__logo {
+  width: 79px;
+  height: 23px;
+  background: var(--text-on-light-headline);
+  -webkit-mask: var(--pc-logo) center / contain no-repeat;
+  mask: var(--pc-logo) center / contain no-repeat;
+}

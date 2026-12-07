@@ -1,6 +1,6 @@
 import React from "react";
 import { Tag } from "../core/Tag.jsx";
-import { Button } from "../core/Button.jsx";
+import { ButtonLockup } from "./ButtonLockup.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 const TABLET_HEADING={H1:"H2",H2:"H3",H3:"H3",H4:"H4",H5:"H5",H6:"H6"};
 const PHONE_HEADING={H1:"H3",H2:"H4",H3:"H4",H4:"H5",H5:"H5",H6:"H6"};
@@ -12,12 +12,9 @@ export function HorizontalCoreType({heading="H1",headingTag,tag=false,tagText="L
   return (<div className={cx("hct","hct--"+visual.toLowerCase(),"hct--"+desktopSize,onDark&&"hct--on-dark",onDark&&"hct--"+hue,className)}>
     <div className="hct__text">
       {tag&&<Tag color={hue} size="lg" onDark={onDark}>{tagText}</Tag>}
-      <HeadingTag className="hct__headline">{headline}</HeadingTag>
-      <p className="hct__subhead">{subhead}</p>
+      {headline&&<HeadingTag className="hct__headline">{headline}</HeadingTag>}
+      {subhead&&<p className="hct__subhead">{subhead}</p>}
     </div>
-    {button&&<div className="hct__actions">
-      <Button variant="primary" size={buttonSize} onDark={onDark}>{primaryLabel}</Button>
-      {includeSecondary&&<Button variant="secondary" size={buttonSize} onDark={onDark}>{secondaryLabel}</Button>}
-    </div>}
+    {button&&<ButtonLockup className="hct__actions" size={buttonSize} includeSecondary={includeSecondary} onDark={onDark} primaryLabel={primaryLabel} secondaryLabel={secondaryLabel}/>}
   </div>);
 }

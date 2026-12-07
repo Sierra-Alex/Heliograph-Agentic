@@ -23,11 +23,7 @@
   margin: 0;
 }
 
-.ctl__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
-}
+/* Button row is a nested ButtonLockup (.blk); this hook is for overrides only. */
 
 /* ---- Alignment ---- */
 

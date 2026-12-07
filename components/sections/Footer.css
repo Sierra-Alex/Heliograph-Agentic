@@ -128,52 +128,10 @@
 .footer__group-list {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
 }
 
-/* ---- Link ---- */
-
-.footer__link {
-  display: flex;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
-  padding: var(--generic-spacing-xx-sm);
-  border-radius: var(--border-radius-control);
-  text-decoration: none;
-  color: var(--text-on-dark-link);
-  transition: opacity 0.15s;
-}
-
-.footer__link:hover {
-  background: var(--interactive-component-secondary-on-dark-fill-standard);
-  color: var(--text-on-dark-link);
-}
-
-.footer__link:hover .footer__link-arrow {
-  transform: translateX(2px);
-}
-
-.footer__link-text {
-  font: var(--body-b5);
-  letter-spacing: var(--letter-spacing-2);
-  white-space: nowrap;
-}
-
-.footer__link-arrow {
-  flex-shrink: 0;
-  transition: transform 0.4s cubic-bezier(0.2, 0, 0.2, 1);
-}
-
-/* ---- Pill link ---- */
-
-.footer__link-pill-wrap {
-  padding: var(--generic-spacing-xx-sm) 0;
-}
-
-.footer__link--pill {
-  background: var(--divider-on-dark);
-  border-radius: var(--border-radius-pill);
-  padding: var(--generic-spacing-xx-sm) var(--generic-spacing-x-sm);
-}
+/* Links are nested FooterLink components. */
 
 /* ---- Legal ---- */
 
@@ -198,7 +156,7 @@
 .footer__copyright {
   font: var(--body-b5);
   letter-spacing: var(--letter-spacing-2);
-  color: var(--surface-default);
+  color: var(--text-on-dark-link);
   margin: 0;
 }
 
@@ -218,13 +176,13 @@
   width: 3px;
   height: 3px;
   border-radius: 50%;
-  background: var(--surface-default);
+  background: var(--text-on-dark-link);
 }
 
 .footer__legal-link {
   font: var(--body-b5);
   letter-spacing: var(--letter-spacing-2);
-  color: var(--surface-default);
+  color: var(--text-on-dark-link);
   text-decoration: underline;
   white-space: nowrap;
 }

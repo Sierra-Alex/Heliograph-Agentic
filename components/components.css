@@ -56,6 +56,13 @@
 @import url('patterns/SmProductCard.css');
 @import url('patterns/AddedContent.css');
 @import url('patterns/MdResourceCards.css');
+@import url('patterns/FormCard.css');
+@import url('patterns/CreateAccountForm.css');
+@import url('patterns/BillingDetailsForm.css');
+@import url('patterns/InviteTeammateForm.css');
+@import url('patterns/MultiStepForm.css');
+@import url('patterns/PricingCard.css');
+@import url('patterns/FeatureItem.css');
 @import url('sections/FullTopNav.css');
 @import url('sections/LimitedTopNav.css');
 @import url('sections/SmHero.css');
@@ -66,6 +73,9 @@
 @import url('sections/FAQs.css');
 @import url('sections/Quotes.css');
 @import url('sections/LgProductCard.css');
+@import url('sections/NewsletterSignup.css');
+@import url('sections/FeatureGrid.css');
+@import url('sections/FeatureRows.css');
 @import url('sections/LgProductSection.css');
 @import url('sections/LgContentCallout.css');
 @import url('sections/SmContentCardLockup.css');

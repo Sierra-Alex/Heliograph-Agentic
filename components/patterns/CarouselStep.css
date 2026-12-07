@@ -29,7 +29,7 @@
 .cstep__headline {
   font: var(--headline-h6);
   color: var(--text-on-light-headline);
-  opacity: 0.6;
+  opacity: calc(var(--alpha-60) / 100);
   transition: opacity 0.4s cubic-bezier(0.2, 0, 0.2, 1);
 }
 
