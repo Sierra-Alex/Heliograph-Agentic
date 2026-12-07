@@ -1,0 +1,158 @@
+{
+  "title": "Mixpanel Agent",
+  "description": "Ask Mixpanel a question in plain language and get the chart, the cause and the next step.",
+  "hue": "purple",
+  "sections": [
+    {
+      "component": "LgHero",
+      "props": {
+        "gradientStyle": "sliced",
+        "headline": "Ask your data anything",
+        "subhead": "Mixpanel Agent reads your events, builds the report and explains what changed, so every team gets answers in one conversation.",
+        "logos": [
+          {
+            "src": "assets/customer-logos/northwind.svg",
+            "alt": "Northwind"
+          },
+          {
+            "src": "assets/customer-logos/lumen.svg",
+            "alt": "Lumen"
+          },
+          {
+            "src": "assets/customer-logos/halcyon.svg",
+            "alt": "Halcyon"
+          },
+          {
+            "src": "assets/customer-logos/orbital.svg",
+            "alt": "Orbital"
+          },
+          {
+            "src": "assets/customer-logos/kestrel.svg",
+            "alt": "Kestrel"
+          },
+          {
+            "src": "assets/customer-logos/meridian.svg",
+            "alt": "Meridian"
+          },
+          {
+            "src": "assets/customer-logos/cobalt.svg",
+            "alt": "Cobalt"
+          },
+          {
+            "src": "assets/customer-logos/tidewater.svg",
+            "alt": "Tidewater"
+          }
+        ]
+      },
+      "media": {
+        "spot": "agent-panel"
+      }
+    },
+    {
+      "component": "MdProductCardLockup",
+      "props": {
+        "headline": "One agent, every answer",
+        "subhead": "Mixpanel Agent works across your reports, experiments and replays, so you never switch tools to find the answer.",
+        "cards": [
+          {
+            "headline": "Answers in plain language",
+            "subhead": "Type a question and the agent picks the events, runs the query and returns a chart you can trust.",
+            "primaryLabel": "Try the Agent",
+            "secondaryLabel": "See Examples",
+            "image": "assets/product-imagery/screenshots/funnel-overall.png",
+            "imageAlt": "Funnel report: Product Viewed to Purchase Completed, 24% overall conversion"
+          },
+          {
+            "headline": "Root cause in one step",
+            "subhead": "The agent compares segments and time ranges to surface the change that moved your metric.",
+            "primaryLabel": "Explore Insights",
+            "secondaryLabel": "Read the Guide",
+            "image": "assets/product-imagery/screenshots/funnel-browser-breakdown.png",
+            "imageAlt": "Funnel report broken down by browser: Chrome, Firefox and Safari"
+          },
+          {
+            "headline": "Boards that build themselves",
+            "subhead": "Pin any answer to a live board your team can open, filter and share in seconds.",
+            "primaryLabel": "Build a Board",
+            "secondaryLabel": "View Templates",
+            "image": "assets/product-imagery/screenshots/retention-by-segment.png",
+            "imageAlt": "Retention report by segment: Enterprise, Mid Market and SMB"
+          }
+        ]
+      }
+    },
+    {
+      "component": "VideoLockup",
+      "props": {
+        "pageBackground": "dark",
+        "includeHeadline": true,
+        "tagText": "Product Tour",
+        "headline": "See Mixpanel Agent in action",
+        "subhead": "Watch a product manager go from a drop in signups to a shipped fix in under five minutes.",
+        "primaryLabel": "Watch the Tour",
+        "secondaryLabel": "Book a Demo"
+      },
+      "media": {
+        "spot": "session-replay"
+      }
+    },
+    {
+      "component": "Quotes",
+      "props": {
+        "pageBackground": "dark",
+        "quotes": [
+          {
+            "quote": "We used to wait days for an analyst to answer a product question. Now the whole team asks Mixpanel Agent and gets the answer before standup ends.",
+            "name": "Jordan Ellis",
+            "role": "VP of Product, Northwind",
+            "logo": "assets/customer-logos/northwind.svg",
+            "company": "Northwind"
+          },
+          {
+            "quote": "Root cause analysis that took a sprint now takes a single conversation.",
+            "name": "Priya Raman",
+            "role": "Head of Growth, Lumen",
+            "logo": "assets/customer-logos/lumen.svg",
+            "company": "Lumen"
+          },
+          {
+            "quote": "Every PM on the team ships with data now, not just the ones who know SQL.",
+            "name": "Marcus Webb",
+            "role": "Director of Product, Halcyon",
+            "logo": "assets/customer-logos/halcyon.svg",
+            "company": "Halcyon"
+          },
+          {
+            "quote": "The boards it builds are the ones our leadership actually opens on Monday.",
+            "name": "Elena Ortiz",
+            "role": "Chief Product Officer, Orbital",
+            "logo": "assets/customer-logos/orbital.svg",
+            "company": "Orbital"
+          }
+        ]
+      }
+    },
+    {
+      "component": "LgProductSection",
+      "props": {
+        "pageBackground": "standard",
+        "headlineLayout": "horizontal",
+        "tagText": "Metric Trees",
+        "headline": "Connect every metric to revenue",
+        "subhead": "The agent maps each KPI to the inputs that drive it, so a dip upstream never goes unnoticed.",
+        "primaryLabel": "Map Your Metrics",
+        "secondaryLabel": "Learn More"
+      },
+      "media": {
+        "spot": "metric-trees"
+      }
+    },
+    {
+      "component": "Footer",
+      "props": {
+        "ctaHeadline": "Start asking better questions",
+        "ctaSubhead": "Mixpanel Agent is available on every Growth and Enterprise plan, with no setup beyond the events you already track."
+      }
+    }
+  ]
+}

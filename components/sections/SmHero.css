@@ -43,12 +43,11 @@
   z-index: var(--z-index-1);
 }
 
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
 .sh__image-placeholder {
   aspect-ratio: 1 / 1;
   width: 100%;
   border-radius: var(--border-radius-content);
-  background: var(--surface-muted);
-  opacity: 0.4;
 }
 
 /* ---- Simple gradient ---- */

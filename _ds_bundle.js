@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"HeliographMixpanelDesignSystem_8500f4","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"CircleCheck","sourcePath":"components/core/CircleCheck.jsx"},{"name":"LogoMark","sourcePath":"components/core/LogoMark.jsx"},{"name":"NavLink","sourcePath":"components/core/NavLink.jsx"},{"name":"RoundIconButton","sourcePath":"components/core/RoundIconButton.jsx"},{"name":"RoundMinusButton","sourcePath":"components/core/RoundMinusButton.jsx"},{"name":"RoundPlusButton","sourcePath":"components/core/RoundPlusButton.jsx"},{"name":"PlayHead","sourcePath":"components/core/PlayHead.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"TeamsIcon","sourcePath":"components/core/TeamsIcon.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"TextInput","sourcePath":"components/forms/TextInput.jsx"},{"name":"Toggle","sourcePath":"components/forms/Toggle.jsx"},{"name":"BulletList","sourcePath":"components/patterns/BulletList.jsx"},{"name":"ButtonLockup","sourcePath":"components/patterns/ButtonLockup.jsx"},{"name":"CarouselStep","sourcePath":"components/patterns/CarouselStep.jsx"},{"name":"ContentCard","sourcePath":"components/patterns/ContentCard.jsx"},{"name":"CoreTypeLockups","sourcePath":"components/patterns/CoreTypeLockups.jsx"},{"name":"CustomerLogo","sourcePath":"components/patterns/CustomerLogo.jsx"},{"name":"FAQ","sourcePath":"components/patterns/FAQ.jsx"},{"name":"FormLockup","sourcePath":"components/patterns/FormLockup.jsx"},{"name":"HeroImage","sourcePath":"components/patterns/HeroImage.jsx"},{"name":"HorizontalCoreType","sourcePath":"components/patterns/HorizontalCoreType.jsx"},{"name":"ImageRatio","sourcePath":"components/patterns/ImageRatio.jsx"},{"name":"Stat","sourcePath":"components/patterns/Stat.jsx"},{"name":"LayoutGrid","sourcePath":"components/patterns/LayoutGrid.jsx"},{"name":"LogoCarousel","sourcePath":"components/patterns/LogoCarousel.jsx"},{"name":"MdProductCards","sourcePath":"components/patterns/MdProductCards.jsx"},{"name":"LgResourceCards","sourcePath":"components/patterns/LgResourceCards.jsx"},{"name":"SmProductCard","sourcePath":"components/patterns/SmProductCard.jsx"},{"name":"SmResourceCard","sourcePath":"components/patterns/SmResourceCard.jsx"},{"name":"AddedContent","sourcePath":"components/patterns/AddedContent.jsx"},{"name":"MdResourceCards","sourcePath":"components/patterns/MdResourceCards.jsx"},{"name":"SmContentCardLockup","sourcePath":"components/sections/SmContentCardLockup.jsx"},{"name":"FAQs","sourcePath":"components/sections/FAQs.jsx"},{"name":"Footer","sourcePath":"components/sections/Footer.jsx"},{"name":"LgHero","sourcePath":"components/sections/LgHero.jsx"},{"name":"LgProductCard","sourcePath":"components/sections/LgProductCard.jsx"},{"name":"LgProductSection","sourcePath":"components/sections/LgProductSection.jsx"},{"name":"LgContentCallout","sourcePath":"components/sections/LgContentCallout.jsx"},{"name":"MdProductCardLockup","sourcePath":"components/sections/MdProductCardLockup.jsx"},{"name":"Quotes","sourcePath":"components/sections/Quotes.jsx"},{"name":"SmHero","sourcePath":"components/sections/SmHero.jsx"},{"name":"FullTopNav","sourcePath":"components/sections/FullTopNav.jsx"},{"name":"ZLayout","sourcePath":"components/sections/ZLayout.jsx"},{"name":"LimitedTopNav","sourcePath":"components/sections/LimitedTopNav.jsx"},{"name":"StatLockup","sourcePath":"components/sections/StatLockup.jsx"},{"name":"VideoLockup","sourcePath":"components/sections/VideoLockup.jsx"}],"sourceHashes":{"components/core/Button.jsx":"d1ced39f3b38","components/core/CircleCheck.jsx":"249e51ed79d3","components/core/LogoMark.jsx":"efa608faea36","components/core/NavLink.jsx":"2129bbeff7e6","components/core/RoundIconButton.jsx":"ae873660963b","components/core/RoundMinusButton.jsx":"74c261177f81","components/core/RoundPlusButton.jsx":"0dccd5be593f","components/core/Tag.jsx":"8667f5e90c32","components/core/TeamsIcon.jsx":"9cf3cc19596c","components/forms/Checkbox.jsx":"f4306c9159bb","components/forms/Radio.jsx":"4e9365a059f3","components/forms/TextInput.jsx":"fe4d57a126eb","components/forms/Toggle.jsx":"17e87865911a","components/patterns/BulletList.jsx":"5e3a96b1f52d","components/patterns/ButtonLockup.jsx":"2d70b5fdf268","components/patterns/CarouselStep.jsx":"3ec4811d9c57","components/patterns/ContentCard.jsx":"0fc5d3aa0ef7","components/patterns/CoreTypeLockups.jsx":"401f97ad2f2f","components/patterns/CustomerLogo.jsx":"f2a687bf74e0","components/patterns/FAQ.jsx":"6b641cae0f3b","components/patterns/FormLockup.jsx":"59d0a6ec9ffb","components/patterns/HeroImage.jsx":"b9a08aa7450f","components/patterns/HorizontalCoreType.jsx":"cf6b70a5d548","components/patterns/ImageRatio.jsx":"2d6e8ffd1b85","components/patterns/Stat.jsx":"63368912cee5","components/patterns/LayoutGrid.jsx":"997ff94854e9","components/patterns/LogoCarousel.jsx":"ec62cd5a97f9","components/patterns/MdProductCards.jsx":"e331eb3cc667","components/patterns/LgResourceCards.jsx":"1ea6afd9dfbd","components/patterns/SmProductCard.jsx":"ba0db1490474","components/patterns/SmResourceCard.jsx":"570a2e705740","components/patterns/AddedContent.jsx":"000000000000","components/patterns/MdResourceCards.jsx":"000000000001","components/sections/SmContentCardLockup.jsx":"bb70f24934c5","components/sections/FAQs.jsx":"73d0996eff64","components/sections/Footer.jsx":"ee83cadcc2fd","components/sections/LgHero.jsx":"8909b6ebd454","components/sections/LgProductCard.jsx":"def335a736c4","components/sections/LgProductSection.jsx":"57361928dc85","components/sections/LgContentCallout.jsx":"2bb3f45d93f6","components/sections/MdProductCardLockup.jsx":"4527f0f1b09d","components/sections/Quotes.jsx":"897dc806743c","components/sections/SmHero.jsx":"dea53cf4a697","components/sections/FullTopNav.jsx":"707229ec3c0b","components/sections/ZLayout.jsx":"a00247eac14a","components/sections/LimitedTopNav.jsx":"000000000002","components/sections/StatLockup.jsx":"000000000003","components/sections/VideoLockup.jsx":"000000000004","ui_kits/marketing_site/Home.jsx":"220c2fbd10f0","ui_kits/marketing_site/Pricing.jsx":"e0c55a7a91b2","ui_kits/marketing_site/Product.jsx":"cb225a520fa8","ui_kits/marketing_site/Resources.jsx":"196922f7d084"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"HeliographMixpanelDesignSystem_8500f4","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"CircleCheck","sourcePath":"components/core/CircleCheck.jsx"},{"name":"LogoMark","sourcePath":"components/core/LogoMark.jsx"},{"name":"ControlButton","sourcePath":"components/core/ControlButton.jsx"},{"name":"Link","sourcePath":"components/core/Link.jsx"},{"name":"NavLink","sourcePath":"components/core/NavLink.jsx"},{"name":"RoundIconButton","sourcePath":"components/core/RoundIconButton.jsx"},{"name":"RoundMinusButton","sourcePath":"components/core/RoundMinusButton.jsx"},{"name":"RoundPlusButton","sourcePath":"components/core/RoundPlusButton.jsx"},{"name":"PlayHead","sourcePath":"components/core/PlayHead.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"TeamsIcon","sourcePath":"components/core/TeamsIcon.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"TextInput","sourcePath":"components/forms/TextInput.jsx"},{"name":"SearchField","sourcePath":"components/forms/SearchField.jsx"},{"name":"PhoneInput","sourcePath":"components/forms/PhoneInput.jsx"},{"name":"NumberInput","sourcePath":"components/forms/NumberInput.jsx"},{"name":"SegmentedController","sourcePath":"components/forms/SegmentedController.jsx"},{"name":"Toggle","sourcePath":"components/forms/Toggle.jsx"},{"name":"IconTile","sourcePath":"components/core/IconTile.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"MenuItem","sourcePath":"components/navigation/MenuItem.jsx"},{"name":"DropdownMenu","sourcePath":"components/navigation/DropdownMenu.jsx"},{"name":"ContextMenu","sourcePath":"components/navigation/ContextMenu.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"FooterLink","sourcePath":"components/navigation/FooterLink.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"InlineBanner","sourcePath":"components/feedback/InlineBanner.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"LinearProgressBar","sourcePath":"components/feedback/LinearProgressBar.jsx"},{"name":"SteppedProgressBar","sourcePath":"components/feedback/SteppedProgressBar.jsx"},{"name":"Avatar","sourcePath":"components/core/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/patterns/AvatarGroup.jsx"},{"name":"Table","sourcePath":"components/data/Table.jsx"},{"name":"TableHeaderCell","sourcePath":"components/data/Table.jsx"},{"name":"TableCell","sourcePath":"components/data/Table.jsx"},{"name":"TableRow","sourcePath":"components/data/Table.jsx"},{"name":"FeatureTableRow","sourcePath":"components/data/FeatureTableRow.jsx"},{"name":"BulletList","sourcePath":"components/patterns/BulletList.jsx"},{"name":"ButtonLockup","sourcePath":"components/patterns/ButtonLockup.jsx"},{"name":"CarouselStep","sourcePath":"components/patterns/CarouselStep.jsx"},{"name":"ContentCard","sourcePath":"components/patterns/ContentCard.jsx"},{"name":"CoreTypeLockups","sourcePath":"components/patterns/CoreTypeLockups.jsx"},{"name":"CustomerLogo","sourcePath":"components/patterns/CustomerLogo.jsx"},{"name":"FAQ","sourcePath":"components/patterns/FAQ.jsx"},{"name":"FormLockup","sourcePath":"components/patterns/FormLockup.jsx"},{"name":"HeroImage","sourcePath":"components/patterns/HeroImage.jsx"},{"name":"HorizontalCoreType","sourcePath":"components/patterns/HorizontalCoreType.jsx"},{"name":"ImageRatio","sourcePath":"components/patterns/ImageRatio.jsx"},{"name":"Stat","sourcePath":"components/patterns/Stat.jsx"},{"name":"LayoutGrid","sourcePath":"components/patterns/LayoutGrid.jsx"},{"name":"LogoCarousel","sourcePath":"components/patterns/LogoCarousel.jsx"},{"name":"MdProductCards","sourcePath":"components/patterns/MdProductCards.jsx"},{"name":"LgResourceCards","sourcePath":"components/patterns/LgResourceCards.jsx"},{"name":"SmProductCard","sourcePath":"components/patterns/SmProductCard.jsx"},{"name":"SmResourceCard","sourcePath":"components/patterns/SmResourceCard.jsx"},{"name":"AddedContent","sourcePath":"components/patterns/AddedContent.jsx"},{"name":"MdResourceCards","sourcePath":"components/patterns/MdResourceCards.jsx"},{"name":"SmContentCardLockup","sourcePath":"components/sections/SmContentCardLockup.jsx"},{"name":"FAQs","sourcePath":"components/sections/FAQs.jsx"},{"name":"Footer","sourcePath":"components/sections/Footer.jsx"},{"name":"LgHero","sourcePath":"components/sections/LgHero.jsx"},{"name":"LgProductCard","sourcePath":"components/sections/LgProductCard.jsx"},{"name":"LgProductSection","sourcePath":"components/sections/LgProductSection.jsx"},{"name":"LgContentCallout","sourcePath":"components/sections/LgContentCallout.jsx"},{"name":"MdProductCardLockup","sourcePath":"components/sections/MdProductCardLockup.jsx"},{"name":"Quotes","sourcePath":"components/sections/Quotes.jsx"},{"name":"SmHero","sourcePath":"components/sections/SmHero.jsx"},{"name":"FullTopNav","sourcePath":"components/sections/FullTopNav.jsx"},{"name":"ZLayout","sourcePath":"components/sections/ZLayout.jsx"},{"name":"LimitedTopNav","sourcePath":"components/sections/LimitedTopNav.jsx"},{"name":"StatLockup","sourcePath":"components/sections/StatLockup.jsx"},{"name":"VideoLockup","sourcePath":"components/sections/VideoLockup.jsx"}],"sourceHashes":{"components/core/Button.jsx":"d1ced39f3b38","components/core/CircleCheck.jsx":"249e51ed79d3","components/core/LogoMark.jsx":"efa608faea36","components/core/NavLink.jsx":"2129bbeff7e6","components/core/RoundIconButton.jsx":"ae873660963b","components/core/RoundMinusButton.jsx":"74c261177f81","components/core/RoundPlusButton.jsx":"0dccd5be593f","components/core/Tag.jsx":"8667f5e90c32","components/core/TeamsIcon.jsx":"9cf3cc19596c","components/forms/Checkbox.jsx":"f4306c9159bb","components/forms/Radio.jsx":"4e9365a059f3","components/forms/TextInput.jsx":"fe4d57a126eb","components/forms/Toggle.jsx":"17e87865911a","components/patterns/BulletList.jsx":"5e3a96b1f52d","components/patterns/ButtonLockup.jsx":"2d70b5fdf268","components/patterns/CarouselStep.jsx":"3ec4811d9c57","components/patterns/ContentCard.jsx":"0fc5d3aa0ef7","components/patterns/CoreTypeLockups.jsx":"401f97ad2f2f","components/patterns/CustomerLogo.jsx":"f2a687bf74e0","components/patterns/FAQ.jsx":"6b641cae0f3b","components/patterns/FormLockup.jsx":"59d0a6ec9ffb","components/patterns/HeroImage.jsx":"b9a08aa7450f","components/patterns/HorizontalCoreType.jsx":"cf6b70a5d548","components/patterns/ImageRatio.jsx":"2d6e8ffd1b85","components/patterns/Stat.jsx":"63368912cee5","components/patterns/LayoutGrid.jsx":"997ff94854e9","components/patterns/LogoCarousel.jsx":"ec62cd5a97f9","components/patterns/MdProductCards.jsx":"e331eb3cc667","components/patterns/LgResourceCards.jsx":"1ea6afd9dfbd","components/patterns/SmProductCard.jsx":"ba0db1490474","components/patterns/SmResourceCard.jsx":"570a2e705740","components/patterns/AddedContent.jsx":"000000000000","components/patterns/MdResourceCards.jsx":"000000000001","components/sections/SmContentCardLockup.jsx":"bb70f24934c5","components/sections/FAQs.jsx":"73d0996eff64","components/sections/Footer.jsx":"ee83cadcc2fd","components/sections/LgHero.jsx":"8909b6ebd454","components/sections/LgProductCard.jsx":"def335a736c4","components/sections/LgProductSection.jsx":"57361928dc85","components/sections/LgContentCallout.jsx":"2bb3f45d93f6","components/sections/MdProductCardLockup.jsx":"4527f0f1b09d","components/sections/Quotes.jsx":"897dc806743c","components/sections/SmHero.jsx":"dea53cf4a697","components/sections/FullTopNav.jsx":"707229ec3c0b","components/sections/ZLayout.jsx":"a00247eac14a","components/sections/LimitedTopNav.jsx":"000000000002","components/sections/StatLockup.jsx":"000000000003","components/sections/VideoLockup.jsx":"000000000004","ui_kits/marketing_site/Home.jsx":"220c2fbd10f0","ui_kits/marketing_site/Pricing.jsx":"e0c55a7a91b2","ui_kits/marketing_site/Product.jsx":"cb225a520fa8","ui_kits/marketing_site/Resources.jsx":"196922f7d084"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -62,19 +62,47 @@ function SmArrow() {
     fill: "currentColor"
   })));
 }
+function Spinner() {
+  return /*#__PURE__*/React.createElement("svg", {
+    className: "btn__spinner",
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("circle", {
+    className: "btn__spinner-track",
+    cx: "8",
+    cy: "8",
+    r: "7",
+    strokeWidth: "2"
+  }), /*#__PURE__*/React.createElement("path", {
+    className: "btn__spinner-arc",
+    d: "M8 1A7 7 0 0 1 15 8",
+    strokeWidth: "2"
+  }));
+}
 function Button({
   variant = "primary",
   size = "lg",
   onDark = false,
+  loading = false,
   children,
   className,
   disabled,
+  onClick,
   ...props
 }) {
+  const isLoading = loading && variant !== "tertiary";
   return /*#__PURE__*/React.createElement("button", _extends({
-    className: cx("btn", "btn--" + variant, "btn--" + size, onDark && "btn--on-dark", className),
-    disabled: disabled
-  }, props), children, size === "lg" ? /*#__PURE__*/React.createElement(LgArrow, null) : /*#__PURE__*/React.createElement(SmArrow, null));
+    className: cx("btn", "btn--" + variant, "btn--" + size, onDark && "btn--on-dark", isLoading && "btn--loading", className),
+    disabled: disabled,
+    "aria-busy": isLoading || undefined,
+    "aria-disabled": isLoading || undefined,
+    onClick: isLoading ? e => e.preventDefault() : onClick
+  }, props), /*#__PURE__*/React.createElement("span", {
+    className: "btn__label"
+  }, children), size === "lg" ? /*#__PURE__*/React.createElement(LgArrow, null) : /*#__PURE__*/React.createElement(SmArrow, null), isLoading && /*#__PURE__*/React.createElement(Spinner, null));
 }
 Object.assign(__ds_scope, { Button });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/Button.jsx", error: String((e && e.message) || e) }); }
@@ -136,6 +164,111 @@ function LogoMark({
 }
 Object.assign(__ds_scope, { LogoMark });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/LogoMark.jsx", error: String((e && e.message) || e) }); }
+
+// components/core/ControlButton.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const cx = (...a) => a.filter(Boolean).join(" ");
+const abs = src => {
+  try {
+    return new URL(src, document.baseURI).href;
+  } catch (e) {
+    return src;
+  }
+};
+function Chevron() {
+  return /*#__PURE__*/React.createElement("svg", {
+    className: "cb__chevron",
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M5.455 6.909 8 9.455l2.545-2.546",
+    stroke: "currentColor",
+    strokeWidth: "0.667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  }));
+}
+function Icon({
+  icon
+}) {
+  if (!icon) return null;
+  if (typeof icon === "string") return /*#__PURE__*/React.createElement("span", {
+    className: "cb__icon cb__icon--mask",
+    style: {
+      "--cb-icon": `url("${abs(icon)}")`
+    },
+    "aria-hidden": "true"
+  });
+  return /*#__PURE__*/React.createElement("span", {
+    className: "cb__icon",
+    "aria-hidden": "true"
+  }, icon);
+}
+function ControlButton({
+  label,
+  icon,
+  dropdown = false,
+  onDark = false,
+  disabled = false,
+  onClick,
+  onDropdownClick,
+  dropdownLabel = "More options",
+  "aria-label": ariaLabel,
+  className,
+  ...props
+}) {
+  const iconOnly = !!icon && !label;
+  return /*#__PURE__*/React.createElement("div", _extends({
+    className: cx("cb", dropdown && "cb--split", iconOnly && "cb--icon-only", onDark && "cb--on-dark", disabled && "cb--disabled", className)
+  }, props), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "cb__main",
+    disabled: disabled,
+    onClick: onClick,
+    "aria-label": iconOnly ? ariaLabel || "Control" : ariaLabel
+  }, /*#__PURE__*/React.createElement(Icon, {
+    icon: icon
+  }), label && /*#__PURE__*/React.createElement("span", {
+    className: "cb__label"
+  }, label)), dropdown && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "cb__caret",
+    disabled: disabled,
+    onClick: onDropdownClick,
+    "aria-label": dropdownLabel,
+    "aria-haspopup": "menu"
+  }, /*#__PURE__*/React.createElement(Chevron, null)));
+}
+Object.assign(__ds_scope, { ControlButton });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/ControlButton.jsx", error: String((e && e.message) || e) }); }
+
+// components/core/Link.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const cx = (...a) => a.filter(Boolean).join(" ");
+function Link({
+  href = "#",
+  onDark = false,
+  disabled = false,
+  className,
+  children,
+  onClick,
+  ...props
+}) {
+  return /*#__PURE__*/React.createElement("a", _extends({
+    href: disabled ? undefined : href,
+    "aria-disabled": disabled || undefined,
+    tabIndex: disabled ? -1 : undefined,
+    className: cx("link", onDark && "link--on-dark", disabled && "link--disabled", className),
+    onClick: disabled ? e => e.preventDefault() : onClick
+  }, props), children);
+}
+Object.assign(__ds_scope, { Link });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/Link.jsx", error: String((e && e.message) || e) }); }
 
 // components/core/NavLink.jsx
 try { (() => {
@@ -467,37 +600,143 @@ Object.assign(__ds_scope, { Radio });
 
 // components/forms/TextInput.jsx
 try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const cx = (...a) => a.filter(Boolean).join(" ");
-function TextInput({
-  error = false,
-  valid = false,
-  disabled = false,
-  className,
-  ...props
-}) {
-  return /*#__PURE__*/React.createElement("div", {
-    className: cx("text-input", valid && "text-input--valid", error && "text-input--error", disabled && "text-input--disabled", className)
-  }, /*#__PURE__*/React.createElement("input", _extends({
-    type: "text",
-    className: "text-input__field",
-    disabled: disabled
-  }, props)), valid && /*#__PURE__*/React.createElement("svg", {
-    className: "text-input__icon",
-    width: "14",
-    height: "14",
-    viewBox: "0 0 14 14",
-    fill: "none",
-    "aria-hidden": "true"
-  }, /*#__PURE__*/React.createElement("path", {
-    d: "M11.6662 3.5L5.25017 9.9162L2.3338 6.99975",
-    stroke: "var(--interactive-component-text-input-fill-success)",
-    strokeWidth: "2",
-    strokeLinecap: "round"
-  })));
+function TextInput({ error = false, valid = false, disabled = false, onDark = false, className, ...props }) {
+  return /* @__PURE__ */ React.createElement("div", { className: cx("text-input", onDark && "text-input--on-dark", valid && "text-input--valid", error && "text-input--error", disabled && "text-input--disabled", className) }, /* @__PURE__ */ React.createElement("input", { type: "text", className: "text-input__field", disabled, "aria-invalid": error || void 0, ...props }), valid && /* @__PURE__ */ React.createElement("svg", { className: "text-input__icon", width: "14", height: "14", viewBox: "0 0 14 14", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M11.6662 3.5L5.25017 9.9162L2.3338 6.99975", stroke: "var(--interactive-component-text-input-fill-success)", strokeWidth: "2", strokeLinecap: "round" })));
 }
 Object.assign(__ds_scope, { TextInput });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/TextInput.jsx", error: String((e && e.message) || e) }); }
+
+// components/forms/SearchField.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function SearchField({ error = false, valid = false, disabled = false, onDark = false, placeholder = "Search", className, ...props }) {
+  return /* @__PURE__ */ React.createElement("div", { role: "search", className: cx("text-input", "search-field", onDark && "text-input--on-dark", valid && "text-input--valid", error && "text-input--error", disabled && "text-input--disabled", className) }, /* @__PURE__ */ React.createElement("input", { type: "search", className: "text-input__field search-field__field", placeholder, disabled, "aria-invalid": error || void 0, ...props }), valid && /* @__PURE__ */ React.createElement("svg", { className: "text-input__icon", width: "14", height: "14", viewBox: "0 0 14 14", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M11.6662 3.5L5.25017 9.9162L2.3338 6.99975", stroke: "var(--interactive-component-text-input-fill-success)", strokeWidth: "2", strokeLinecap: "round" })));
+}
+Object.assign(__ds_scope, { SearchField });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/SearchField.jsx", error: String((e && e.message) || e) }); }
+
+// components/forms/PhoneInput.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const FlagUS = () => /* @__PURE__ */ React.createElement("svg", { width: "21", height: "14", viewBox: "0 0 21 14", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M0 0H21V14H0V0Z", fill: "#FFFFFF" }), /* @__PURE__ */ React.createElement("path", { d: "M0 0H21V1.06433H0V0ZM0 2.16959H21V3.23392H0V2.16959ZM0 4.29825H21V5.40351H0V4.29825ZM0 6.46784H21V7.53216H0V6.46784ZM0 8.63743H21V9.70175H0V8.63743ZM0 10.7661H21V11.8304H0V10.7661ZM0 12.9357H21V14H0V12.9357Z", fill: "#D80027" }), /* @__PURE__ */ React.createElement("path", { d: "M0 0H10.5205V7.53216H0V0Z", fill: "#2E52B2" }), /* @__PURE__ */ React.createElement("path", { d: "M1.96479 5.69007L1.80105 5.15791L1.59637 5.69007H1.06421L1.5145 6.01756L1.35076 6.50879L1.80105 6.22224L2.21041 6.50879L2.04667 6.01756L2.49696 5.69007H1.96479ZM4.25719 5.69007L4.09345 5.15791L3.92971 5.69007H3.39754L3.8069 6.01756L3.64316 6.50879L4.09345 6.22224L4.54374 6.50879L4.38 6.01756L4.78935 5.69007H4.25719ZM6.59052 5.69007L6.38585 5.15791L6.2221 5.69007H5.68994L6.14023 6.01756L5.97649 6.50879L6.38585 6.22224L6.83614 6.50879L6.6724 6.01756L7.12269 5.69007H6.59052ZM8.88292 5.69007L8.71918 5.15791L8.55544 5.69007H7.98234L8.43263 6.01756L8.26889 6.50879L8.71918 6.22224L9.16947 6.50879L8.96479 6.01756L9.41509 5.69007H8.88292ZM4.09345 3.07019L3.92971 3.60235H3.39754L3.8069 3.92984L3.64316 4.462L4.09345 4.13452L4.54374 4.462L4.38 3.92984L4.78935 3.60235H4.25719L4.09345 3.07019ZM1.80105 3.07019L1.59637 3.60235H1.06421L1.5145 3.92984L1.35076 4.462L1.80105 4.13452L2.21041 4.462L2.04667 3.92984L2.49696 3.60235H1.96479L1.80105 3.07019ZM6.38585 3.07019L6.2221 3.60235H5.68994L6.14023 3.92984L5.97649 4.462L6.38585 4.13452L6.83614 4.462L6.6724 3.92984L7.12269 3.60235H6.59052L6.38585 3.07019ZM8.71918 3.07019L8.55544 3.60235H7.98234L8.43263 3.92984L8.26889 4.462L8.71918 4.13452L9.16947 4.462L8.96479 3.92984L9.41509 3.60235H8.88292L8.71918 3.07019ZM1.80105 1.02341L1.59637 1.51464H1.06421L1.5145 1.84212L1.35076 2.37428L1.80105 2.0468L2.21041 2.37428L2.04667 1.84212L2.49696 1.51464H1.96479L1.80105 1.02341ZM4.09345 1.02341L3.92971 1.51464H3.39754L3.8069 1.84212L3.64316 2.37428L4.09345 2.0468L4.54374 2.37428L4.38 1.84212L4.78935 1.51464H4.25719L4.09345 1.02341ZM6.38585 1.02341L6.2221 1.51464H5.68994L6.14023 1.84212L5.97649 2.37428L6.38585 2.0468L6.83614 2.37428L6.6724 1.84212L7.12269 1.51464H6.59052L6.38585 1.02341ZM8.71918 1.02341L8.55544 1.51464H7.98234L8.43263 1.84212L8.26889 2.37428L8.71918 2.0468L9.16947 2.37428L8.96479 1.84212L9.41509 1.51464H8.88292L8.71918 1.02341Z", fill: "#FFFFFF" }));
+function PhoneInput({ dialCode = "+1", flag, countryLabel = "United States", countryOpen = false, onCountryClick, error = false, valid = false, disabled = false, onDark = false, placeholder = "(555) 000-0000", className, ...props }) {
+  const flagNode = flag == null ? /* @__PURE__ */ React.createElement(FlagUS, null) : typeof flag === "string" ? /* @__PURE__ */ React.createElement("img", { src: flag, alt: "", width: "21", height: "14" }) : flag;
+  return /* @__PURE__ */ React.createElement("div", { className: cx("text-input", "phone-input", onDark && "text-input--on-dark", valid && "text-input--valid", error && "text-input--error", disabled && "text-input--disabled", className) }, /* @__PURE__ */ React.createElement("div", { className: "phone-input__country" }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "country-trigger", "aria-haspopup": "listbox", "aria-expanded": countryOpen, "aria-label": `Country code: ${countryLabel} ${dialCode}`, disabled, onClick: onCountryClick }, /* @__PURE__ */ React.createElement("span", { className: "country-trigger__flag" }, flagNode), /* @__PURE__ */ React.createElement("span", { className: "country-trigger__code" }, dialCode), /* @__PURE__ */ React.createElement("svg", { className: "country-trigger__chevron", width: "12", height: "12", viewBox: "0 0 12 12", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: countryOpen ? "M3 7.5L6 4.5L9 7.5" : "M3 4.5L6 7.5L9 4.5", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round" }))), /* @__PURE__ */ React.createElement("span", { className: "phone-input__divider", "aria-hidden": "true" })), /* @__PURE__ */ React.createElement("input", { type: "tel", autoComplete: "tel-national", className: "text-input__field", placeholder, disabled, "aria-invalid": error || void 0, ...props }), valid && /* @__PURE__ */ React.createElement("svg", { className: "text-input__icon", width: "14", height: "14", viewBox: "0 0 14 14", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M11.6662 3.5L5.25017 9.9162L2.3338 6.99975", stroke: "var(--interactive-component-text-input-fill-success)", strokeWidth: "2", strokeLinecap: "round" })));
+}
+Object.assign(__ds_scope, { PhoneInput });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/PhoneInput.jsx", error: String((e && e.message) || e) }); }
+
+// components/forms/NumberInput.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function NumberInput({ value, defaultValue = 0, min, max, step = 1, onChange, error = false, valid = false, disabled = false, onDark = false, decrementLabel = "Decrease", incrementLabel = "Increase", className, ...props }) {
+  const controlled = value !== void 0;
+  const [inner, setInner] = React.useState(defaultValue);
+  const current = controlled ? value : inner;
+  const clamp = (n) => {
+    if (min != null && n < min) n = min;
+    if (max != null && n > max) n = max;
+    return n;
+  };
+  const commit = (n) => {
+    if (!controlled) setInner(n);
+    if (onChange) onChange(n);
+  };
+  const num = Number(current);
+  const stepBy = (dir) => {
+    const base = Number.isFinite(num) ? num : 0;
+    const d = (String(step).split(".")[1] || "").length;
+    commit(clamp(Number((base + dir * step).toFixed(d))));
+  };
+  const atMin = min != null && Number.isFinite(num) && num <= min;
+  const atMax = max != null && Number.isFinite(num) && num >= max;
+  return /* @__PURE__ */ React.createElement("div", { className: cx("text-input", "number-input", onDark && "text-input--on-dark", valid && "text-input--valid", error && "text-input--error", disabled && "text-input--disabled", className) }, /* @__PURE__ */ React.createElement(
+    "input",
+    {
+      type: "number",
+      inputMode: "decimal",
+      className: "text-input__field number-input__field",
+      value: current,
+      min,
+      max,
+      step,
+      disabled,
+      "aria-invalid": error || void 0,
+      onChange: (e) => {
+        const v = e.target.value;
+        commit(v === "" ? "" : Number(v));
+      },
+      ...props
+    }
+  ), valid && /* @__PURE__ */ React.createElement("svg", { className: "text-input__icon", width: "14", height: "14", viewBox: "0 0 14 14", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M11.6662 3.5L5.25017 9.9162L2.3338 6.99975", stroke: "var(--interactive-component-text-input-fill-success)", strokeWidth: "2", strokeLinecap: "round" })), /* @__PURE__ */ React.createElement("div", { className: "number-input__stepper" }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "step-button", "aria-label": decrementLabel, disabled: disabled || atMin, onClick: () => stepBy(-1) }, /* @__PURE__ */ React.createElement("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M7.67993 12H16.3199", stroke: "currentColor", strokeLinecap: "round" }))), /* @__PURE__ */ React.createElement("span", { className: "number-input__divider", "aria-hidden": "true" }), /* @__PURE__ */ React.createElement("button", { type: "button", className: "step-button", "aria-label": incrementLabel, disabled: disabled || atMax, onClick: () => stepBy(1) }, /* @__PURE__ */ React.createElement("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M6.54541 12H17.4545M12 17.4545V6.54541", stroke: "currentColor", strokeLinecap: "round" })))));
+}
+Object.assign(__ds_scope, { NumberInput });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/NumberInput.jsx", error: String((e && e.message) || e) }); }
+
+// components/forms/SegmentedController.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const norm = (o) => typeof o === "object" && o !== null ? { label: o.label, value: o.value !== void 0 ? o.value : o.label, disabled: !!o.disabled } : { label: String(o), value: o, disabled: false };
+function SegmentedController({ options = ["Monthly", "Annual"], value, defaultValue, onChange, onDark = false, error = false, disabled = false, "aria-label": ariaLabel = "Options", className, ...props }) {
+  const opts = options.map(norm);
+  const controlled = value !== void 0;
+  const [inner, setInner] = React.useState(defaultValue !== void 0 ? defaultValue : opts[0] && opts[0].value);
+  const current = controlled ? value : inner;
+  const select = (v) => {
+    if (!controlled) setInner(v);
+    if (onChange) onChange(v);
+  };
+  const enabled = opts.filter((o) => !disabled && !o.disabled);
+  const tabValue = enabled.some((o) => o.value === current) ? current : enabled[0] && enabled[0].value;
+  const onKeyDown = (e, i) => {
+    const keys = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+    if (!(e.key in keys) && e.key !== "Home" && e.key !== "End") return;
+    e.preventDefault();
+    const idx = opts.map((o, j) => j).filter((j) => !disabled && !opts[j].disabled);
+    if (!idx.length) return;
+    let pos = idx.indexOf(i);
+    if (e.key === "Home") pos = 0;
+    else if (e.key === "End") pos = idx.length - 1;
+    else pos = (pos + keys[e.key] + idx.length) % idx.length;
+    const next = idx[pos];
+    select(opts[next].value);
+    const btn = e.currentTarget.parentNode.children[next];
+    if (btn) btn.focus();
+  };
+  return /* @__PURE__ */ React.createElement(
+    "div",
+    {
+      role: "radiogroup",
+      "aria-label": ariaLabel,
+      "aria-invalid": error || void 0,
+      "aria-disabled": disabled || void 0,
+      className: cx("segmented-controller", onDark && "segmented-controller--on-dark", error && "segmented-controller--error", disabled && "segmented-controller--disabled", className),
+      ...props
+    },
+    opts.map((o, i) => {
+      const sel = o.value === current;
+      const off = disabled || o.disabled;
+      return /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          key: String(o.value),
+          type: "button",
+          role: "radio",
+          "aria-checked": sel,
+          disabled: off,
+          tabIndex: o.value === tabValue ? 0 : -1,
+          className: cx("segmented-controller__option", sel && "segmented-controller__option--selected"),
+          onClick: () => select(o.value),
+          onKeyDown: (e) => onKeyDown(e, i)
+        },
+        o.label
+      );
+    })
+  );
+}
+Object.assign(__ds_scope, { SegmentedController });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/SegmentedController.jsx", error: String((e && e.message) || e) }); }
 
 // components/forms/Toggle.jsx
 try { (() => {
@@ -532,6 +771,463 @@ function Toggle({
 }
 Object.assign(__ds_scope, { Toggle });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/Toggle.jsx", error: String((e && e.message) || e) }); }
+
+// components/core/IconTile.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const abs = (src) => {
+  try {
+    return new URL(src, document.baseURI).href;
+  } catch (e) {
+    return src;
+  }
+};
+const TargetIcon = () => /* @__PURE__ */ React.createElement("svg", { width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { fillRule: "evenodd", clipRule: "evenodd", fill: "currentColor", d: "M13.8359 14.625C14.3 14.625 14.7451 14.8095 15.0732 15.1377L18.6982 18.7627C19.8005 19.8651 19.0199 21.7499 17.4609 21.75H6.53906C4.98011 21.7499 4.19947 19.8651 5.30176 18.7627L8.92676 15.1377C9.25491 14.8095 9.69999 14.625 10.1641 14.625H13.8359ZM10.1641 16.125C10.0978 16.125 10.0342 16.1514 9.9873 16.1982L6.3623 19.8232C6.20496 19.9807 6.31647 20.2499 6.53906 20.25H17.4609C17.6835 20.2499 17.795 19.9807 17.6377 19.8232L14.0127 16.1982C13.9659 16.1514 13.9022 16.125 13.8359 16.125H10.1641Z" }), /* @__PURE__ */ React.createElement("path", { fillRule: "evenodd", clipRule: "evenodd", fill: "currentColor", d: "M2.25 7.66406C2.25014 6.10514 4.13489 5.32448 5.2373 6.42676L8.8623 10.0518C9.19045 10.3799 9.37495 10.825 9.375 11.2891V12.7109C9.37496 13.175 9.19045 13.6201 8.8623 13.9482L5.2373 17.5732C4.13489 18.6755 2.25012 17.8949 2.25 16.3359V7.66406ZM4.17676 7.4873C4.0193 7.32998 3.75014 7.44149 3.75 7.66406V16.3359C3.75012 16.5585 4.01929 16.67 4.17676 16.5127L7.80176 12.8877C7.8486 12.8408 7.87496 12.7772 7.875 12.7109V11.2891C7.87495 11.2228 7.8486 11.1591 7.80176 11.1123L4.17676 7.4873Z" }), /* @__PURE__ */ React.createElement("path", { fillRule: "evenodd", clipRule: "evenodd", fill: "currentColor", d: "M18.7627 6.42676C19.8651 5.32448 21.7499 6.10514 21.75 7.66406V16.3359C21.7499 17.8949 19.8651 18.6755 18.7627 17.5732L15.1377 13.9482C14.8095 13.6201 14.625 13.175 14.625 12.7109V11.2891C14.625 10.825 14.8095 10.3799 15.1377 10.0518L18.7627 6.42676ZM20.25 7.66406C20.2499 7.44149 19.9807 7.32998 19.8232 7.4873L16.1982 11.1123C16.1514 11.1591 16.125 11.2228 16.125 11.2891V12.7109C16.125 12.7772 16.1514 12.8408 16.1982 12.8877L19.8232 16.5127C19.9807 16.67 20.2499 16.5585 20.25 16.3359V7.66406Z" }), /* @__PURE__ */ React.createElement("path", { fillRule: "evenodd", clipRule: "evenodd", fill: "currentColor", d: "M17.4609 2.25C19.0199 2.25014 19.8005 4.13489 18.6982 5.2373L15.0732 8.8623C14.7451 9.19045 14.3 9.37495 13.8359 9.375H10.1641C9.69999 9.37496 9.25491 9.19045 8.92676 8.8623L5.30176 5.2373C4.19947 4.13489 4.98011 2.25012 6.53906 2.25H17.4609ZM6.53906 3.75C6.31647 3.75012 6.20496 4.01929 6.3623 4.17676L9.9873 7.80176C10.0342 7.8486 10.0978 7.87496 10.1641 7.875H13.8359C13.9022 7.87495 13.9659 7.8486 14.0127 7.80176L17.6377 4.17676C17.795 4.0193 17.6835 3.75014 17.4609 3.75H6.53906Z" }));
+function IconTile({ color = "purple", onDark = false, icon, label, className, style, ...props }) {
+  const isSrc = typeof icon === "string";
+  const glyph = icon == null ? /* @__PURE__ */ React.createElement(TargetIcon, null) : isSrc ? /* @__PURE__ */ React.createElement("span", { className: "icon-tile__mask", "aria-hidden": "true" }) : icon;
+  return /* @__PURE__ */ React.createElement(
+    "span",
+    {
+      role: label ? "img" : void 0,
+      "aria-label": label,
+      "aria-hidden": label ? void 0 : "true",
+      className: cx("icon-tile", "icon-tile--" + color, onDark && "icon-tile--on-dark", className),
+      style: isSrc ? { ...style, "--icon-tile-src": `url("${abs(icon)}")` } : style,
+      ...props
+    },
+    glyph
+  );
+}
+Object.assign(__ds_scope, { IconTile });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/IconTile.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/Tabs.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const norm = (o) => typeof o === "object" && o !== null ? { label: o.label, value: o.value !== void 0 ? o.value : o.label, disabled: !!o.disabled, error: !!o.error, id: o.id, controls: o.controls } : { label: String(o), value: o, disabled: false, error: false };
+function Tabs({ tabs = ["Overview", "Reports", "Settings"], value, defaultValue, onChange, onDark = false, "aria-label": ariaLabel = "Tabs", className, ...props }) {
+  const opts = tabs.map(norm);
+  const controlled = value !== void 0;
+  const [inner, setInner] = React.useState(defaultValue !== void 0 ? defaultValue : (opts.find((o) => !o.disabled) || {}).value);
+  const current = controlled ? value : inner;
+  const select = (v) => {
+    if (!controlled) setInner(v);
+    if (onChange) onChange(v);
+  };
+  const onKeyDown = (e, i) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (step === void 0 && e.key !== "Home" && e.key !== "End") return;
+    e.preventDefault();
+    const idx = opts.map((o, j) => j).filter((j) => !opts[j].disabled);
+    if (!idx.length) return;
+    let pos = idx.indexOf(i);
+    pos = e.key === "Home" ? 0 : e.key === "End" ? idx.length - 1 : (pos + step + idx.length) % idx.length;
+    const next = idx[pos];
+    select(opts[next].value);
+    const btn = e.currentTarget.parentNode.children[next];
+    if (btn) btn.focus();
+  };
+  return /* @__PURE__ */ React.createElement("div", { role: "tablist", "aria-label": ariaLabel, className: cx("tabs", onDark && "tabs--on-dark", className), ...props }, opts.map((o, i) => {
+    const sel = o.value === current;
+    return /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        key: String(o.value),
+        type: "button",
+        role: "tab",
+        id: o.id,
+        "aria-controls": o.controls,
+        "aria-selected": sel,
+        "aria-invalid": o.error || void 0,
+        disabled: o.disabled,
+        tabIndex: sel ? 0 : -1,
+        className: cx("tabs__tab", sel && "tabs__tab--active", o.error && "tabs__tab--error"),
+        onClick: () => select(o.value),
+        onKeyDown: (e) => onKeyDown(e, i)
+      },
+      o.label
+    );
+  }));
+}
+Object.assign(__ds_scope, { Tabs });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Tabs.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/MenuItem.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const abs = (src) => {
+  try {
+    return new URL(src, document.baseURI).href;
+  } catch (e) {
+    return src;
+  }
+};
+function MenuItem({ label, children, header = false, chevron = true, active = false, disabled = false, icon, href, onClick, role = "menuitem", className, ...props }) {
+  const Tag = href && !disabled ? "a" : "button";
+  const iconNode = icon == null ? null : typeof icon === "string" ? /* @__PURE__ */ React.createElement("span", { className: "menu-item__icon menu-item__icon--mask", style: { "--menu-item-icon": `url("${abs(icon)}")` }, "aria-hidden": "true" }) : /* @__PURE__ */ React.createElement("span", { className: "menu-item__icon", "aria-hidden": "true" }, icon);
+  return /* @__PURE__ */ React.createElement(
+    Tag,
+    {
+      role,
+      href: Tag === "a" ? href : void 0,
+      type: Tag === "button" ? "button" : void 0,
+      disabled: Tag === "button" ? disabled : void 0,
+      "aria-disabled": disabled || void 0,
+      "aria-expanded": chevron && active ? true : void 0,
+      className: cx("menu-item", header && "menu-item--header", chevron && "menu-item--chevron", active && "menu-item--active", disabled && "menu-item--disabled", className),
+      onClick: disabled ? void 0 : onClick,
+      ...props
+    },
+    iconNode,
+    /* @__PURE__ */ React.createElement("span", { className: "menu-item__label" }, label != null ? label : children),
+    chevron && /* @__PURE__ */ React.createElement("svg", { className: "menu-item__chevron", width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: active ? "M8.18164 10.3636L11.9998 14.1818L15.818 10.3636" : "M10.3638 8.18182L14.182 12L10.3638 15.8182", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round" }))
+  );
+}
+Object.assign(__ds_scope, { MenuItem });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/MenuItem.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/DropdownMenu.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function DropdownMenu({ items = [], "aria-label": ariaLabel = "Menu", className, children, ...props }) {
+  const onKeyDown = (e) => {
+    const step = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+    if (step === void 0 && e.key !== "Home" && e.key !== "End") return;
+    const els = [...e.currentTarget.querySelectorAll('[role="menuitem"]:not([disabled]):not([aria-disabled="true"])')];
+    if (!els.length) return;
+    e.preventDefault();
+    let i = els.indexOf(document.activeElement);
+    i = e.key === "Home" ? 0 : e.key === "End" ? els.length - 1 : (i + step + els.length) % els.length;
+    els[i].focus();
+  };
+  return /* @__PURE__ */ React.createElement("div", { role: "menu", "aria-label": ariaLabel, className: cx("menu-panel", "dropdown-menu", className), onKeyDown, ...props }, items.map((it, i) => {
+    const o = typeof it === "string" ? { label: it } : it;
+    const { key, ...rest } = o;
+    return /* @__PURE__ */ React.createElement(__ds_scope.MenuItem, { key: key != null ? key : i, chevron: false, ...rest });
+  }), children);
+}
+Object.assign(__ds_scope, { DropdownMenu });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/DropdownMenu.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/ContextMenu.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function ContextMenu({ items = [], "aria-label": ariaLabel = "Menu", className, children, ...props }) {
+  const onKeyDown = (e) => {
+    const step = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+    if (step === void 0 && e.key !== "Home" && e.key !== "End") return;
+    const els = [...e.currentTarget.querySelectorAll('[role="menuitem"]:not([disabled]):not([aria-disabled="true"])')];
+    if (!els.length) return;
+    e.preventDefault();
+    let i = els.indexOf(document.activeElement);
+    i = e.key === "Home" ? 0 : e.key === "End" ? els.length - 1 : (i + step + els.length) % els.length;
+    els[i].focus();
+  };
+  return /* @__PURE__ */ React.createElement("div", { role: "menu", "aria-label": ariaLabel, className: cx("menu-panel", "context-menu", className), onKeyDown, ...props }, items.map((it, i) => {
+    const o = typeof it === "string" ? { label: it } : it;
+    const { key, ...rest } = o;
+    return /* @__PURE__ */ React.createElement(__ds_scope.MenuItem, { key: key != null ? key : i, chevron: false, ...rest });
+  }), children);
+}
+Object.assign(__ds_scope, { ContextMenu });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/ContextMenu.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/Breadcrumb.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const Sep = () => /* @__PURE__ */ React.createElement("svg", { className: "breadcrumb__sep", width: "16", height: "16", viewBox: "0 0 16 16", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M10.3635 7.99997C10.3642 8.14475 10.3065 8.28369 10.2035 8.38543L6.56713 12.0218C6.34807 12.1715 6.05305 12.1419 5.86814 11.9516C5.68323 11.7613 5.66208 11.4655 5.81804 11.2509L9.04713 7.99997L5.81804 4.74906C5.68124 4.53808 5.7064 4.26092 5.87895 4.07802C6.0515 3.89512 6.32672 3.85387 6.54531 3.97815L10.1817 7.61452C10.2927 7.71251 10.3585 7.85194 10.3635 7.99997Z", fill: "currentColor" }));
+function Breadcrumb({ items = [], maxItems, onDark = false, "aria-label": ariaLabel = "Breadcrumb", className, ...props }) {
+  let list = items.map((it) => typeof it === "string" ? { label: it } : it);
+  if (maxItems && list.length > maxItems && maxItems >= 2) {
+    list = [list[0], { truncated: true }, ...list.slice(list.length - (maxItems - 1))];
+  }
+  const last = list.length - 1;
+  const curIdx = list.findIndex((it) => it.current);
+  const current = curIdx >= 0 ? curIdx : last;
+  return /* @__PURE__ */ React.createElement("nav", { "aria-label": ariaLabel, className: cx("breadcrumb", onDark && "breadcrumb--on-dark", className), ...props }, /* @__PURE__ */ React.createElement("ol", { className: "breadcrumb__list" }, list.map((it, i) => {
+    const isCur = i === current;
+    const cls = cx("breadcrumb__item", isCur && "breadcrumb__item--current", it.upcoming && "breadcrumb__item--upcoming", it.truncated && "breadcrumb__item--truncated");
+    let body;
+    if (it.truncated) body = /* @__PURE__ */ React.createElement("span", { className: "breadcrumb__label", "aria-label": "More pages" }, "\u2026");
+    else if (isCur || it.upcoming || !it.href) body = /* @__PURE__ */ React.createElement("span", { className: "breadcrumb__label", "aria-current": isCur ? "page" : void 0 }, it.label);
+    else body = /* @__PURE__ */ React.createElement("a", { className: "breadcrumb__label breadcrumb__link", href: it.href, onClick: it.onClick }, it.label);
+    return /* @__PURE__ */ React.createElement("li", { key: i, className: cls }, body, i < last && /* @__PURE__ */ React.createElement(Sep, null));
+  })));
+}
+Object.assign(__ds_scope, { Breadcrumb });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Breadcrumb.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/Pagination.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function pages(cur, count, sib) {
+  const out = [];
+  const lo = Math.max(2, cur - sib), hi = Math.min(count - 1, cur + sib);
+  out.push(1);
+  if (lo > 2) out.push("\u2026l");
+  for (let p = lo; p <= hi; p++) out.push(p);
+  if (hi < count - 1) out.push("\u2026r");
+  if (count > 1) out.push(count);
+  return out;
+}
+function Pagination({ page = 1, pageCount = 1, onChange, siblingCount = 1, onDark = false, getHref, "aria-label": ariaLabel = "Pagination", className, ...props }) {
+  const go = (p, e) => {
+    if (p < 1 || p > pageCount || p === page) return;
+    if (onChange) {
+      if (!getHref && e) e.preventDefault();
+      onChange(p);
+    }
+  };
+  const Num = ({ p }) => {
+    const cur = p === page;
+    const cls = cx("pagination__page", cur && "pagination__page--current");
+    if (getHref) return /* @__PURE__ */ React.createElement("a", { className: cls, href: getHref(p), "aria-current": cur ? "page" : void 0, "aria-label": `Page ${p}`, onClick: (e) => go(p, e) }, p);
+    return /* @__PURE__ */ React.createElement("button", { type: "button", className: cls, "aria-current": cur ? "page" : void 0, "aria-label": `Page ${p}`, onClick: (e) => go(p, e) }, p);
+  };
+  const Arrow = ({ dir }) => {
+    const target = dir === "left" ? page - 1 : page + 1;
+    const off = target < 1 || target > pageCount;
+    const label = dir === "left" ? "Previous page" : "Next page";
+    return /* @__PURE__ */ React.createElement(__ds_scope.RoundIconButton, { size: "sm", direction: dir, onDark, disabled: off, "aria-label": label, onClick: (e) => go(target, e) });
+  };
+  return /* @__PURE__ */ React.createElement("nav", { "aria-label": ariaLabel, className: cx("pagination", onDark && "pagination--on-dark", className), ...props }, /* @__PURE__ */ React.createElement(Arrow, { dir: "left" }), /* @__PURE__ */ React.createElement("ol", { className: "pagination__pages" }, pages(page, pageCount, siblingCount).map((p) => typeof p === "string" ? /* @__PURE__ */ React.createElement("li", { key: p, className: "pagination__ellipsis", "aria-hidden": "true" }, "\u2026") : /* @__PURE__ */ React.createElement("li", { key: p }, /* @__PURE__ */ React.createElement(Num, { p })))), /* @__PURE__ */ React.createElement(Arrow, { dir: "right" }));
+}
+Object.assign(__ds_scope, { Pagination });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/Pagination.jsx", error: String((e && e.message) || e) }); }
+
+// components/navigation/FooterLink.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function FooterLink({ href = "#", variant = "default", className, children, ...props }) {
+  return /* @__PURE__ */ React.createElement("a", { href, className: cx("footer-link", "footer-link--" + variant, className), ...props }, /* @__PURE__ */ React.createElement("span", { className: "footer-link__label" }, children), /* @__PURE__ */ React.createElement("svg", { className: "footer-link__icon", width: "6", height: "8", viewBox: "0 0 6 8", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M5.10275 3.89767L0.922637 7.77651L0 6.87271L2.52313 4.61319L3.39722 3.88867L2.52313 3.16333L0 0.922636L0.922637 0L5.10275 3.89767Z", fill: "currentColor" })));
+}
+Object.assign(__ds_scope, { FooterLink });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/navigation/FooterLink.jsx", error: String((e && e.message) || e) }); }
+
+// components/feedback/Tooltip.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function Tooltip({ placement = "top", onDark = false, children, label, id, className, ...props }) {
+  return /* @__PURE__ */ React.createElement("div", { role: "tooltip", id, className: cx("tooltip", "tooltip--" + placement, onDark && "tooltip--on-dark", className), ...props }, /* @__PURE__ */ React.createElement("span", { className: "tooltip__bubble" }, label != null ? label : children), /* @__PURE__ */ React.createElement("span", { className: "tooltip__arrow", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("svg", { width: "25", height: "11", viewBox: "0 0 25 11", fill: "none" }, /* @__PURE__ */ React.createElement("path", { d: "M24.0416 0L14.8492 9.19239C13.2871 10.7545 10.7545 10.7545 9.19239 9.19239L0 0H24.0416Z", fill: "currentColor" }))));
+}
+Object.assign(__ds_scope, { Tooltip });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/Tooltip.jsx", error: String((e && e.message) || e) }); }
+
+// components/feedback/InlineBanner.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const ICONS = {
+  information: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M19.909 12C19.909 16.3681 16.368 19.9091 11.9999 19.9091C7.63184 19.9091 4.09082 16.3681 4.09082 12C4.09082 7.63193 7.63184 4.09091 11.9999 4.09091C16.368 4.09091 19.909 7.63193 19.909 12Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M12 11.1818V15.8182", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M12 9.21819C12.5121 9.21819 12.9273 8.80304 12.9273 8.29092C12.9273 7.7788 12.5121 7.36365 12 7.36365C11.4879 7.36365 11.0728 7.7788 11.0728 8.29092C11.0728 8.80304 11.4879 9.21819 12 9.21819Z", fill: "currentColor" })),
+  error: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M19.909 12C19.909 16.3681 16.368 19.9091 11.9999 19.9091C7.63184 19.9091 4.09082 16.3681 4.09082 12C4.09082 7.63193 7.63184 4.09091 11.9999 4.09091C16.368 4.09091 19.909 7.63193 19.909 12Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M9.27246 9.27273L14.727 14.7273M14.727 9.27273L9.27246 14.7273", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" })),
+  warning: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M12 9.81817V13.3636M10.5818 4.90908C10.7253 4.65983 10.9319 4.4528 11.1809 4.30884C11.4299 4.16488 11.7124 4.08908 12 4.08908C12.2876 4.08908 12.5701 4.16488 12.8191 4.30884C13.068 4.4528 13.2747 4.65983 13.4181 4.90908L20.0727 16.6364C20.2164 16.8852 20.292 17.1675 20.2919 17.4548C20.2919 17.7421 20.2162 18.0244 20.0724 18.2732C19.9287 18.522 19.722 18.7285 19.4731 18.8721C19.2242 19.0156 18.9418 19.0911 18.6545 19.0909H5.34542C5.05809 19.0911 4.77578 19.0156 4.52687 18.8721C4.27797 18.7285 4.07125 18.522 3.9275 18.2732C3.78376 18.0244 3.70805 17.7421 3.70801 17.4548C3.70796 17.1675 3.78357 16.8852 3.92724 16.6364L10.5818 4.90908Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M12 16.8545C12.5121 16.8545 12.9273 16.4394 12.9273 15.9273C12.9273 15.4152 12.5121 15 12 15C11.4879 15 11.0728 15.4152 11.0728 15.9273C11.0728 16.4394 11.4879 16.8545 12 16.8545Z", fill: "currentColor" })),
+  success: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M19.909 12C19.909 16.3681 16.368 19.9091 11.9999 19.9091C7.63184 19.9091 4.09082 16.3681 4.09082 12C4.09082 7.63193 7.63184 4.09091 11.9999 4.09091C16.368 4.09091 19.909 7.63193 19.909 12Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M8.5 12.25L10.75 14.5L15.5 9.75", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }))
+};
+const StatusIcon = ({ status }) => /* @__PURE__ */ React.createElement("svg", { width: "16", height: "16", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, ICONS[status] || ICONS.information);
+function InlineBanner({ status = "information", headline, children, onDark = false, icon, role, className, ...props }) {
+  return /* @__PURE__ */ React.createElement("div", { role: role || (status === "error" ? "alert" : "status"), className: cx("inline-banner", "inline-banner--" + status, onDark && "inline-banner--on-dark", className), ...props }, /* @__PURE__ */ React.createElement("span", { className: "inline-banner__icon" }, icon !== void 0 ? icon : /* @__PURE__ */ React.createElement(StatusIcon, { status })), /* @__PURE__ */ React.createElement("div", { className: "inline-banner__text" }, headline && /* @__PURE__ */ React.createElement("p", { className: "inline-banner__headline" }, headline), children != null && /* @__PURE__ */ React.createElement("div", { className: "inline-banner__body" }, children)));
+}
+Object.assign(__ds_scope, { InlineBanner });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/InlineBanner.jsx", error: String((e && e.message) || e) }); }
+
+// components/feedback/Toast.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const ICONS = {
+  information: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M19.909 12C19.909 16.3681 16.368 19.9091 11.9999 19.9091C7.63184 19.9091 4.09082 16.3681 4.09082 12C4.09082 7.63193 7.63184 4.09091 11.9999 4.09091C16.368 4.09091 19.909 7.63193 19.909 12Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M12 11.1818V15.8182", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M12 9.21819C12.5121 9.21819 12.9273 8.80304 12.9273 8.29092C12.9273 7.7788 12.5121 7.36365 12 7.36365C11.4879 7.36365 11.0728 7.7788 11.0728 8.29092C11.0728 8.80304 11.4879 9.21819 12 9.21819Z", fill: "currentColor" })),
+  error: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M19.909 12C19.909 16.3681 16.368 19.9091 11.9999 19.9091C7.63184 19.9091 4.09082 16.3681 4.09082 12C4.09082 7.63193 7.63184 4.09091 11.9999 4.09091C16.368 4.09091 19.909 7.63193 19.909 12Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M9.27246 9.27273L14.727 14.7273M14.727 9.27273L9.27246 14.7273", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" })),
+  warning: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M12 9.81817V13.3636M10.5818 4.90908C10.7253 4.65983 10.9319 4.4528 11.1809 4.30884C11.4299 4.16488 11.7124 4.08908 12 4.08908C12.2876 4.08908 12.5701 4.16488 12.8191 4.30884C13.068 4.4528 13.2747 4.65983 13.4181 4.90908L20.0727 16.6364C20.2164 16.8852 20.292 17.1675 20.2919 17.4548C20.2919 17.7421 20.2162 18.0244 20.0724 18.2732C19.9287 18.522 19.722 18.7285 19.4731 18.8721C19.2242 19.0156 18.9418 19.0911 18.6545 19.0909H5.34542C5.05809 19.0911 4.77578 19.0156 4.52687 18.8721C4.27797 18.7285 4.07125 18.522 3.9275 18.2732C3.78376 18.0244 3.70805 17.7421 3.70801 17.4548C3.70796 17.1675 3.78357 16.8852 3.92724 16.6364L10.5818 4.90908Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M12 16.8545C12.5121 16.8545 12.9273 16.4394 12.9273 15.9273C12.9273 15.4152 12.5121 15 12 15C11.4879 15 11.0728 15.4152 11.0728 15.9273C11.0728 16.4394 11.4879 16.8545 12 16.8545Z", fill: "currentColor" })),
+  success: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("path", { d: "M19.909 12C19.909 16.3681 16.368 19.9091 11.9999 19.9091C7.63184 19.9091 4.09082 16.3681 4.09082 12C4.09082 7.63193 7.63184 4.09091 11.9999 4.09091C16.368 4.09091 19.909 7.63193 19.909 12Z", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }), /* @__PURE__ */ React.createElement("path", { d: "M8.5 12.25L10.75 14.5L15.5 9.75", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }))
+};
+const StatusIcon = ({ status }) => /* @__PURE__ */ React.createElement("svg", { width: "16", height: "16", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, ICONS[status] || ICONS.information);
+function Toast({ status = "information", headline, children, onDark = false, icon, onClose, closeLabel = "Dismiss", role, className, ...props }) {
+  return /* @__PURE__ */ React.createElement("div", { role: role || (status === "error" ? "alert" : "status"), className: cx("toast", "toast--" + status, onDark && "toast--on-dark", className), ...props }, /* @__PURE__ */ React.createElement("span", { className: "toast__icon-row" }, /* @__PURE__ */ React.createElement("span", { className: "toast__icon" }, icon !== void 0 ? icon : /* @__PURE__ */ React.createElement(StatusIcon, { status }))), /* @__PURE__ */ React.createElement("div", { className: "toast__text" }, headline && /* @__PURE__ */ React.createElement("p", { className: "toast__headline" }, headline), children != null && /* @__PURE__ */ React.createElement("div", { className: "toast__body" }, children)), onClose && /* @__PURE__ */ React.createElement("button", { type: "button", className: "toast__close", "aria-label": closeLabel, onClick: onClose }, /* @__PURE__ */ React.createElement("svg", { width: "16", height: "16", viewBox: "0 0 16 16", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M4.91602 11.0836L11.0833 4.91635M11.0833 11.0836L4.91602 4.91635", stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round" }))));
+}
+Object.assign(__ds_scope, { Toast });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/Toast.jsx", error: String((e && e.message) || e) }); }
+
+// components/feedback/LinearProgressBar.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function LinearProgressBar({ value = 0, max = 100, showLabel = true, label, onDark = false, "aria-label": ariaLabel = "Progress", className, ...props }) {
+  const pct = Math.max(0, Math.min(100, max > 0 ? value / max * 100 : 0));
+  const text = label != null ? label : `${Math.round(pct)}%`;
+  return /* @__PURE__ */ React.createElement("div", { className: cx("linear-progress", onDark && "linear-progress--on-dark", className), ...props }, showLabel && /* @__PURE__ */ React.createElement("span", { className: "linear-progress__label", "aria-hidden": "true" }, text), /* @__PURE__ */ React.createElement("div", { className: "linear-progress__track", role: "progressbar", "aria-label": ariaLabel, "aria-valuemin": 0, "aria-valuemax": max, "aria-valuenow": value, "aria-valuetext": typeof text === "string" ? text : void 0 }, /* @__PURE__ */ React.createElement("div", { className: "linear-progress__indicator", style: { width: pct + "%" } })));
+}
+Object.assign(__ds_scope, { LinearProgressBar });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/LinearProgressBar.jsx", error: String((e && e.message) || e) }); }
+
+// components/feedback/SteppedProgressBar.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function SteppedProgressBar({ steps = 4, progress = 0, onDark = false, fill = false, "aria-label": ariaLabel = "Progress", className, ...props }) {
+  const n = Math.max(1, Math.floor(steps));
+  const p = Math.max(0, Math.min(n, Math.floor(progress)));
+  return /* @__PURE__ */ React.createElement(
+    "div",
+    {
+      role: "progressbar",
+      "aria-label": ariaLabel,
+      "aria-valuemin": 0,
+      "aria-valuemax": n,
+      "aria-valuenow": p,
+      "aria-valuetext": `Step ${p} of ${n}`,
+      className: cx("stepped-progress", onDark && "stepped-progress--on-dark", fill && "stepped-progress--fill", className),
+      ...props
+    },
+    Array.from({ length: n }, (_, i) => /* @__PURE__ */ React.createElement("span", { key: i, className: cx("stepped-progress__segment", i < p && "stepped-progress__segment--active") }))
+  );
+}
+Object.assign(__ds_scope, { SteppedProgressBar });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/feedback/SteppedProgressBar.jsx", error: String((e && e.message) || e) }); }
+
+// components/core/Avatar.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+function Avatar({ src = "assets/avatars/headshot-1.jpg", alt = "", count, className, ...props }) {
+  if (count !== void 0 && count !== null) {
+    const n = typeof count === "number" ? "+" + count : count;
+    return /* @__PURE__ */ React.createElement("span", { className: cx("avatar", "avatar--overflow", className), role: "img", "aria-label": typeof count === "number" ? count + " more" : String(count), ...props }, /* @__PURE__ */ React.createElement("span", { className: "avatar__count", "aria-hidden": "true" }, n));
+  }
+  return /* @__PURE__ */ React.createElement("span", { className: cx("avatar", className), ...props }, /* @__PURE__ */ React.createElement("img", { className: "avatar__img", src, alt }));
+}
+Object.assign(__ds_scope, { Avatar });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/core/Avatar.jsx", error: String((e && e.message) || e) }); }
+
+// components/patterns/AvatarGroup.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const DEFAULT_PEOPLE = [1, 2, 3, 4, 5].map((i) => ({ src: `assets/avatars/headshot-${i}.jpg`, alt: "" }));
+function AvatarGroup({ people = DEFAULT_PEOPLE, max = 5, headline, className, ...props }) {
+  const list = people.map((p) => typeof p === "string" ? { src: p, alt: "" } : p);
+  const over = list.length > max;
+  const shown = over ? list.slice(0, max - 1) : list;
+  const extra = list.length - shown.length;
+  return /* @__PURE__ */ React.createElement("div", { className: cx("avatar-group", headline && "avatar-group--headline", className), ...props }, /* @__PURE__ */ React.createElement("span", { className: "avatar-group__stack" }, shown.map((p, i) => /* @__PURE__ */ React.createElement(__ds_scope.Avatar, { key: i, src: p.src, alt: p.alt || "" })), over && /* @__PURE__ */ React.createElement(__ds_scope.Avatar, { count: extra })), headline && /* @__PURE__ */ React.createElement("span", { className: "avatar-group__headline" }, headline));
+}
+Object.assign(__ds_scope, { AvatarGroup });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/patterns/AvatarGroup.jsx", error: String((e && e.message) || e) }); }
+
+// components/data/Table.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const SORT_ICONS = {
+  none: "M18.611 9.81818V4.90909M13.1565 14.1818V4.90909M7.63645 4.90909V19.0909M4.90918 17.4545L7.63645 20.1818L10.4292 17.4545",
+  ascending: "M11.9999 17.4545V7.63635M7.63623 11.6084L11.9999 7.63635L16.3635 11.6084",
+  descending: "M11.9999 6.54544V16.3636M7.63623 12.3927L11.9999 16.3636L16.3635 12.3927"
+};
+function TableHeaderCell({ children, sort, onSort, align = "start", className, ...props }) {
+  const sortable = !!onSort || sort !== void 0;
+  const s = sort || "none";
+  const ariaSort = sortable ? s === "none" ? "none" : s : void 0;
+  const icon = sortable && /* @__PURE__ */ React.createElement("svg", { className: cx("table__sort", s === "none" && "table__sort--none"), width: "16", height: "16", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: SORT_ICONS[s], stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round" }));
+  return /* @__PURE__ */ React.createElement("th", { scope: "col", "aria-sort": ariaSort, className: cx("table__th", align === "end" && "table__th--end", className), ...props }, onSort ? /* @__PURE__ */ React.createElement("button", { type: "button", className: "table__header-cell", onClick: onSort }, children, icon) : /* @__PURE__ */ React.createElement("span", { className: "table__header-cell table__header-cell--static" }, children, icon));
+}
+function TableCell({ type = "text", className, children, ...props }) {
+  return /* @__PURE__ */ React.createElement("td", { className: cx("table__cell", type === "numeric" && "table__cell--numeric", className), ...props }, children);
+}
+function TableRow({ selected = false, disabled = false, selectable = false, onSelectChange, selectLabel = "Select row", className, children, ...props }) {
+  return /* @__PURE__ */ React.createElement(
+    "tr",
+    {
+      "aria-selected": selectable ? selected : void 0,
+      "aria-disabled": disabled || void 0,
+      className: cx("table__row", selected && "table__row--selected", disabled && "table__row--disabled", className),
+      ...props
+    },
+    selectable && /* @__PURE__ */ React.createElement("td", { className: "table__select" }, /* @__PURE__ */ React.createElement(__ds_scope.Checkbox, { checked: selected, disabled, "aria-label": selectLabel, onChange: (e) => onSelectChange && onSelectChange(e.target.checked) })),
+    children
+  );
+}
+function Table({
+  columns = [{ key: "name", label: "Name" }, { key: "status", label: "Status" }, { key: "updated", label: "Updated" }, { key: "events", label: "Events", type: "numeric" }],
+  rows = [],
+  rowKey = "id",
+  selectable = false,
+  selected,
+  onSelectionChange,
+  sort,
+  onSortChange,
+  caption,
+  className,
+  ...props
+}) {
+  const [innerSel, setInnerSel] = React.useState([]);
+  const sel = selected !== void 0 ? selected : innerSel;
+  const setSel = (next) => {
+    if (selected === void 0) setInnerSel(next);
+    onSelectionChange && onSelectionChange(next);
+  };
+  const keyOf = (r, i) => r[rowKey] !== void 0 ? r[rowKey] : i;
+  const enabled = rows.filter((r) => !r.disabled).map(keyOf);
+  const allOn = enabled.length > 0 && enabled.every((k) => sel.includes(k));
+  const nextSort = (key) => {
+    const cur = sort && sort.key === key ? sort.direction : "none";
+    const dir = cur === "none" ? "ascending" : cur === "ascending" ? "descending" : "none";
+    onSortChange && onSortChange(dir === "none" ? null : { key, direction: dir });
+  };
+  return /* @__PURE__ */ React.createElement("table", { className: cx("table", className), ...props }, caption && /* @__PURE__ */ React.createElement("caption", { className: "table__caption" }, caption), /* @__PURE__ */ React.createElement("thead", null, /* @__PURE__ */ React.createElement("tr", { className: "table__header-row" }, selectable && /* @__PURE__ */ React.createElement("th", { scope: "col", className: "table__select" }, /* @__PURE__ */ React.createElement(__ds_scope.Checkbox, { checked: allOn, disabled: !enabled.length, "aria-label": "Select all rows", onChange: (e) => setSel(e.target.checked ? enabled : []) })), columns.map((c) => {
+    const align = c.type === "numeric" ? "end" : "start";
+    const sortable = c.sortable !== false && !!onSortChange;
+    const s = sort && sort.key === c.key ? sort.direction : sortable ? "none" : void 0;
+    return /* @__PURE__ */ React.createElement(TableHeaderCell, { key: c.key, align, sort: s, onSort: sortable ? () => nextSort(c.key) : void 0 }, c.label);
+  }))), /* @__PURE__ */ React.createElement("tbody", null, rows.map((r, i) => {
+    const k = keyOf(r, i);
+    return /* @__PURE__ */ React.createElement(
+      TableRow,
+      {
+        key: k,
+        selectable,
+        selected: sel.includes(k),
+        disabled: !!r.disabled,
+        onSelectChange: (on) => setSel(on ? [...sel, k] : sel.filter((x) => x !== k))
+      },
+      columns.map((c) => /* @__PURE__ */ React.createElement(TableCell, { key: c.key, type: c.type }, c.render ? c.render(r) : r[c.key]))
+    );
+  })));
+}
+Object.assign(__ds_scope, { Table, TableHeaderCell, TableCell, TableRow });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/data/Table.jsx", error: String((e && e.message) || e) }); }
+
+// components/data/FeatureTableRow.jsx
+try { (() => {
+const cx = (...a) => a.filter(Boolean).join(" ");
+const CHEVRON_DOWN = "M8.182 10.364L12 14.182L15.818 10.364";
+const CHECK = "M7.636 12.153L10.44 14.956L16.364 9.044";
+function Included() {
+  return /* @__PURE__ */ React.createElement("span", { className: "ftr__included" }, /* @__PURE__ */ React.createElement("svg", { width: "20", height: "20", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: CHECK, stroke: "currentColor", strokeWidth: "1.2", strokeLinecap: "round", strokeLinejoin: "round" })), /* @__PURE__ */ React.createElement("span", { className: "ftr__sr" }, "Included"));
+}
+function cellContent(v) {
+  if (v === true) return /* @__PURE__ */ React.createElement(Included, null);
+  if (v === false || v == null || v === "") return /* @__PURE__ */ React.createElement("span", { className: "ftr__sr" }, "Not included");
+  return /* @__PURE__ */ React.createElement("span", { className: "ftr__value" }, v);
+}
+function FeatureTableRow({
+  variant = "row",
+  color = "light",
+  label,
+  plans = ["Plan 01", "Plan 02", "Plan 03", "Plan 04"],
+  cells = [true, true, true, true],
+  open = true,
+  onToggle,
+  headingTag = "h3",
+  controls,
+  desktopSize = "desktop-plus",
+  className,
+  ...props
+}) {
+  const base = cx("ftr", "ftr--" + variant, color === "muted" && "ftr--muted", "ftr--" + desktopSize, className);
+  if (variant === "accordion-header") {
+    const H = headingTag;
+    return /* @__PURE__ */ React.createElement("div", { className: base, ...props }, /* @__PURE__ */ React.createElement(H, { className: "ftr__group-heading" }, /* @__PURE__ */ React.createElement("button", { type: "button", className: "ftr__toggle", "aria-expanded": open, "aria-controls": controls, onClick: onToggle }, /* @__PURE__ */ React.createElement("svg", { className: cx("ftr__chevron", !open && "ftr__chevron--closed"), width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: CHEVRON_DOWN, stroke: "currentColor", strokeWidth: "1", strokeLinecap: "round", strokeLinejoin: "round" })), /* @__PURE__ */ React.createElement("span", { className: "ftr__group-title" }, label != null ? label : "Accordion Header"))));
+  }
+  if (variant === "plan-header") {
+    return /* @__PURE__ */ React.createElement("div", { role: "row", className: base, ...props }, /* @__PURE__ */ React.createElement("span", { role: "columnheader", className: "ftr__label" }, label != null ? label : "Compare plans"), plans.slice(0, 4).map((p, i) => /* @__PURE__ */ React.createElement("span", { key: i, role: "columnheader", className: "ftr__plan" }, p)));
+  }
+  return /* @__PURE__ */ React.createElement("div", { role: "row", className: base, ...props }, /* @__PURE__ */ React.createElement("span", { role: "rowheader", className: "ftr__label" }, label != null ? label : "Feature"), cells.slice(0, 4).map((c, i) => /* @__PURE__ */ React.createElement("span", { key: i, role: "cell", className: "ftr__cell" }, cellContent(c))));
+}
+Object.assign(__ds_scope, { FeatureTableRow });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/data/FeatureTableRow.jsx", error: String((e && e.message) || e) }); }
 
 // components/patterns/BulletList.jsx
 try { (() => {
@@ -826,47 +1522,23 @@ Object.assign(__ds_scope, { CustomerLogo });
 
 // components/patterns/FAQ.jsx
 try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const cx = (...a) => a.filter(Boolean).join(" ");
-function FAQ({
-  question = "Add question in here...",
-  answer,
-  open: controlledOpen,
-  onDark = false,
-  onToggle,
-  className,
-  ...props
-}) {
+function FAQ({ question = "Add question in here...", answer, open: controlledOpen, onDark = false, disabled = false, onToggle, className, ...props }) {
   const [internalOpen, setInternalOpen] = React.useState(false);
-  const isControlled = controlledOpen !== undefined;
+  const isControlled = controlledOpen !== void 0;
   const open = isControlled ? controlledOpen : internalOpen;
-  const handleToggle = () => { if (onToggle) onToggle(); else setInternalOpen(prev => !prev); };
-  const NS = window.HeliographMixpanelDesignSystem_8500f4 || {};
-  const Ctrl = open ? NS.RoundMinusButton : NS.RoundPlusButton;
-  return /*#__PURE__*/React.createElement("div", _extends({
-    className: cx("faq-item", open && "faq-item--open", onDark && "faq-item--on-dark", className)
-  }, props), /*#__PURE__*/React.createElement("div", {
-    className: "faq-item__row",
-    role: "button",
-    tabIndex: 0,
-    "aria-expanded": open,
-    onClick: handleToggle,
-    onKeyDown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); handleToggle(); } }
-  }, /*#__PURE__*/React.createElement("span", {
-    className: "faq-item__question"
-  }, question), Ctrl && /*#__PURE__*/React.createElement(Ctrl, {
-    size: "lg",
-    onDark: onDark,
-    tabIndex: -1
-  })), /*#__PURE__*/React.createElement("div", {
-    className: "faq-item__body"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "faq-item__body-inner"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "faq-item__rule"
-  }), /*#__PURE__*/React.createElement("p", {
-    className: "faq-item__answer"
-  }, answer))));
+  const handleToggle = () => {
+    if (disabled) return;
+    if (onToggle) onToggle();
+    else setInternalOpen((prev) => !prev);
+  };
+  const Ctrl = open ? __ds_scope.RoundMinusButton : __ds_scope.RoundPlusButton;
+  return /* @__PURE__ */ React.createElement("div", { className: cx("faq-item", open && "faq-item--open", onDark && "faq-item--on-dark", disabled && "faq-item--disabled", className), ...props }, /* @__PURE__ */ React.createElement("div", { className: "faq-item__row", role: "button", tabIndex: disabled ? -1 : 0, "aria-expanded": open, "aria-disabled": disabled || void 0, onClick: handleToggle, onKeyDown: (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      handleToggle();
+    }
+  } }, /* @__PURE__ */ React.createElement("span", { className: "faq-item__question" }, question), /* @__PURE__ */ React.createElement(Ctrl, { size: "lg", onDark, tabIndex: -1, "aria-hidden": "true" })), /* @__PURE__ */ React.createElement("div", { className: "faq-item__body" }, /* @__PURE__ */ React.createElement("div", { className: "faq-item__body-inner" }, /* @__PURE__ */ React.createElement("div", { className: "faq-item__rule" }), /* @__PURE__ */ React.createElement("p", { className: "faq-item__answer" }, answer))));
 }
 Object.assign(__ds_scope, { FAQ });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/patterns/FAQ.jsx", error: String((e && e.message) || e) }); }
@@ -1029,7 +1701,7 @@ function ImageRatio({
   ...props
 }) {
   return /*#__PURE__*/React.createElement("div", _extends({
-    className: cx("imr", "imr--" + ratio.replace(":", "-"), className)
+    className: cx("imr", "imr--" + ratio.replace(":", "-"), !children && "imr--empty", className)
   }, props), children);
 }
 Object.assign(__ds_scope, { ImageRatio });
@@ -1089,6 +1761,13 @@ Object.assign(__ds_scope, { LayoutGrid });
 // components/patterns/LogoCarousel.jsx
 try { (() => {
 const cx = (...a) => a.filter(Boolean).join(" ");
+const abs = src => {
+  try {
+    return new URL(src, document.baseURI).href;
+  } catch (e) {
+    return src;
+  }
+};
 function LogoCarousel({
   includeHeadline = true,
   headline = "Trusted by 29,000+ paying customers",
@@ -1096,20 +1775,30 @@ function LogoCarousel({
   size = "full",
   stackSizing = "lg",
   logoCount = 11,
+  logos: items,
   className
 }) {
-  const logos = Array.from({
-    length: logoCount
-  }, (_, i) => /*#__PURE__*/React.createElement("div", {
-    key: i,
+  const slot = (l, k, hidden) => l ? /*#__PURE__*/React.createElement("div", {
+    key: k,
+    className: "lc__logo lc__logo--img",
+    style: {
+      "--lc-logo": `url("${abs(l.src)}")`
+    },
+    role: hidden ? undefined : "img",
+    "aria-label": hidden ? undefined : l.alt || undefined,
+    "aria-hidden": hidden || undefined
+  }, /*#__PURE__*/React.createElement("img", {
+    src: l.src,
+    alt: ""
+  })) : /*#__PURE__*/React.createElement("div", {
+    key: k,
     className: "lc__logo"
-  }));
-  const dupes = Array.from({
+  });
+  const list = items && items.length ? items : Array.from({
     length: logoCount
-  }, (_, i) => /*#__PURE__*/React.createElement("div", {
-    key: "d" + i,
-    className: "lc__logo"
-  }));
+  }, () => null);
+  const logos = list.map((l, i) => slot(l, i, false));
+  const dupes = list.map((l, i) => slot(l, "d" + i, true));
   return /*#__PURE__*/React.createElement("div", {
     className: cx("lc", "lc--" + stackSizing, onDark ? "lc--dark" : "lc--light", size === "tight" && "lc--tight", className)
   }, includeHeadline && /*#__PURE__*/React.createElement("p", {
@@ -1135,6 +1824,8 @@ function MdProductCards({
   subhead = "Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",
   primaryLabel = "Click Me",
   secondaryLabel = "Click Me",
+  image,
+  imageAlt = "",
   className
 }) {
   const isDark = background === "dark";
@@ -1162,7 +1853,14 @@ function MdProductCards({
     onDark: isDark
   }, secondaryLabel)))), /*#__PURE__*/React.createElement("div", {
     className: "pc__image"
-  }));
+  }, image ? /*#__PURE__*/React.createElement("img", {
+    className: "pc__shot",
+    src: image,
+    alt: imageAlt
+  }) : /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "pc__placeholder",
+    "aria-hidden": "true"
+  })));
 }
 Object.assign(__ds_scope, { MdProductCards });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/patterns/MdProductCards.jsx", error: String((e && e.message) || e) }); }
@@ -1207,8 +1905,9 @@ function LgResourceCards({
   }, ctaLabel))));
   const image = /*#__PURE__*/React.createElement("div", {
     className: cx("rc__image", largeImage ? "rc__image--square" : "rc__image--wide")
-  }, children || /*#__PURE__*/React.createElement("div", {
-    className: "rc__image-placeholder"
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "rc__image-placeholder",
+    "aria-hidden": "true"
   }));
   return /*#__PURE__*/React.createElement("div", {
     className: cx("rc", "rc--" + color, "rc--img-" + imagePosition, "rc--align-" + alignment, className)
@@ -1318,8 +2017,9 @@ function SmResourceCard({
     className: cx("src", "src--" + color, bigImage ? "src--big-image" : "src--icon", className)
   }, bigImage && /*#__PURE__*/React.createElement("div", {
     className: "src__image"
-  }, children || /*#__PURE__*/React.createElement("div", {
-    className: "src__image-placeholder"
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "src__image-placeholder",
+    "aria-hidden": "true"
   })), /*#__PURE__*/React.createElement("div", {
     className: "src__content"
   }, !bigImage && /*#__PURE__*/React.createElement("div", {
@@ -1464,8 +2164,9 @@ function MdResourceCards({
     className: cx("mrc", "mrc--" + pageBackground, className)
   }, props), /*#__PURE__*/React.createElement("div", {
     className: "mrc__image"
-  }, children || /*#__PURE__*/React.createElement("div", {
-    className: "mrc__image-placeholder"
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "mrc__image-placeholder",
+    "aria-hidden": "true"
   })), /*#__PURE__*/React.createElement("div", {
     className: "mrc__content"
   }, /*#__PURE__*/React.createElement(__ds_scope.CoreTypeLockups, {
@@ -1886,7 +2587,10 @@ function LgProductCard({
     className: "lpc__lockup"
   })), /*#__PURE__*/React.createElement("div", {
     className: "lpc__image"
-  }, children)));
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "lpc__placeholder",
+    "aria-hidden": "true"
+  }))));
 }
 Object.assign(__ds_scope, { LgProductCard });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/sections/LgProductCard.jsx", error: String((e && e.message) || e) }); }
@@ -1940,7 +2644,10 @@ function LgProductSection({
     className: "lps__lockup"
   }), /*#__PURE__*/React.createElement("div", {
     className: cx("lps__panel", "lps__panel--" + color)
-  }, children), count > 0 && /*#__PURE__*/React.createElement("div", {
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "lps__placeholder",
+    "aria-hidden": "true"
+  })), count > 0 && /*#__PURE__*/React.createElement("div", {
     className: "lps__blocks"
   }, Array.from({
     length: count
@@ -2010,7 +2717,10 @@ function LgContentCallout({
     items: items
   })), /*#__PURE__*/React.createElement("div", {
     className: "lrc__image"
-  }, children));
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "lrc__placeholder",
+    "aria-hidden": "true"
+  })));
 }
 Object.assign(__ds_scope, { LgContentCallout });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/sections/LgContentCallout.jsx", error: String((e && e.message) || e) }); }
@@ -2030,6 +2740,7 @@ function MdProductCardLockup({
   cards,
   pageBackground = "light",
   desktopSize = "desktop-plus",
+  includeButtons = true,
   headline = "Headline goes here",
   subhead = "Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",
   className
@@ -2045,7 +2756,7 @@ function MdProductCardLockup({
   }, /*#__PURE__*/React.createElement(__ds_scope.CoreTypeLockups, {
     heading: "H3",
     alignment: "left",
-    button: true,
+    button: includeButtons,
     includeSecondary: true,
     onDark: pageBackground === "dark",
     hue: color,
@@ -2061,7 +2772,11 @@ function MdProductCardLockup({
     background: cardBg,
     leftAligned: true,
     headline: c.headline,
-    subhead: c.subhead
+    subhead: c.subhead,
+    primaryLabel: c.primaryLabel,
+    secondaryLabel: c.secondaryLabel,
+    image: c.image,
+    imageAlt: c.imageAlt
   })))));
 }
 Object.assign(__ds_scope, { MdProductCardLockup });
@@ -2114,7 +2829,16 @@ function Quotes({
     className: "qc__role"
   }, q.role)))), /*#__PURE__*/React.createElement("div", {
     className: "qc__logos"
-  }, Array.from({
+  }, quotes.some(x => x.logo) ? quotes.map((x, i) => /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    key: i,
+    className: cx("qc__logo", "qc__logo--img", current === i && "qc__logo--active"),
+    onClick: () => pick(i),
+    "aria-label": x.company || "Quote " + (i + 1)
+  }, x.logo && /*#__PURE__*/React.createElement("img", {
+    src: x.logo,
+    alt: ""
+  }))) : Array.from({
     length: logoCount
   }).map((_, i) => /*#__PURE__*/React.createElement("button", {
     type: "button",
@@ -2167,16 +2891,16 @@ function FullTopNav({
     alt: "Mixpanel"
   }), isDesktop && /*#__PURE__*/React.createElement("div", {
     className: "tn__links"
-  }, links.map(l => /*#__PURE__*/React.createElement("button", {
+  }, links.map(l => /*#__PURE__*/React.createElement(__ds_scope.NavLink, {
     key: l.label,
-    className: "tn__link",
-    onClick: () => onNavigate && onNavigate(l.label)
-  }, l.label, l.dropdown && /*#__PURE__*/React.createElement("span", {
-    className: "tn__caret"
-  }, /*#__PURE__*/React.createElement("img", {
-    src: caretSrc,
-    alt: ""
-  })))))), /*#__PURE__*/React.createElement("div", {
+    caret: !!l.dropdown,
+    onClick: e => {
+      if (onNavigate) {
+        e.preventDefault();
+        onNavigate(l.label);
+      }
+    }
+  }, l.label)))), /*#__PURE__*/React.createElement("div", {
     className: "tn__right"
   }, isDesktop && /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("button", {
     className: "tn__login"
@@ -2231,6 +2955,8 @@ function LgHero({
   headline = "Headline goes here",
   subhead = "Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",
   includeNav = true,
+  includeSecondary = true,
+  logos,
   children,
   className
 }) {
@@ -2264,18 +2990,20 @@ function LgHero({
     alignment: "center",
     tag: false,
     button: true,
-    includeSecondary: true,
+    includeSecondary: includeSecondary,
     headline: headline,
     subhead: subhead,
     desktopSize: desktopSize
   }), /*#__PURE__*/React.createElement(__ds_scope.LogoCarousel, {
     includeHeadline: false,
     size: "tight",
-    stackSizing: "sm"
+    stackSizing: "sm",
+    logos: logos
   })), /*#__PURE__*/React.createElement("div", {
     className: "lh__image"
-  }, children || /*#__PURE__*/React.createElement("div", {
-    className: "lh__image-placeholder"
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "lh__image-placeholder",
+    "aria-hidden": "true"
   }))));
 }
 Object.assign(__ds_scope, { LgHero });
@@ -2332,8 +3060,9 @@ function SmHero({
     desktopSize: desktopSize
   })), /*#__PURE__*/React.createElement("div", {
     className: "sh__image"
-  }, children || /*#__PURE__*/React.createElement("div", {
-    className: "sh__image-placeholder"
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "sh__image-placeholder",
+    "aria-hidden": "true"
   }))));
 }
 Object.assign(__ds_scope, { SmHero });
@@ -2377,7 +3106,10 @@ function ZLayout({
     className: "zl__lockup"
   }))), /*#__PURE__*/React.createElement("div", {
     className: "zl__image"
-  }, children)));
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "zl__placeholder",
+    "aria-hidden": "true"
+  }))));
 }
 Object.assign(__ds_scope, { ZLayout });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/sections/ZLayout.jsx", error: String((e && e.message) || e) }); }
@@ -2515,8 +3247,9 @@ function VideoLockup({
     secondaryLabel: secondaryLabel
   }), /*#__PURE__*/React.createElement("div", {
     className: "vl__frame"
-  }, children || /*#__PURE__*/React.createElement("div", {
-    className: "vl__placeholder"
+  }, children || /*#__PURE__*/React.createElement(__ds_scope.ImageRatio, {
+    className: "vl__placeholder",
+    "aria-hidden": "true"
   }), /*#__PURE__*/React.createElement("div", {
     className: "vl__play"
   }, /*#__PURE__*/React.createElement(__ds_scope.PlayHead, null))));
@@ -2911,6 +3644,10 @@ __ds_ns.CircleCheck = __ds_scope.CircleCheck;
 
 __ds_ns.LogoMark = __ds_scope.LogoMark;
 
+__ds_ns.ControlButton = __ds_scope.ControlButton;
+
+__ds_ns.Link = __ds_scope.Link;
+
 __ds_ns.NavLink = __ds_scope.NavLink;
 
 __ds_ns.RoundIconButton = __ds_scope.RoundIconButton;
@@ -2930,8 +3667,32 @@ __ds_ns.Checkbox = __ds_scope.Checkbox;
 __ds_ns.Radio = __ds_scope.Radio;
 
 __ds_ns.TextInput = __ds_scope.TextInput;
+__ds_ns.SearchField = __ds_scope.SearchField;
+__ds_ns.PhoneInput = __ds_scope.PhoneInput;
+__ds_ns.NumberInput = __ds_scope.NumberInput;
+__ds_ns.SegmentedController = __ds_scope.SegmentedController;
 
 __ds_ns.Toggle = __ds_scope.Toggle;
+__ds_ns.IconTile = __ds_scope.IconTile;
+__ds_ns.Tabs = __ds_scope.Tabs;
+__ds_ns.MenuItem = __ds_scope.MenuItem;
+__ds_ns.DropdownMenu = __ds_scope.DropdownMenu;
+__ds_ns.ContextMenu = __ds_scope.ContextMenu;
+__ds_ns.Breadcrumb = __ds_scope.Breadcrumb;
+__ds_ns.Pagination = __ds_scope.Pagination;
+__ds_ns.FooterLink = __ds_scope.FooterLink;
+__ds_ns.Tooltip = __ds_scope.Tooltip;
+__ds_ns.InlineBanner = __ds_scope.InlineBanner;
+__ds_ns.Toast = __ds_scope.Toast;
+__ds_ns.LinearProgressBar = __ds_scope.LinearProgressBar;
+__ds_ns.SteppedProgressBar = __ds_scope.SteppedProgressBar;
+__ds_ns.Avatar = __ds_scope.Avatar;
+__ds_ns.AvatarGroup = __ds_scope.AvatarGroup;
+__ds_ns.Table = __ds_scope.Table;
+__ds_ns.TableHeaderCell = __ds_scope.TableHeaderCell;
+__ds_ns.TableCell = __ds_scope.TableCell;
+__ds_ns.TableRow = __ds_scope.TableRow;
+__ds_ns.FeatureTableRow = __ds_scope.FeatureTableRow;
 
 __ds_ns.BulletList = __ds_scope.BulletList;
 

@@ -1,0 +1,60 @@
+/* Tooltip — Figma 01 Tooltip. Near-black bubble (white on dark), B5 text,
+   8/16 padding, 4px radius, rounded 25x11 arrow.
+   placement = where the tooltip sits relative to its anchor
+   (Figma: Up = top, Down = bottom, Left = left, Right = right). */
+
+.tooltip {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  max-width: 280px;
+  color: var(--interactive-component-tooltip-on-light-fill-arrow);
+}
+
+.tooltip--top { flex-direction: column; }
+.tooltip--bottom { flex-direction: column-reverse; }
+.tooltip--left { flex-direction: row; }
+.tooltip--right { flex-direction: row-reverse; }
+
+.tooltip__bubble {
+  padding: var(--inset-tooltip-top-bottom) var(--inset-tooltip-right-left);
+  border-radius: var(--border-radius-tooltip);
+  background-color: var(--interactive-component-tooltip-on-light-bg-default);
+  color: var(--interactive-component-tooltip-on-light-fg-default);
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+.tooltip__arrow {
+  position: relative;
+  flex-shrink: 0;
+  width: 25px;
+  height: 11px;
+}
+
+.tooltip__arrow > svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+
+.tooltip--bottom .tooltip__arrow > svg { rotate: 180deg; }
+
+.tooltip--left .tooltip__arrow,
+.tooltip--right .tooltip__arrow {
+  width: 11px;
+  height: 25px;
+}
+
+.tooltip--left .tooltip__arrow > svg { rotate: -90deg; }
+.tooltip--right .tooltip__arrow > svg { rotate: 90deg; }
+
+.tooltip--on-dark {
+  color: var(--interactive-component-tooltip-on-dark-fill-arrow);
+}
+
+.tooltip--on-dark .tooltip__bubble {
+  background-color: var(--interactive-component-tooltip-on-dark-bg-default);
+  color: var(--interactive-component-tooltip-on-dark-fg-default);
+}

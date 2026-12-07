@@ -1,0 +1,126 @@
+/* PhoneInput = TextInput shell (.text-input) + a country-select block.
+   Figma 03 Control > PhoneInput (220x36) and CountryTrigger (71x24). */
+
+.phone-input {
+  padding-left: var(--inset-phone-input-left);
+}
+
+/* The shell only shows its focus ring when the text field has focus,
+   not when the nested country trigger does. */
+.phone-input:not(.text-input--error):not(.text-input--valid):focus-within:not(:has(.text-input__field:focus)) {
+  border-color: var(--interactive-component-text-input-border-default);
+  box-shadow: none;
+}
+
+.phone-input.text-input--on-dark:not(.text-input--error):not(.text-input--valid):focus-within:not(:has(.text-input__field:focus)) {
+  border-color: var(--interactive-component-text-input-on-dark-border-default);
+}
+
+.phone-input__country {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--inset-country-trigger-gap);
+  padding-right: var(--inset-country-select-right);
+}
+
+.phone-input__divider {
+  width: 1px;
+  height: 20px;
+  background-color: var(--interactive-component-text-input-border-default);
+}
+
+.text-input--on-dark .phone-input__divider {
+  background-color: var(--interactive-component-text-input-on-dark-border-default);
+}
+
+/* ---- CountryTrigger ---- */
+
+.country-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--inset-country-trigger-gap);
+  padding: var(--inset-country-trigger-top-bottom) var(--inset-country-trigger-right-left);
+  border: none;
+  border-radius: var(--border-radius-control);
+  background-color: transparent;
+  color: var(--interactive-component-country-trigger-on-light-fg-default);
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.country-trigger__flag {
+  display: flex;
+  width: 21px;
+  height: 14px;
+  border-radius: var(--border-radius-flag);
+  overflow: hidden;
+}
+
+.country-trigger__flag > * {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.country-trigger__chevron {
+  flex-shrink: 0;
+}
+
+.country-trigger:hover {
+  background-color: var(--interactive-component-country-trigger-on-light-bg-hover);
+}
+
+.country-trigger:active {
+  background-color: var(--interactive-component-country-trigger-on-light-bg-pressed);
+}
+
+.country-trigger[aria-expanded="true"] {
+  background-color: var(--interactive-component-country-trigger-on-light-bg-open);
+}
+
+.country-trigger:focus-visible {
+  outline: none;
+  background-color: var(--interactive-component-country-trigger-on-light-bg-focus);
+  box-shadow: inset 0 0 0 1px var(--interactive-component-country-trigger-on-light-border-focus), var(--focus);
+}
+
+.country-trigger:disabled {
+  background-color: transparent;
+  color: var(--interactive-component-country-trigger-on-light-fg-disabled);
+  cursor: not-allowed;
+}
+
+.country-trigger:disabled .country-trigger__flag {
+  opacity: calc(var(--alpha-50) / 100);
+}
+
+/* On dark */
+
+.text-input--on-dark .country-trigger {
+  color: var(--interactive-component-country-trigger-on-dark-fg-default);
+}
+
+.text-input--on-dark .country-trigger:hover {
+  background-color: var(--interactive-component-country-trigger-on-dark-bg-hover);
+}
+
+.text-input--on-dark .country-trigger:active {
+  background-color: var(--interactive-component-country-trigger-on-dark-bg-pressed);
+}
+
+.text-input--on-dark .country-trigger[aria-expanded="true"] {
+  background-color: var(--interactive-component-country-trigger-on-dark-bg-open);
+}
+
+.text-input--on-dark .country-trigger:focus-visible {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--interactive-component-country-trigger-on-dark-border-focus), var(--focus);
+}
+
+.text-input--on-dark .country-trigger:disabled {
+  background-color: transparent;
+  color: var(--interactive-component-country-trigger-on-dark-fg-disabled);
+}

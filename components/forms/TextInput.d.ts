@@ -4,5 +4,7 @@ export interface TextInputProps extends Omit<React.InputHTMLAttributes<HTMLInput
   error?: boolean;
   /** Purple border plus a grass check icon. @default false */
   valid?: boolean;
+  /** 8% white fill and 30% white border for dark surfaces. @default false */
+  onDark?: boolean;
 }
 export function TextInput(props: TextInputProps): JSX.Element;

@@ -29,10 +29,17 @@
           "type": "boolean",
           "doc": "Invert for placement on a dark surface.",
           "def": "false"
+        },
+        {
+          "name": "loading",
+          "required": false,
+          "type": "boolean",
+          "doc": "Replace the label with a 16px spinner, keep the button width, and block clicks. Primary and secondary only.",
+          "def": "false"
         }
       ],
-      "example": "<Button variant=\"primary\" size=\"lg\">Get Started</Button>\n<Button variant=\"secondary\" size=\"lg\">Learn More</Button>",
-      "notes": "- `variant`: primary (solid near-black on light / white on dark), secondary (7% tint), tertiary (transparent, no fill).\n- `size`: lg (default) or sm \u2014 sm is what the top nav uses.\n- `onDark`: flips the fill/text pairing for dark banners and footers.\n- Labels are Title Case unless longer than five words. Arrow is always present; do not add your own icon.",
+      "example": "<Button variant=\"primary\" size=\"lg\">Get Started</Button>\n<Button variant=\"secondary\" size=\"lg\">Learn More</Button>\n<Button loading>Submit</Button>",
+      "notes": "- `variant`: primary (solid near-black on light / white on dark), secondary (7% tint), tertiary (transparent, no fill).\n- `size`: lg (default) or sm \u2014 sm is what the top nav uses.\n- `onDark`: flips the fill/text pairing for dark banners and footers.\n- Labels are Title Case unless longer than five words. Arrow is always present; do not add your own icon.\n- `loading`: swaps the label and arrow for a spinner at the same width. Primary and secondary only.\n- Pressed returns primary and secondary to the standard fill with the arrow extended; tertiary dims to 80%.",
       "files": [
         "components/core/Button.jsx",
         "components/core/Button.css",
@@ -120,6 +127,117 @@
         "components/core/LogoMark.jsx",
         "components/core/LogoMark.css",
         "components/core/LogoMark.d.ts"
+      ]
+    },
+    {
+      "name": "ControlButton",
+      "group": "Core",
+      "dir": "core",
+      "summary": "Compact 32px toolbar control with icon, label and an optional split chevron segment.",
+      "desc": "Compact 32px control for in-product toolbars and report headers, with an optional split chevron segment. Figma: 10 ControlButton (13114:20600).",
+      "extends": "Omit<React.HTMLAttributes<HTMLDivElement>, \"onClick\">",
+      "props": [
+        {
+          "name": "label",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Text label. Omit it with icon set for an icon-only control.",
+          "def": null
+        },
+        {
+          "name": "icon",
+          "required": false,
+          "type": "React.ReactNode | string",
+          "doc": "16px icon: an inline SVG node or an SVG path drawn as a currentColor mask.",
+          "def": null
+        },
+        {
+          "name": "dropdown",
+          "required": false,
+          "type": "boolean",
+          "doc": "Add the chevron segment that opens a menu.",
+          "def": "false"
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Invert for placement on a dark surface.",
+          "def": "false"
+        },
+        {
+          "name": "disabled",
+          "required": false,
+          "type": "boolean",
+          "doc": "60% opacity and both segments disabled.",
+          "def": "false"
+        },
+        {
+          "name": "onClick",
+          "required": false,
+          "type": "React.MouseEventHandler<HTMLButtonElement>",
+          "doc": "Fires from the main segment.",
+          "def": null
+        },
+        {
+          "name": "onDropdownClick",
+          "required": false,
+          "type": "React.MouseEventHandler<HTMLButtonElement>",
+          "doc": "Fires from the chevron segment.",
+          "def": null
+        },
+        {
+          "name": "dropdownLabel",
+          "required": false,
+          "type": "string",
+          "doc": "Accessible name for the chevron segment.",
+          "def": "\"More options\""
+        }
+      ],
+      "example": "<ControlButton icon=\"assets/icons/product/funnels-fill.svg\" label=\"Funnels\" dropdown/>\n<ControlButton icon=\"assets/icons/product/funnels-fill.svg\" aria-label=\"Funnels\"/>",
+      "notes": "- Layouts: icon + label, icon only (pass aria-label), and split with a chevron segment.\n- Each split half hovers (10%) and presses (15%) on its own; focus outlines the whole control; disabled is 60%.\n- For in-product toolbars, not calls to action. Use Button for those.",
+      "files": [
+        "components/core/ControlButton.jsx",
+        "components/core/ControlButton.css",
+        "components/core/ControlButton.d.ts"
+      ]
+    },
+    {
+      "name": "Link",
+      "group": "Core",
+      "dir": "core",
+      "summary": "Inline underlined text link for running copy, with hover, pressed, focus and disabled states.",
+      "desc": "Inline text link for body copy, FAQ answers and legal lines. Figma: 02 Link (382:31108).",
+      "extends": "React.AnchorHTMLAttributes<HTMLAnchorElement>",
+      "props": [
+        {
+          "name": "href",
+          "required": false,
+          "type": "string",
+          "doc": "Link target.",
+          "def": "\"#\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Switch to the on-dark link colour and purple-dark focus fill.",
+          "def": "false"
+        },
+        {
+          "name": "disabled",
+          "required": false,
+          "type": "boolean",
+          "doc": "60% opacity, removes href, blocks clicks and keyboard focus.",
+          "def": "false"
+        }
+      ],
+      "example": "<p>Read the <Link href=\"/docs\">setup guide</Link> before you start.</p>",
+      "notes": "- Default is underlined; hover drops the underline; pressed is 80% opacity; focus adds the purple ring on a surface fill; disabled is 60% opacity.\n- Use NavLink for navigation rows and a tertiary Button for standalone calls to action.",
+      "files": [
+        "components/core/Link.jsx",
+        "components/core/Link.css",
+        "components/core/Link.d.ts"
       ]
     },
     {
@@ -457,6 +575,13 @@
           "type": "boolean",
           "doc": "Purple border plus a grass check icon.",
           "def": "false"
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "8% white fill and 30% white border for dark surfaces.",
+          "def": "false"
         }
       ],
       "example": "<TextInput placeholder=\"Work email\" />\n<TextInput valid defaultValue=\"ana@acme.com\" />\n<TextInput error defaultValue=\"not-an-email\" />",
@@ -465,6 +590,291 @@
         "components/forms/TextInput.jsx",
         "components/forms/TextInput.css",
         "components/forms/TextInput.d.ts"
+      ]
+    },
+    {
+      "name": "SearchField",
+      "group": "Forms",
+      "dir": "forms",
+      "summary": "36px search field. Same shell and states as TextInput, browser search chrome removed.",
+      "desc": "36px search field. Same shell and states as TextInput, with type=\"search\".",
+      "extends": "Omit<React.InputHTMLAttributes<HTMLInputElement>,\"type\">",
+      "props": [
+        {
+          "name": "error",
+          "required": false,
+          "type": "boolean",
+          "doc": "Lava border on a 20% lava fill.",
+          "def": "false"
+        },
+        {
+          "name": "valid",
+          "required": false,
+          "type": "boolean",
+          "doc": "Purple border plus a grass check icon.",
+          "def": "false"
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "8% white fill and 30% white border for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "placeholder",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Search\""
+        }
+      ],
+      "example": "<SearchField />\n<SearchField onDark placeholder=\"Search docs\" />",
+      "notes": "",
+      "files": [
+        "components/forms/SearchField.jsx",
+        "components/forms/SearchField.css",
+        "components/forms/SearchField.d.ts"
+      ]
+    },
+    {
+      "name": "PhoneInput",
+      "group": "Forms",
+      "dir": "forms",
+      "summary": "36px phone field: CountryTrigger (flag, dial code, chevron), divider, tel input.",
+      "desc": "36px phone field: country trigger (flag, dial code, chevron), divider, tel input.",
+      "extends": "Omit<React.InputHTMLAttributes<HTMLInputElement>,\"type\">",
+      "props": [
+        {
+          "name": "dialCode",
+          "required": false,
+          "type": "string",
+          "doc": "Dial code shown in the trigger.",
+          "def": "\"+1\""
+        },
+        {
+          "name": "flag",
+          "required": false,
+          "type": "string | React.ReactNode",
+          "doc": "21x14 flag: an image URL or a node. Defaults to the US flag.",
+          "def": null
+        },
+        {
+          "name": "countryLabel",
+          "required": false,
+          "type": "string",
+          "doc": "Country name for the trigger's accessible label.",
+          "def": "\"United States\""
+        },
+        {
+          "name": "countryOpen",
+          "required": false,
+          "type": "boolean",
+          "doc": "Shows the trigger's open fill and chevron-up; sets aria-expanded.",
+          "def": "false"
+        },
+        {
+          "name": "onCountryClick",
+          "required": false,
+          "type": "React.MouseEventHandler<HTMLButtonElement>",
+          "doc": "Called when the country trigger is clicked. Open your own country list from here.",
+          "def": null
+        },
+        {
+          "name": "error",
+          "required": false,
+          "type": "boolean",
+          "doc": "Lava border on a 20% lava fill.",
+          "def": "false"
+        },
+        {
+          "name": "valid",
+          "required": false,
+          "type": "boolean",
+          "doc": "Purple border plus a grass check icon.",
+          "def": "false"
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "8% white fill and 30% white border for dark surfaces.",
+          "def": "false"
+        }
+      ],
+      "example": "<PhoneInput />\n<PhoneInput countryOpen onCountryClick={openCountryList} />\n<PhoneInput onDark valid defaultValue=\"(555) 201-3344\" />",
+      "notes": "",
+      "files": [
+        "components/forms/PhoneInput.jsx",
+        "components/forms/PhoneInput.css",
+        "components/forms/PhoneInput.d.ts"
+      ]
+    },
+    {
+      "name": "NumberInput",
+      "group": "Forms",
+      "dir": "forms",
+      "summary": "36px number field with a minus / plus StepButton stepper.",
+      "desc": "36px number field with a decrement / increment stepper.",
+      "extends": "Omit<React.InputHTMLAttributes<HTMLInputElement>,\"type\"|\"value\"|\"defaultValue\"|\"onChange\"|\"min\"|\"max\"|\"step\">",
+      "props": [
+        {
+          "name": "value",
+          "required": false,
+          "type": "number | \"\"",
+          "doc": "Controlled value. Omit to let the component hold its own state.",
+          "def": null
+        },
+        {
+          "name": "defaultValue",
+          "required": false,
+          "type": "number",
+          "doc": "Starting value when uncontrolled.",
+          "def": "0"
+        },
+        {
+          "name": "min",
+          "required": false,
+          "type": "number",
+          "doc": "Lower bound. The decrement button disables at it.",
+          "def": null
+        },
+        {
+          "name": "max",
+          "required": false,
+          "type": "number",
+          "doc": "Upper bound. The increment button disables at it.",
+          "def": null
+        },
+        {
+          "name": "step",
+          "required": false,
+          "type": "number",
+          "doc": "Amount each step button adds or removes.",
+          "def": "1"
+        },
+        {
+          "name": "onChange",
+          "required": false,
+          "type": "(value: number | \"\") => void",
+          "doc": "Called with the new number (or \"\" when the field is cleared).",
+          "def": null
+        },
+        {
+          "name": "error",
+          "required": false,
+          "type": "boolean",
+          "doc": "Lava border on a 20% lava fill.",
+          "def": "false"
+        },
+        {
+          "name": "valid",
+          "required": false,
+          "type": "boolean",
+          "doc": "Purple border plus a grass check before the stepper.",
+          "def": "false"
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "8% white fill and 30% white border for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "decrementLabel",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Decrease\""
+        },
+        {
+          "name": "incrementLabel",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Increase\""
+        }
+      ],
+      "example": "<NumberInput defaultValue={1} min={0} max={10} />\n<NumberInput onDark valid defaultValue={12} />",
+      "notes": "",
+      "files": [
+        "components/forms/NumberInput.jsx",
+        "components/forms/NumberInput.css",
+        "components/forms/NumberInput.d.ts"
+      ]
+    },
+    {
+      "name": "SegmentedController",
+      "group": "Forms",
+      "dir": "forms",
+      "summary": "Joined single-select segments (radiogroup). Selected: 20% purple fill, purple border.",
+      "desc": "Row of joined single-select segments (radiogroup).",
+      "extends": "Omit<React.HTMLAttributes<HTMLDivElement>,\"onChange\"|\"defaultValue\">",
+      "props": [
+        {
+          "name": "options",
+          "required": false,
+          "type": "SegmentedOption[]",
+          "doc": "Segment labels, or objects with label / value / disabled.",
+          "def": "[\"Monthly\",\"Annual\"]"
+        },
+        {
+          "name": "value",
+          "required": false,
+          "type": "string | number",
+          "doc": "Controlled selected value.",
+          "def": null
+        },
+        {
+          "name": "defaultValue",
+          "required": false,
+          "type": "string | number",
+          "doc": "Starting value when uncontrolled. Defaults to the first option.",
+          "def": null
+        },
+        {
+          "name": "onChange",
+          "required": false,
+          "type": "(value: string | number) => void",
+          "doc": "Called with the newly selected value.",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "8% white segments with 30% white borders for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "error",
+          "required": false,
+          "type": "boolean",
+          "doc": "Lava border and 20% lava fill on every segment.",
+          "def": "false"
+        },
+        {
+          "name": "disabled",
+          "required": false,
+          "type": "boolean",
+          "doc": "Disables every segment.",
+          "def": "false"
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": "Accessible name for the group.",
+          "def": "\"Options\""
+        }
+      ],
+      "example": "<SegmentedController options={[\"Monthly\",\"Annual\"]} />\n<SegmentedController onDark options={[\"Day\",\"Week\",\"Month\"]} />",
+      "notes": "",
+      "files": [
+        "components/forms/SegmentedController.jsx",
+        "components/forms/SegmentedController.css",
+        "components/forms/SegmentedController.d.ts"
       ]
     },
     {
@@ -911,7 +1321,7 @@
           "name": "children",
           "required": false,
           "type": "React.ReactNode",
-          "doc": "Replace the grey placeholder with real imagery.",
+          "doc": "Replace the square-pattern placeholder with real imagery.",
           "def": null
         },
         {
@@ -1148,6 +1558,20 @@
           "def": null
         },
         {
+          "name": "image",
+          "required": false,
+          "type": "string",
+          "doc": "Product screenshot shown on the gradient well.",
+          "def": null
+        },
+        {
+          "name": "imageAlt",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"\""
+        },
+        {
           "name": "className",
           "required": false,
           "type": "string",
@@ -1320,6 +1744,13 @@
           "type": "string",
           "doc": null,
           "def": null
+        },
+        {
+          "name": "logos",
+          "required": false,
+          "type": "{ src: string; alt: string }[]",
+          "doc": "Customer logos to scroll. Single-colour SVGs; painted in the surface's logo colour (gray-10 on light). Overrides logoCount.",
+          "def": null
         }
       ],
       "example": "<LogoCarousel headline=\"Trusted by 29,000+ paying customers\" />",
@@ -1364,6 +1795,13 @@
           "required": false,
           "type": "boolean",
           "doc": "Invert for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "disabled",
+          "required": false,
+          "type": "boolean",
+          "doc": "Greys the question to 60% and stops toggling.",
           "def": "false"
         },
         {
@@ -1540,7 +1978,7 @@
           "name": "caretSrc",
           "required": false,
           "type": "string",
-          "doc": "Path to the dropdown caret icon.",
+          "doc": "Deprecated and ignored. Links render with the NavLink core component, which draws its own caret.",
           "def": "\"assets/icons/caret-down.svg\""
         },
         {
@@ -1829,6 +2267,20 @@
           "def": "true"
         },
         {
+          "name": "includeSecondary",
+          "required": false,
+          "type": "boolean",
+          "doc": "Show the secondary button in the lockup.",
+          "def": "true"
+        },
+        {
+          "name": "logos",
+          "required": false,
+          "type": "{ src: string; alt: string }[]",
+          "doc": "Customer logos for the strip under the lockup (passed to LogoCarousel).",
+          "def": null
+        },
+        {
           "name": "children",
           "required": false,
           "type": "React.ReactNode",
@@ -1876,7 +2328,7 @@
         {
           "name": "cards",
           "required": false,
-          "type": "{ color?: string; headline?: string; subhead?: string }[]",
+          "type": "{ color?: string; headline?: string; subhead?: string; primaryLabel?: string; secondaryLabel?: string; image?: string; imageAlt?: string }[]",
           "doc": "Per-card content overrides.",
           "def": null
         },
@@ -1893,6 +2345,13 @@
           "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
           "doc": "Responsive viewport class",
           "def": "\"desktop-plus\""
+        },
+        {
+          "name": "includeButtons",
+          "required": false,
+          "type": "boolean",
+          "doc": "Show the buttons under the heading.",
+          "def": "true"
         },
         {
           "name": "headline",
@@ -2304,8 +2763,8 @@
         {
           "name": "quotes",
           "required": false,
-          "type": "{ quote: string; name: string; role?: string }[]",
-          "doc": "Array of testimonials.",
+          "type": "{ quote: string; name: string; role?: string; logo?: string; company?: string }[]",
+          "doc": "Each quote may carry a customer logo, shown as its selector.",
           "def": "[{quote:\"Mixpanel helps us enable our customers for success.\",name:\"Janna Sheng\",role:\"Product Manager\"}]"
         },
         {
@@ -2319,7 +2778,7 @@
           "name": "logoCount",
           "required": false,
           "type": "number",
-          "doc": "Number of navigation dots.",
+          "doc": "Placeholder selector count when no quote has a logo.",
           "def": "3"
         },
         {
@@ -2625,6 +3084,925 @@
         "components/sections/LgContentCallout.jsx",
         "components/sections/LgContentCallout.css",
         "components/sections/LgContentCallout.d.ts"
+      ]
+    },
+    {
+      "name": "IconTile",
+      "group": "Core",
+      "dir": "core",
+      "summary": "48x48 tinted tile holding a 24px icon. Decorative unless `label` is set.",
+      "desc": "48x48 tinted tile holding a 24px icon. Decorative unless `label` is set.",
+      "extends": "React.HTMLAttributes<HTMLSpanElement>",
+      "props": [
+        {
+          "name": "color",
+          "required": false,
+          "type": "\"purple\" | \"pool\" | \"mint\" | \"lava\" | \"mustard\" | \"grass\"",
+          "doc": "Hue. Match the section's hue.",
+          "def": "\"purple\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Opaque light tint for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "icon",
+          "required": false,
+          "type": "React.ReactNode | string",
+          "doc": "24px icon: a node using fill=\"currentColor\", or an SVG URL (drawn as a mask). Defaults to the Target icon.",
+          "def": null
+        },
+        {
+          "name": "label",
+          "required": false,
+          "type": "string",
+          "doc": "Accessible name. Omit for decorative tiles (hidden from assistive tech).",
+          "def": null
+        }
+      ],
+      "example": "<IconTile />\n<IconTile color=\"pool\" icon=\"assets/icons/product/funnels-fill.svg\" />\n<IconTile color=\"grass\" onDark icon={<MySvg />} label=\"Retention\" />",
+      "notes": "",
+      "files": [
+        "components/core/IconTile.jsx",
+        "components/core/IconTile.css",
+        "components/core/IconTile.d.ts"
+      ]
+    },
+    {
+      "name": "Tabs",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "Joined row of tabs (tablist). The first and last tabs round their outer corners.",
+      "desc": "Joined row of tabs (tablist). The first and last tabs round their outer corners.",
+      "extends": "Omit<React.HTMLAttributes<HTMLDivElement>,\"onChange\"|\"defaultValue\">",
+      "props": [
+        {
+          "name": "tabs",
+          "required": false,
+          "type": "TabOption[]",
+          "doc": "Tab labels, or objects with label / value / disabled / error / id / controls (id of the panel).",
+          "def": "[\"Overview\",\"Reports\",\"Settings\"]"
+        },
+        {
+          "name": "value",
+          "required": false,
+          "type": "string | number",
+          "doc": "Controlled active tab value.",
+          "def": null
+        },
+        {
+          "name": "defaultValue",
+          "required": false,
+          "type": "string | number",
+          "doc": "Starting tab when uncontrolled. Defaults to the first enabled tab.",
+          "def": null
+        },
+        {
+          "name": "onChange",
+          "required": false,
+          "type": "(value: string | number) => void",
+          "doc": "Called with the newly active value.",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Transparent tabs with 30% white borders for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Tabs\""
+        }
+      ],
+      "example": "<Tabs tabs={[\"Overview\",\"Reports\",\"Settings\"]} />\n<Tabs tabs={[{label:\"Events\",value:\"e\",controls:\"panel-e\"},{label:\"Users\",value:\"u\",controls:\"panel-u\"}]} value={tab} onChange={setTab} />\n<Tabs onDark tabs={[\"Day\",\"Week\",{label:\"Month\",disabled:true}]} />",
+      "notes": "",
+      "files": [
+        "components/navigation/Tabs.jsx",
+        "components/navigation/Tabs.css",
+        "components/navigation/Tabs.d.ts"
+      ]
+    },
+    {
+      "name": "MenuItem",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "28px menu row: optional 16px icon, B5 label, optional chevron.",
+      "desc": "28px menu row: optional 16px icon, B5 label, optional chevron.",
+      "extends": "React.HTMLAttributes<HTMLElement>",
+      "props": [
+        {
+          "name": "label",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Row label (or pass children).",
+          "def": null
+        },
+        {
+          "name": "header",
+          "required": false,
+          "type": "boolean",
+          "doc": "Medium-weight label for a group header row.",
+          "def": "false"
+        },
+        {
+          "name": "chevron",
+          "required": false,
+          "type": "boolean",
+          "doc": "Trailing chevron (right; down when `active`). Use for rows that open a submenu.",
+          "def": "true"
+        },
+        {
+          "name": "active",
+          "required": false,
+          "type": "boolean",
+          "doc": "Open/selected row: 7% fill, chevron points down, aria-expanded.",
+          "def": "false"
+        },
+        {
+          "name": "disabled",
+          "required": false,
+          "type": "boolean",
+          "doc": "60% opacity, not clickable.",
+          "def": "false"
+        },
+        {
+          "name": "icon",
+          "required": false,
+          "type": "React.ReactNode | string",
+          "doc": "16px leading icon: a node using currentColor, or an SVG URL (drawn as a mask).",
+          "def": null
+        },
+        {
+          "name": "href",
+          "required": false,
+          "type": "string",
+          "doc": "Renders an <a> instead of a <button>.",
+          "def": null
+        },
+        {
+          "name": "onClick",
+          "required": false,
+          "type": "React.MouseEventHandler<HTMLElement>",
+          "doc": null,
+          "def": null
+        },
+        {
+          "name": "role",
+          "required": false,
+          "type": "string",
+          "doc": "ARIA role.",
+          "def": "\"menuitem\""
+        }
+      ],
+      "example": "<MenuItem label=\"Reports\" />\n<MenuItem label=\"Analytics\" header chevron={false} />\n<MenuItem label=\"Funnels\" active />\n<MenuItem label=\"Export\" icon=\"assets/icons/product/funnels-fill.svg\" chevron={false} />\n<MenuItem label=\"Archived\" disabled />",
+      "notes": "",
+      "files": [
+        "components/navigation/MenuItem.jsx",
+        "components/navigation/MenuItem.css",
+        "components/navigation/MenuItem.d.ts"
+      ]
+    },
+    {
+      "name": "DropdownMenu",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "Panel of MenuItems for a dropdown (nav or select-style list).",
+      "desc": "Panel of MenuItems for a dropdown (nav or select-style list).",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "items",
+          "required": false,
+          "type": "DropdownMenuItem[]",
+          "doc": "Rows. Strings become plain items; objects take any MenuItem prop (chevron defaults to false here).",
+          "def": null
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": "Accessible name for the menu.",
+          "def": "\"Menu\""
+        }
+      ],
+      "example": "<DropdownMenu aria-label=\"Product\" items={[\n  {label:\"Product\", header:true},\n  {label:\"Analytics\", href:\"/analytics\"},\n  {label:\"Session Replay\", href:\"/replay\"},\n  {label:\"Experiments\", chevron:true},\n]} />",
+      "notes": "",
+      "files": [
+        "components/navigation/DropdownMenu.jsx",
+        "components/navigation/DropdownMenu.css",
+        "components/navigation/DropdownMenu.d.ts"
+      ]
+    },
+    {
+      "name": "ContextMenu",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "Panel of MenuItems with leading icons, opened from a trigger or right-click.",
+      "desc": "Panel of MenuItems with leading icons, opened from a trigger or right-click.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "items",
+          "required": false,
+          "type": "ContextMenuItem[]",
+          "doc": "Rows. Strings become plain items; objects take any MenuItem prop (chevron defaults to false here).",
+          "def": null
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": "Accessible name for the menu.",
+          "def": "\"Menu\""
+        }
+      ],
+      "example": "<ContextMenu aria-label=\"Chart actions\" items={[\n  {label:\"Ask AI\", header:true, icon:<AiIcon/>},\n  {label:\"Duplicate\", icon:\"assets/icons/system/copy.svg\"},\n  {label:\"Delete\", icon:\"assets/icons/system/trash.svg\"},\n]} />",
+      "notes": "",
+      "files": [
+        "components/navigation/ContextMenu.jsx",
+        "components/navigation/ContextMenu.css",
+        "components/navigation/ContextMenu.d.ts"
+      ]
+    },
+    {
+      "name": "Breadcrumb",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "Link target. Items without href (and the current item) render as plain text. */\n  href?: string;\n  onClick?: React.MouseEventHandler<HTMLAnchorElement>;\n  /** Marks the current page (80%, aria-current). Defaults to the last item. */\n  current?: boolean;\n  /** A step not reached yet (60%, not a link). */\n  upcoming?: boolean;\n}\n/** Trail of B5 links separated by 16px chevrons.",
+      "desc": "Link target. Items without href (and the current item) render as plain text. */\n  href?: string;\n  onClick?: React.MouseEventHandler<HTMLAnchorElement>;\n  /** Marks the current page (80%, aria-current). Defaults to the last item. */\n  current?: boolean;\n  /** A step not reached yet (60%, not a link). */\n  upcoming?: boolean;\n}\n/** Trail of B5 links separated by 16px chevrons.",
+      "extends": "React.HTMLAttributes<HTMLElement>",
+      "props": [
+        {
+          "name": "items",
+          "required": true,
+          "type": "(BreadcrumbItem | string)[]",
+          "doc": "Items in order, first = root. Strings are plain labels.",
+          "def": null
+        },
+        {
+          "name": "maxItems",
+          "required": false,
+          "type": "number",
+          "doc": "Collapse the middle into \"\u2026\" when there are more items than this (keeps the first and the last maxItems-1).",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "White labels for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Breadcrumb\""
+        }
+      ],
+      "example": "<Breadcrumb items={[{label:\"Docs\",href:\"/docs\"},{label:\"Reports\",href:\"/docs/reports\"},\"Funnels\"]} />\n<Breadcrumb maxItems={3} items={[{label:\"Home\",href:\"/\"},{label:\"Docs\",href:\"/docs\"},{label:\"Reports\",href:\"/docs/reports\"},\"Funnels\"]} />\n<Breadcrumb onDark items={[{label:\"Plan\",href:\"#\"},{label:\"Details\",current:true},{label:\"Payment\",upcoming:true}]} />",
+      "notes": "",
+      "files": [
+        "components/navigation/Breadcrumb.jsx",
+        "components/navigation/Breadcrumb.css",
+        "components/navigation/Breadcrumb.d.ts"
+      ]
+    },
+    {
+      "name": "Pagination",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "Prev arrow, page numbers with \"\u2026\" gaps, next arrow.",
+      "desc": "Prev arrow, page numbers with \"\u2026\" gaps, next arrow.",
+      "extends": "Omit<React.HTMLAttributes<HTMLElement>,\"onChange\">",
+      "props": [
+        {
+          "name": "page",
+          "required": false,
+          "type": "number",
+          "doc": "Current page, 1-based.",
+          "def": "1"
+        },
+        {
+          "name": "pageCount",
+          "required": false,
+          "type": "number",
+          "doc": "Total pages.",
+          "def": "1"
+        },
+        {
+          "name": "onChange",
+          "required": false,
+          "type": "(page: number) => void",
+          "doc": "Called with the requested page.",
+          "def": null
+        },
+        {
+          "name": "siblingCount",
+          "required": false,
+          "type": "number",
+          "doc": "Pages shown either side of the current one before collapsing to \"\u2026\".",
+          "def": "1"
+        },
+        {
+          "name": "getHref",
+          "required": false,
+          "type": "(page: number) => string",
+          "doc": "Render pages as links instead of buttons.",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "White numbers and dark arrows for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Pagination\""
+        }
+      ],
+      "example": "<Pagination page={page} pageCount={12} onChange={setPage} />\n<Pagination page={3} pageCount={8} getHref={p => `/blog?page=${p}`} />\n<Pagination onDark page={1} pageCount={3} onChange={setPage} />",
+      "notes": "",
+      "files": [
+        "components/navigation/Pagination.jsx",
+        "components/navigation/Pagination.css",
+        "components/navigation/Pagination.d.ts"
+      ]
+    },
+    {
+      "name": "FooterLink",
+      "group": "Navigation",
+      "dir": "navigation",
+      "summary": "Dark-surface footer link: B5 label plus a small chevron.",
+      "desc": "Dark-surface footer link: B5 label plus a small chevron.",
+      "extends": "React.AnchorHTMLAttributes<HTMLAnchorElement>",
+      "props": [
+        {
+          "name": "href",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"#\""
+        },
+        {
+          "name": "variant",
+          "required": false,
+          "type": "\"default\" | \"button\"",
+          "doc": "\"default\" = text link; \"button\" = 30% white pill.",
+          "def": "\"default\""
+        }
+      ],
+      "example": "<FooterLink href=\"/pricing\">Pricing</FooterLink>\n<FooterLink variant=\"button\" href=\"/contact\">Contact Sales</FooterLink>",
+      "notes": "",
+      "files": [
+        "components/navigation/FooterLink.jsx",
+        "components/navigation/FooterLink.css",
+        "components/navigation/FooterLink.d.ts"
+      ]
+    },
+    {
+      "name": "Tooltip",
+      "group": "Feedback",
+      "dir": "feedback",
+      "summary": "Static tooltip bubble with arrow. Positioning and show/hide are up to the caller.",
+      "desc": "Static tooltip bubble with arrow. Positioning and show/hide are up to the caller.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "placement",
+          "required": false,
+          "type": "\"top\" | \"bottom\" | \"left\" | \"right\"",
+          "doc": "Where the tooltip sits relative to its anchor; the arrow points back at it.",
+          "def": "\"top\""
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "White bubble with dark text for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "label",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Tooltip text (or pass children).",
+          "def": null
+        },
+        {
+          "name": "id",
+          "required": false,
+          "type": "string",
+          "doc": "Give it an id and point the trigger's aria-describedby at it.",
+          "def": null
+        }
+      ],
+      "example": "<Tooltip id=\"tip-export\" label=\"Export as CSV\" />\n<Tooltip placement=\"right\" label=\"Last 30 days\" />\n<Tooltip onDark placement=\"bottom\" label=\"Copied\" />",
+      "notes": "",
+      "files": [
+        "components/feedback/Tooltip.jsx",
+        "components/feedback/Tooltip.css",
+        "components/feedback/Tooltip.d.ts"
+      ]
+    },
+    {
+      "name": "InlineBanner",
+      "group": "Feedback",
+      "dir": "feedback",
+      "summary": "Full-width status message with icon, optional headline and body.",
+      "desc": "Full-width status message with icon, optional headline and body.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "status",
+          "required": false,
+          "type": "\"information\" | \"error\" | \"warning\" | \"success\"",
+          "doc": "information = purple, error = lava, warning = mustard, success = grass.",
+          "def": "\"information\""
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B4-medium headline. Omit for a body-only banner.",
+          "def": null
+        },
+        {
+          "name": "children",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B4 body copy.",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "20% fill, solid border and pale text for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "icon",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Replace the 16px status icon (use currentColor). Pass null to hide it.",
+          "def": null
+        },
+        {
+          "name": "role",
+          "required": false,
+          "type": "string",
+          "doc": "Defaults to \"alert\" for error and \"status\" otherwise.",
+          "def": null
+        }
+      ],
+      "example": "<InlineBanner headline=\"Data is still syncing\">Reports may be up to 10 minutes behind.</InlineBanner>\n<InlineBanner status=\"error\" headline=\"Import failed\">Check the file has a header row.</InlineBanner>\n<InlineBanner status=\"success\" onDark>Your workspace is ready.</InlineBanner>",
+      "notes": "",
+      "files": [
+        "components/feedback/InlineBanner.jsx",
+        "components/feedback/InlineBanner.css",
+        "components/feedback/InlineBanner.d.ts"
+      ]
+    },
+    {
+      "name": "Toast",
+      "group": "Feedback",
+      "dir": "feedback",
+      "summary": "Notification card: tinted icon tile, headline, subhead, optional close.",
+      "desc": "Notification card: tinted icon tile, headline, subhead, optional close.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "status",
+          "required": false,
+          "type": "\"information\" | \"error\" | \"warning\" | \"success\"",
+          "doc": "information = purple, error = lava, warning = mustard, success = grass.",
+          "def": "\"information\""
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B4-medium headline.",
+          "def": null
+        },
+        {
+          "name": "children",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B4 subhead.",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "20% fill, solid border and pale text for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "icon",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Replace the 16px status icon (use currentColor). Pass null to hide it.",
+          "def": null
+        },
+        {
+          "name": "onClose",
+          "required": false,
+          "type": "React.MouseEventHandler<HTMLButtonElement>",
+          "doc": "Shows the close button and is called when it is pressed.",
+          "def": null
+        },
+        {
+          "name": "closeLabel",
+          "required": false,
+          "type": "string",
+          "doc": "Accessible label for the close button.",
+          "def": "\"Dismiss\""
+        },
+        {
+          "name": "role",
+          "required": false,
+          "type": "string",
+          "doc": "Defaults to \"alert\" for error and \"status\" otherwise.",
+          "def": null
+        }
+      ],
+      "example": "<Toast status=\"success\" headline=\"Report saved\" onClose={dismiss}>Find it under Saved Reports.</Toast>\n<Toast status=\"error\" headline=\"Could not connect\" onClose={dismiss} />\n<Toast onDark headline=\"New data available\">Refresh to see the last hour.</Toast>",
+      "notes": "",
+      "files": [
+        "components/feedback/Toast.jsx",
+        "components/feedback/Toast.css",
+        "components/feedback/Toast.d.ts"
+      ]
+    },
+    {
+      "name": "LinearProgressBar",
+      "group": "Feedback",
+      "dir": "feedback",
+      "summary": "3px progress track with an optional centred percentage label.",
+      "desc": "3px progress track with an optional centred percentage label.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "value",
+          "required": false,
+          "type": "number",
+          "doc": "Current value.",
+          "def": "0"
+        },
+        {
+          "name": "max",
+          "required": false,
+          "type": "number",
+          "doc": "Value at 100%.",
+          "def": "100"
+        },
+        {
+          "name": "showLabel",
+          "required": false,
+          "type": "boolean",
+          "doc": "Show the label above the track.",
+          "def": "true"
+        },
+        {
+          "name": "label",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Label text. Defaults to the rounded percentage, e.g. \"50%\".",
+          "def": null
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Light indicator on a 30% white track for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Progress\""
+        }
+      ],
+      "example": "<LinearProgressBar value={50} />\n<LinearProgressBar value={3} max={4} label=\"Step 3 of 4\" />\n<LinearProgressBar onDark value={80} showLabel={false} aria-label=\"Upload progress\" />",
+      "notes": "",
+      "files": [
+        "components/feedback/LinearProgressBar.jsx",
+        "components/feedback/LinearProgressBar.css",
+        "components/feedback/LinearProgressBar.d.ts"
+      ]
+    },
+    {
+      "name": "SteppedProgressBar",
+      "group": "Feedback",
+      "dir": "feedback",
+      "summary": "Row of 40x3 segments showing step progress (e.g. a multi-step form).",
+      "desc": "Row of 40x3 segments showing step progress (e.g. a multi-step form).",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "steps",
+          "required": false,
+          "type": "number",
+          "doc": "Number of segments. Figma covers 3 to 8.",
+          "def": "4"
+        },
+        {
+          "name": "progress",
+          "required": false,
+          "type": "number",
+          "doc": "Completed segments, 0 to steps.",
+          "def": "0"
+        },
+        {
+          "name": "onDark",
+          "required": false,
+          "type": "boolean",
+          "doc": "Light segments for dark surfaces.",
+          "def": "false"
+        },
+        {
+          "name": "fill",
+          "required": false,
+          "type": "boolean",
+          "doc": "Stretch segments to fill the container instead of 40px each.",
+          "def": "false"
+        },
+        {
+          "name": "aria-label",
+          "required": false,
+          "type": "string",
+          "doc": null,
+          "def": "\"Progress\""
+        }
+      ],
+      "example": "<SteppedProgressBar steps={4} progress={2} />\n<SteppedProgressBar steps={3} progress={1} fill aria-label=\"Signup progress\" />\n<SteppedProgressBar onDark steps={5} progress={5} />",
+      "notes": "",
+      "files": [
+        "components/feedback/SteppedProgressBar.jsx",
+        "components/feedback/SteppedProgressBar.css",
+        "components/feedback/SteppedProgressBar.d.ts"
+      ]
+    },
+    {
+      "name": "Avatar",
+      "group": "Core",
+      "dir": "core",
+      "summary": "32px round headshot with a 1px white ring, or a \"+N\" overflow chip.",
+      "desc": "32px round headshot with a 1px white ring, or a \"+N\" overflow chip.",
+      "extends": "React.HTMLAttributes<HTMLSpanElement>",
+      "props": [
+        {
+          "name": "src",
+          "required": false,
+          "type": "string",
+          "doc": "Image URL. Cropped to a circle with object-fit: cover.",
+          "def": "\"assets/avatars/headshot-1.jpg\""
+        },
+        {
+          "name": "alt",
+          "required": false,
+          "type": "string",
+          "doc": "Alt text. Leave empty when a name is shown next to the avatar.",
+          "def": "\"\""
+        },
+        {
+          "name": "count",
+          "required": false,
+          "type": "number | string",
+          "doc": "Renders the overflow chip instead of an image. A number shows \"+N\"; a string is shown as-is.",
+          "def": null
+        }
+      ],
+      "example": "<Avatar src=\"assets/avatars/headshot-2.jpg\" alt=\"Priya Shah\" />\n<Avatar count={4} />",
+      "notes": "",
+      "files": [
+        "components/core/Avatar.jsx",
+        "components/core/Avatar.css",
+        "components/core/Avatar.d.ts"
+      ]
+    },
+    {
+      "name": "AvatarGroup",
+      "group": "Patterns",
+      "dir": "patterns",
+      "summary": "Overlapping 32px avatars in a frosted glass pill, with an optional headline.",
+      "desc": "Overlapping 32px avatars in a frosted glass pill, with an optional headline.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "people",
+          "required": false,
+          "type": "AvatarGroupPerson[]",
+          "doc": "Image URLs or {src, alt} objects, in stacking order (later ones sit on top).",
+          "def": "five sample headshots"
+        },
+        {
+          "name": "max",
+          "required": false,
+          "type": "number",
+          "doc": "Most circles to show. Past this, the last circle becomes a \"+N\" chip.",
+          "def": "5"
+        },
+        {
+          "name": "headline",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "B4 text after the stack. Widens the right padding to 16px.",
+          "def": null
+        }
+      ],
+      "example": "<AvatarGroup headline=\"Used by 9,000+ teams\" />\n<AvatarGroup />\n<AvatarGroup max={5} people={[\"a.jpg\",\"b.jpg\",\"c.jpg\",\"d.jpg\",\"e.jpg\",\"f.jpg\"]} />",
+      "notes": "",
+      "files": [
+        "components/patterns/AvatarGroup.jsx",
+        "components/patterns/AvatarGroup.css",
+        "components/patterns/AvatarGroup.d.ts"
+      ]
+    },
+    {
+      "name": "Table",
+      "group": "Data",
+      "dir": "data",
+      "summary": "numeric right-aligns the header and cells. */\n  type?: \"text\" | \"numeric\";\n  /** Set false to stop this column sorting when onSortChange is passed. */\n  sortable?: boolean;\n  /** Custom cell content (e.g. a Tag for a slot cell). Defaults to row[key]. */\n  render?: (row: any) => React.ReactNode;\n}\n/** Data table: muted 36px header row with sortable header cells, 40px body rows, optional checkbox selection.",
+      "desc": "numeric right-aligns the header and cells. */\n  type?: \"text\" | \"numeric\";\n  /** Set false to stop this column sorting when onSortChange is passed. */\n  sortable?: boolean;\n  /** Custom cell content (e.g. a Tag for a slot cell). Defaults to row[key]. */\n  render?: (row: any) => React.ReactNode;\n}\n/** Data table: muted 36px header row with sortable header cells, 40px body rows, optional checkbox selection.",
+      "extends": "React.TableHTMLAttributes<HTMLTableElement>",
+      "props": [
+        {
+          "name": "columns",
+          "required": false,
+          "type": "TableColumn[]",
+          "doc": "Column definitions.",
+          "def": null
+        },
+        {
+          "name": "rows",
+          "required": false,
+          "type": "Array<Record<string, any>>",
+          "doc": "Row objects. A row with disabled: true greys out and cannot be selected.",
+          "def": null
+        },
+        {
+          "name": "rowKey",
+          "required": false,
+          "type": "string",
+          "doc": "Field used as the row key and selection id.",
+          "def": "\"id\""
+        },
+        {
+          "name": "selectable",
+          "required": false,
+          "type": "boolean",
+          "doc": "Adds a leading checkbox column with select-all in the header.",
+          "def": "false"
+        },
+        {
+          "name": "selected",
+          "required": false,
+          "type": "Array<string | number>",
+          "doc": "Controlled selected row keys.",
+          "def": null
+        },
+        {
+          "name": "onSelectionChange",
+          "required": false,
+          "type": "(keys: Array<string | number>) => void",
+          "doc": "Called with the new selected keys.",
+          "def": null
+        },
+        {
+          "name": "sort",
+          "required": false,
+          "type": "{ key: string; direction: TableSortDirection } | null",
+          "doc": "Controlled sort state.",
+          "def": null
+        },
+        {
+          "name": "onSortChange",
+          "required": false,
+          "type": "(sort: { key: string; direction: TableSortDirection } | null) => void",
+          "doc": "Makes headers sortable. Cycles none, ascending, descending.",
+          "def": null
+        },
+        {
+          "name": "caption",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Optional caption above the table.",
+          "def": null
+        }
+      ],
+      "example": "<Table\n  selectable\n  columns={[\n    {key:\"name\",label:\"Name\"},\n    {key:\"status\",label:\"Status\",render:r=><Tag size=\"sm\" color=\"purple\">{r.status}</Tag>},\n    {key:\"updated\",label:\"Updated\"},\n    {key:\"events\",label:\"Events\",type:\"numeric\",sortable:false},\n  ]}\n  rows={[\n    {id:1,name:\"Signup funnel\",status:\"Live\",updated:\"2 hours ago\",events:\"12,408\"},\n    {id:2,name:\"Retention by plan\",status:\"Draft\",updated:\"Yesterday\",events:\"3,112\",disabled:true},\n  ]}\n  sort={sort} onSortChange={setSort}\n/>",
+      "notes": "",
+      "files": [
+        "components/data/Table.jsx",
+        "components/data/Table.css",
+        "components/data/Table.d.ts"
+      ]
+    },
+    {
+      "name": "FeatureTableRow",
+      "group": "Data",
+      "dir": "data",
+      "summary": "One row of a plan comparison table: plan header, feature row, or collapsible group header.",
+      "desc": "One row of a plan comparison table: plan header, feature row, or collapsible group header.",
+      "extends": "React.HTMLAttributes<HTMLDivElement>",
+      "props": [
+        {
+          "name": "variant",
+          "required": false,
+          "type": "\"row\" | \"plan-header\" | \"accordion-header\"",
+          "doc": "row = feature + plan cells; plan-header = table title + plan names; accordion-header = chevron + group title.",
+          "def": "\"row\""
+        },
+        {
+          "name": "color",
+          "required": false,
+          "type": "\"light\" | \"muted\"",
+          "doc": "Neutral surface: white or muted grey. Alternate for zebra striping.",
+          "def": "\"light\""
+        },
+        {
+          "name": "label",
+          "required": false,
+          "type": "React.ReactNode",
+          "doc": "Feature name, table title, or group title.",
+          "def": null
+        },
+        {
+          "name": "plans",
+          "required": false,
+          "type": "React.ReactNode[]",
+          "doc": "Plan names for plan-header (up to four).",
+          "def": "[\"Plan 01\",\"Plan 02\",\"Plan 03\",\"Plan 04\"]"
+        },
+        {
+          "name": "cells",
+          "required": false,
+          "type": "Array<boolean | React.ReactNode>",
+          "doc": "Plan cells for row (up to four). true = mint check, false/null = empty, anything else renders as text.",
+          "def": "[true,true,true,true]"
+        },
+        {
+          "name": "open",
+          "required": false,
+          "type": "boolean",
+          "doc": "Accordion-header only: expanded state (chevron down when open, right when closed).",
+          "def": "true"
+        },
+        {
+          "name": "onToggle",
+          "required": false,
+          "type": "() => void",
+          "doc": "Accordion-header only: toggle handler.",
+          "def": null
+        },
+        {
+          "name": "headingTag",
+          "required": false,
+          "type": "\"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+          "doc": "Accordion-header only: HTML heading tag (visual size stays H5).",
+          "def": "\"h3\""
+        },
+        {
+          "name": "controls",
+          "required": false,
+          "type": "string",
+          "doc": "Accordion-header only: id of the rows region this header controls.",
+          "def": null
+        },
+        {
+          "name": "desktopSize",
+          "required": false,
+          "type": "\"desktop-plus\" | \"desktop\" | \"tablet\" | \"phone\"",
+          "doc": "Responsive tier. Tablet shares plan columns equally; phone stacks the label above the cells.",
+          "def": "\"desktop-plus\""
+        }
+      ],
+      "example": "<FeatureTableRow variant=\"plan-header\" label=\"Compare plans\" plans={[\"Free\",\"Growth\",\"Enterprise\"]} />\n<FeatureTableRow variant=\"accordion-header\" label=\"Reporting\" open={open} onToggle={()=>setOpen(!open)} controls=\"grp-reporting\" />\n<div id=\"grp-reporting\" hidden={!open}>\n  <FeatureTableRow label=\"Funnels\" cells={[true,true,true]} />\n  <FeatureTableRow color=\"muted\" label=\"Retention\" cells={[false,true,true]} />\n  <FeatureTableRow label=\"Seats\" cells={[\"5\",\"Unlimited\",\"Unlimited\"]} />\n</div>",
+      "notes": "",
+      "files": [
+        "components/data/FeatureTableRow.jsx",
+        "components/data/FeatureTableRow.css",
+        "components/data/FeatureTableRow.d.ts"
       ]
     }
   ],
@@ -5675,6 +7053,13 @@
       "group": "Semantic colours"
     },
     {
+      "name": "--surface-light-translucent",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
       "name": "--surface-pool-dark",
       "value": "#002540",
       "kind": null,
@@ -6608,6 +7993,2540 @@
     {
       "name": "--thin",
       "value": "0.5px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--surface-purple-light",
+      "value": "#dad0ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--surface-pool-light",
+      "value": "#d7edfc",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--surface-mint-light",
+      "value": "#dbf7f4",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--surface-lava-light",
+      "value": "#ffd7cf",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--surface-mustard-light",
+      "value": "#fdecc8",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--surface-grass-light",
+      "value": "#c8e7d8",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-check-on-light-disc",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-check-on-light-tick",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-check-on-dark-disc",
+      "value": "#dad0ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-check-on-dark-tick",
+      "value": "#1b0b3b",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-teams-on-light-side",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-teams-on-light-lead",
+      "value": "#a993ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-teams-on-dark-side",
+      "value": "#c1b1ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-teams-on-dark-lead",
+      "value": "#9074ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--overlay-layout-grid",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--placeholder-on-light",
+      "value": "#f4f4f4",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--placeholder-on-dark",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--divider-strong-on-light",
+      "value": "rgba(0, 0, 0, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-secondary-on-light-fill-pressed",
+      "value": "rgba(31, 32, 35, 0.15)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-secondary-on-dark-fill-pressed",
+      "value": "rgba(255, 255, 255, 0.05)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-primary-on-light-loader-track",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-primary-on-dark-loader-track",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-secondary-on-light-loader-track",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-secondary-on-dark-loader-track",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-light-fill-default",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-dark-fill-default",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-light-fill-hover",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-dark-fill-hover",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-light-fill-pressed",
+      "value": "rgba(31, 32, 35, 0.15)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-dark-fill-pressed",
+      "value": "rgba(255, 255, 255, 0.05)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-light-text",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-dark-text",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-light-divider-line",
+      "value": "#d5d5d5",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-dark-divider-line",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-control-button-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-bg-default",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-bg-hover",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-bg-focus",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-bg-valid",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-bg-error",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-bg-disabled",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-border-default",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-border-hover",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-border-valid",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-border-error",
+      "value": "#ff7557",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-border-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-fg-default",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-fg-placeholder",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-fg-error",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-text-input-on-dark-fg-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-bg-hover",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-bg-pressed",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-bg-open",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-bg-focus",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-fg-disabled",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-dark-bg-hover",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-dark-bg-pressed",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-dark-bg-open",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-dark-fg-default",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-dark-fg-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-country-trigger-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-light-bg-hover",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-light-bg-pressed",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-light-bg-focus",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-light-icon-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-light-icon-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-dark-bg-hover",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-dark-bg-pressed",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-dark-icon-default",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-dark-icon-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-dark-icon-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-step-button-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-bg-default",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-bg-selected",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-bg-error",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-bg-disabled",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-border-default",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-border-hover",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-border-selected",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-border-error",
+      "value": "#ff7557",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-border-disabled",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-light-fg-disabled",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-bg-default",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-bg-selected",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-bg-error",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-bg-disabled",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-border-default",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-border-hover",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-border-selected",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-border-error",
+      "value": "#ff7557",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-border-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-fg-default",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-segmented-control-on-dark-fg-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-default",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-hover",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-pressed",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-active",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-error",
+      "value": "#ff7557",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-border-disabled",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-default",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-hover",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-pressed",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-focus",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-active",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-error",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-bg-disabled",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-hover",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-pressed",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-focus",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-active",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-error",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-light-fg-disabled",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-default",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-hover",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-pressed",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-active",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-error",
+      "value": "#ff7557",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-border-disabled",
+      "value": "#797979",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-default",
+      "value": "#150040",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-hover",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-pressed",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-focus",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-active",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-error",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-bg-disabled",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-default",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-hover",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-pressed",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-focus",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-active",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-error",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tab-on-dark-fg-disabled",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-light-fg-current",
+      "value": "rgba(31, 32, 35, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-light-fill-separator",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-light-fill-muted",
+      "value": "rgba(31, 32, 35, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-light-bg-hover",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-dark-fg-default",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-dark-fg-current",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-dark-fill-separator",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-dark-fill-muted",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-breadcrumb-on-dark-bg-hover",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-pagination-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-pagination-on-light-fg-muted",
+      "value": "rgba(31, 32, 35, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-pagination-on-light-bg-hover",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-pagination-on-dark-fg-default",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-pagination-on-dark-fg-muted",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-pagination-on-dark-bg-hover",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-menu-item-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-menu-item-on-light-fill-chevron",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-menu-item-on-light-bg-hover",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-menu-item-on-light-bg-focus",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-menu-item-on-light-bg-active",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-menu-item-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-dropdown-menu-on-light-bg-surface",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-dropdown-menu-on-light-border-default",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-dropdown-menu-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-dropdown-menu-on-light-fill-icon",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-context-menu-on-light-bg-surface",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-context-menu-on-light-border-default",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-context-menu-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-context-menu-on-light-fill-icon",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-footer-links-on-dark-fg-default",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-footer-links-on-dark-fill-icon",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-footer-links-on-dark-bg-button",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tooltip-on-light-bg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tooltip-on-light-fg-default",
+      "value": "#fafafa",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tooltip-on-light-fill-arrow",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tooltip-on-dark-bg-default",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tooltip-on-dark-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-tooltip-on-dark-fill-arrow",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-linear-progress-bar-on-light-bg-track",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-linear-progress-bar-on-light-fill-indicator",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-linear-progress-bar-on-light-fg-label",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-linear-progress-bar-on-dark-bg-track",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-linear-progress-bar-on-dark-fill-indicator",
+      "value": "#fafafa",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-linear-progress-bar-on-dark-fg-label",
+      "value": "#fafafa",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-stepped-progress-bar-on-light-fill-active",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-stepped-progress-bar-on-light-fill-upcoming",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-stepped-progress-bar-on-dark-fill-active",
+      "value": "#fafafa",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-stepped-progress-bar-on-dark-fill-upcoming",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-information-fill",
+      "value": "rgba(120, 86, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-information-border",
+      "value": "rgba(120, 86, 255, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-information-text",
+      "value": "#2e1670",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-error-fill",
+      "value": "rgba(255, 117, 87, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-error-border",
+      "value": "rgba(255, 117, 87, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-error-text",
+      "value": "#661d2d",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-warning-fill",
+      "value": "rgba(248, 188, 60, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-warning-border",
+      "value": "rgba(248, 188, 60, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-warning-text",
+      "value": "#6e4319",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-success-fill",
+      "value": "rgba(59, 169, 116, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-success-border",
+      "value": "rgba(59, 169, 116, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-light-success-text",
+      "value": "#0f472c",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-information-fill",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-information-border",
+      "value": "#9074ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-information-text",
+      "value": "#dad0ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-error-fill",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-error-border",
+      "value": "#ff8e75",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-error-text",
+      "value": "#ffd7cf",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-warning-fill",
+      "value": "rgba(248, 188, 60, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-warning-border",
+      "value": "#f9c85f",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-warning-text",
+      "value": "#fdecc8",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-success-fill",
+      "value": "rgba(59, 169, 116, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-success-border",
+      "value": "#5eb88d",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-inline-banner-on-dark-success-text",
+      "value": "#c8e7d8",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-information-surface",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-information-fill",
+      "value": "rgba(120, 86, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-information-border",
+      "value": "rgba(120, 86, 255, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-information-text",
+      "value": "#2e1670",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-success-surface",
+      "value": "rgba(59, 169, 116, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-success-fill",
+      "value": "rgba(59, 169, 116, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-success-border",
+      "value": "rgba(59, 169, 116, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-success-text",
+      "value": "#0f472c",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-warning-surface",
+      "value": "rgba(248, 188, 60, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-warning-fill",
+      "value": "rgba(248, 188, 60, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-warning-border",
+      "value": "rgba(248, 188, 60, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-warning-text",
+      "value": "#6e4319",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-error-surface",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-error-fill",
+      "value": "rgba(255, 117, 87, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-error-border",
+      "value": "rgba(255, 117, 87, 0.5)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-light-error-text",
+      "value": "#661d2d",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-information-surface",
+      "value": "rgba(120, 86, 255, 0.4)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-information-fill",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-information-border",
+      "value": "#9074ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-information-text",
+      "value": "#dad0ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-success-surface",
+      "value": "rgba(59, 169, 116, 0.4)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-success-fill",
+      "value": "rgba(59, 169, 116, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-success-border",
+      "value": "#5eb88d",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-success-text",
+      "value": "#c8e7d8",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-warning-surface",
+      "value": "rgba(248, 188, 60, 0.4)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-warning-fill",
+      "value": "rgba(248, 188, 60, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-warning-border",
+      "value": "#f9c85f",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-warning-text",
+      "value": "#fdecc8",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-error-surface",
+      "value": "rgba(255, 117, 87, 0.4)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-error-fill",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-error-border",
+      "value": "#ff8e75",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-toast-on-dark-error-text",
+      "value": "#ffd7cf",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-light-purple-bg",
+      "value": "rgba(120, 86, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-dark-purple-bg",
+      "value": "#c1b1ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-purple-icon",
+      "value": "#2e1670",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-light-pool-bg",
+      "value": "rgba(114, 190, 244, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-dark-pool-bg",
+      "value": "#bee1fa",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-pool-icon",
+      "value": "#1d4b6d",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-light-mint-bg",
+      "value": "rgba(127, 225, 216, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-dark-mint-bg",
+      "value": "#c4f1ed",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-mint-icon",
+      "value": "#205f56",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-light-lava-bg",
+      "value": "rgba(255, 117, 87, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-dark-lava-bg",
+      "value": "#ffbfb1",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-lava-icon",
+      "value": "#661d2d",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-light-mustard-bg",
+      "value": "rgba(248, 188, 60, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-dark-mustard-bg",
+      "value": "#fce0a5",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-mustard-icon",
+      "value": "#6e4319",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-light-grass-bg",
+      "value": "rgba(59, 169, 116, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-on-dark-grass-bg",
+      "value": "#a5d7bf",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--icon-tile-grass-icon",
+      "value": "#0f472c",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-header-cell-on-light-bg-hover",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-header-cell-on-light-bg-pressed",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-header-cell-on-light-bg-focus",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-header-cell-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-header-cell-on-light-fg-default",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-cell-on-light-fg-default",
+      "value": "rgba(31, 32, 35, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-row-on-light-bg-hover",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-row-on-light-bg-selected",
+      "value": "rgba(31, 32, 35, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-row-on-light-bg-focus",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-row-on-light-border-default",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-table-row-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-light-bg-closed",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-light-bg-open",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-light-border-default",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-light-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-dark-bg-closed",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-dark-bg-open",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-dark-border-default",
+      "value": "rgba(255, 255, 255, 0.3)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-dark-border-focus",
+      "value": "#7856ff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-on-light-bg-truncated",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-on-light-border-ring",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-on-light-fg-truncated",
+      "value": "#1f2023",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-feature-table-row-on-light-bg-light",
+      "value": "#ffffff",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-feature-table-row-on-light-bg-muted",
+      "value": "#f4f4f4",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-feature-table-row-on-light-fg-default",
+      "value": "rgba(31, 32, 35, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-feature-table-row-on-light-border-default",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-light-bg-hover",
+      "value": "rgba(31, 32, 35, 0.07)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-light-bg-pressed",
+      "value": "rgba(31, 32, 35, 0.15)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-dark-bg-hover",
+      "value": "rgba(255, 255, 255, 0.1)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-accordion-item-on-dark-bg-pressed",
+      "value": "rgba(255, 255, 255, 0.15)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-on-light-bg-overflow",
+      "value": "#eaeaea",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-group-on-light-bg",
+      "value": "rgba(255, 255, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-group-on-light-border",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--interactive-component-avatar-group-on-light-highlight",
+      "value": "rgba(255, 255, 255, 0.7)",
+      "kind": null,
+      "file": "semantic-colors.css",
+      "group": "Semantic colours"
+    },
+    {
+      "name": "--elevation-form-on-light",
+      "value": "0 0 0 8px rgba(255, 255, 255, 0.5), 0 4px 30px 0 rgba(176, 148, 255, 0.2)",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--elevation-form-field",
+      "value": "0 0 6px 0 rgba(0, 0, 0, 0.06)",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-image",
+      "value": "24px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-navlink-icon-gap",
+      "value": "4px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-quote-attribution-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-input-compact-right-left",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-toggle-track",
+      "value": "2px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--footer-column-gap",
+      "value": "37px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--line-height-relaxed",
+      "value": "1.5",
+      "kind": "font",
+      "file": "typography.css",
+      "group": "Typography"
+    },
+    {
+      "name": "--inset-stat-suffix-offset",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-link-right-left",
+      "value": "4px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-link",
+      "value": "2px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-top-bottom",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-left",
+      "value": "9px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-right",
+      "value": "11px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-compact-right",
+      "value": "9px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-caret-right-left",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-icon-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-control-button-divider",
+      "value": "0.5px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-phone-input-left",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-country-select-right",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-country-trigger-top-bottom",
+      "value": "2px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-country-trigger-right-left",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-country-trigger-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-number-input-right",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-number-input-gap",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-stepper-gap",
+      "value": "2px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-segmented-top-bottom",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-segmented-right-left",
+      "value": "10px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-flag",
+      "value": "2px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--layout-content-max-width",
+      "value": "var(--max-width-980)",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--elevation-menu",
+      "value": "0 4px 6px 0 rgba(27, 11, 59, 0.1)",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-pagination-gap",
+      "value": "4px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-menu-item-padding",
+      "value": "4px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-menu-item-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-stepped-progress-gap",
+      "value": "4px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-tooltip",
+      "value": "4px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-inline-banner",
+      "value": "4px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-toast",
+      "value": "4px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-progress",
+      "value": "100px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-tooltip-top-bottom",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-tooltip-right-left",
+      "value": "16px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-tooltip-content-gap",
+      "value": "10px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-inline-banner-top-bottom",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-inline-banner-right-left",
+      "value": "16px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-inline-banner-icon-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-toast-padding",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-toast-icon-gap",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-toast-icon",
+      "value": "4px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-accordion-item",
+      "value": "16px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--border-radius-feature-table-row",
+      "value": "4px",
+      "kind": null,
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-table-header-cell-right-left",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-table-header-cell-icon-gap",
+      "value": "6px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-table-cell-right-left",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-table-row-right-left",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-accordion-item-padding",
+      "value": "16px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-accordion-item-content-gap",
+      "value": "10px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-feature-table-row-padding",
+      "value": "24px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-feature-table-row-icon-gap",
+      "value": "8px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-avatar-group-padding",
+      "value": "4px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-avatar-group-overlap",
+      "value": "12px",
+      "kind": "spacing",
+      "file": "semantic-layout.css",
+      "group": "Semantic layout"
+    },
+    {
+      "name": "--inset-avatar-group-step",
+      "value": "20px",
       "kind": "spacing",
       "file": "semantic-layout.css",
       "group": "Semantic layout"

@@ -1,1 +1,4 @@
 node_modules
+.DS_Store
+.claude/settings.local.json
+skills/heliograph-landing-builder/demo/heliograph-landing-builder-demo.mp4

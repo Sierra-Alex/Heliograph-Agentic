@@ -65,6 +65,29 @@
   min-width: 0;
   aspect-ratio: 1 / 1;
   border-radius: var(--border-radius-content);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--generic-spacing-sm);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Empty state: the ImageRatio pattern's placeholder fills the whole well. */
+.pc__placeholder {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: inherit;
+}
+
+/* Product screenshot sitting on the gradient. */
+.pc__shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-content);
+  background: var(--surface-light);
 }
 
 /* ---- Alignment ---- */

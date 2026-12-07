@@ -1,0 +1,13 @@
+/* SearchField reuses the TextInput shell (.text-input) for every state,
+   light and dark. This file only strips the browser's search chrome. */
+
+.search-field__field {
+  appearance: none;
+}
+
+.search-field__field::-webkit-search-decoration,
+.search-field__field::-webkit-search-cancel-button,
+.search-field__field::-webkit-search-results-button,
+.search-field__field::-webkit-search-results-decoration {
+  appearance: none;
+}

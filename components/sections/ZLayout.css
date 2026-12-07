@@ -51,6 +51,15 @@
   min-width: 0;
   aspect-ratio: 1 / 1;
   border-radius: var(--border-radius-content);
+  position: relative;
+}
+
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
+.zl__placeholder {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: inherit;
 }
 
 /* ---- Image Position ---- */

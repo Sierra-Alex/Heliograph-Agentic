@@ -46,7 +46,7 @@
 
 .radio__input:focus-visible + .radio__circle {
   border-color: var(--interactive-component-radio-border-focus);
-  box-shadow: 0px 0px 0px 4px rgba(120, 86, 255, 0.3);
+  box-shadow: var(--focus);
   overflow: clip;
 }
 

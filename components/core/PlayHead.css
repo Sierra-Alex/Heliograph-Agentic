@@ -39,7 +39,7 @@
 }
 
 .ph:not(.ph--on-dark):focus-visible {
-  box-shadow: inset 0 0 0 1.5px var(--interactive-component-secondary-on-light-focus-border), 0 0 0 4px rgba(120, 86, 255, 0.3);
+  box-shadow: inset 0 0 0 1.5px var(--interactive-component-secondary-on-light-focus-border), var(--focus);
   overflow: clip;
 }
 
@@ -55,7 +55,7 @@
 }
 
 .ph.ph--on-dark:focus-visible {
-  box-shadow: inset 0 0 0 1.5px var(--interactive-component-secondary-on-dark-focus-border), 0 0 0 4px rgba(120, 86, 255, 0.3);
+  box-shadow: inset 0 0 0 1.5px var(--interactive-component-secondary-on-dark-focus-border), var(--focus);
   overflow: clip;
 }
 
@@ -64,4 +64,14 @@
 .ph:disabled {
   opacity: calc(var(--alpha-60) / 100);
   cursor: not-allowed;
+}
+
+/* ---- Pressed (Figma: secondary fill-pressed) ---- */
+
+.ph:not(.ph--on-dark):active:not(:disabled) {
+  background-color: var(--interactive-component-secondary-on-light-fill-pressed);
+}
+
+.ph.ph--on-dark:active:not(:disabled) {
+  background-color: var(--interactive-component-secondary-on-dark-fill-pressed);
 }

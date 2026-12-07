@@ -16,7 +16,9 @@ export function Quotes({color="purple",pageBackground="dark",quotes=DEFAULT_QUOT
           </div>
         </div>
         <div className="qc__logos">
-          {Array.from({length:logoCount}).map((_,i)=>(<button type="button" key={i} className={cx("qc__logo",current===i&&"qc__logo--active")} onClick={()=>pick(i)} aria-label={"Quote "+(i+1)}></button>))}
+          {quotes.some(x=>x.logo)
+            ?quotes.map((x,i)=>(<button type="button" key={i} className={cx("qc__logo","qc__logo--img",current===i&&"qc__logo--active")} onClick={()=>pick(i)} aria-label={x.company||"Quote "+(i+1)}>{x.logo&&<img src={x.logo} alt=""/>}</button>))
+            :Array.from({length:logoCount}).map((_,i)=>(<button type="button" key={i} className={cx("qc__logo",current===i&&"qc__logo--active")} onClick={()=>pick(i)} aria-label={"Quote "+(i+1)}></button>))}
         </div>
       </div>
       {children&&<div className="qc__media">{children}</div>}

@@ -1,6 +1,7 @@
 import React from "react";
 import { Tag } from "../core/Tag.jsx";
 import { Button } from "../core/Button.jsx";
+import { ImageRatio } from "./ImageRatio.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 const DARK=new Set(["purple","pool","mint","lava","mustard","grass"]);
 export function LgResourceCards({color="gray",imagePosition="right",alignment="center",largeImage=true,tagText="Label",headline="Headline goes here",subhead="Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",ctaLabel="Get Started",children,className}){
@@ -13,7 +14,7 @@ export function LgResourceCards({color="gray",imagePosition="right",alignment="c
     </div>
     <div className="rc__actions"><Button variant="primary" size="lg" onDark={isDark}>{ctaLabel}</Button></div>
   </div></div>);
-  const image=(<div className={cx("rc__image",largeImage?"rc__image--square":"rc__image--wide")}>{children||<div className="rc__image-placeholder"/>}</div>);
+  const image=(<div className={cx("rc__image",largeImage?"rc__image--square":"rc__image--wide")}>{children||<ImageRatio className="rc__image-placeholder" aria-hidden="true"/>}</div>);
   return (<div className={cx("rc","rc--"+color,"rc--img-"+imagePosition,"rc--align-"+alignment,className)}>
     {imagePosition==="left"?<>{image}{content}</>:<>{content}{image}</>}
   </div>);

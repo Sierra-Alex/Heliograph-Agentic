@@ -9,8 +9,10 @@ export interface LogoCarouselProps {
   size?: "full" | "tight";
   /** Vertical padding: lg = 80px, sm = 40px. @default "lg" */
   stackSizing?: "lg" | "sm";
-  /** @default 11 */
+  /** Number of placeholder slots when `logos` is not set. @default 11 */
   logoCount?: number;
+  /** Customer logos to scroll. Single-colour SVGs; painted in the surface's logo colour (gray-10 on light). Overrides `logoCount`. */
+  logos?: { src: string; alt: string }[];
   className?: string;
 }
 export function LogoCarousel(props: LogoCarouselProps): JSX.Element;

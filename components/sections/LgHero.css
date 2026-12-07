@@ -15,7 +15,8 @@
   flex-direction: column;
   align-items: center;
   gap: var(--generic-spacing-lg);
-  padding: var(--stack-section-lg) var(--layout-grid-desktop-plus-margin) var(--layout-grid-desktop-plus-margin);
+  /* Image well sits 24px from the banner edge (Figma: LgHero, node 1191:16647). */
+  padding: var(--stack-section-lg) var(--generic-spacing-sm) var(--generic-spacing-sm);
   border-radius: var(--border-radius-sm-outer);
   overflow: clip;
   position: relative;
@@ -60,12 +61,12 @@
   flex-shrink: 0;
 }
 
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
 .lh__image-placeholder {
   position: absolute;
   inset: 0;
-  background: var(--surface-muted);
   border-radius: inherit;
-  opacity: 0.4;
+  aspect-ratio: auto;
 }
 
 /* ---- Simple gradient ---- */

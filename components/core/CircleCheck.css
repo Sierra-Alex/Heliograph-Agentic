@@ -4,7 +4,7 @@
   flex-shrink: 0;
 }
 
-.ccheck--dark .ccheck__disc { fill: var(--colors-purple-02); }
-.ccheck--dark .ccheck__tick { stroke: #1b0b3b; }
-.ccheck--light .ccheck__disc { fill: var(--colors-purple-06); }
-.ccheck--light .ccheck__tick { stroke: var(--colors-absolute-white); }
+.ccheck--dark .ccheck__disc { fill: var(--icon-check-on-dark-disc); }
+.ccheck--dark .ccheck__tick { stroke: var(--icon-check-on-dark-tick); }
+.ccheck--light .ccheck__disc { fill: var(--icon-check-on-light-disc); }
+.ccheck--light .ccheck__tick { stroke: var(--icon-check-on-light-tick); }

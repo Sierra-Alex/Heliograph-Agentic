@@ -1,0 +1,22 @@
+/* DropdownMenu / ContextMenu — Figma 03 DropdownMenu and 04 ContextMenu.
+   White panel, 1px #eaeaea border, 8px padding, stacked MenuItems.
+   Shared panel styles live here; ContextMenu.css only swaps tokens. */
+
+.menu-panel {
+  display: inline-flex;
+  flex-direction: column;
+  min-width: 160px;
+  padding: var(--generic-spacing-xx-sm);
+  border: var(--standard) solid var(--interactive-component-dropdown-menu-on-light-border-default);
+  border-radius: var(--border-radius-control);
+  background-color: var(--interactive-component-dropdown-menu-on-light-bg-surface);
+  box-shadow: var(--elevation-menu);
+}
+
+.dropdown-menu .menu-item {
+  color: var(--interactive-component-dropdown-menu-on-light-fg-default);
+}
+
+.dropdown-menu .menu-item__icon {
+  color: var(--interactive-component-dropdown-menu-on-light-fill-icon);
+}

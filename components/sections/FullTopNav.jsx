@@ -1,5 +1,6 @@
 import React from "react";
 import { Button } from "../core/Button.jsx";
+import { NavLink } from "../core/NavLink.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 const NAV_LINKS=[{label:"Platform",dropdown:true},{label:"Solutions",dropdown:true},{label:"Resources",dropdown:true},{label:"Pricing",dropdown:false}];
 export function FullTopNav({desktopSize="desktop-plus",links=NAV_LINKS,logoSrc="assets/logos/main-logo-gray-10.svg",caretSrc="assets/icons/caret-down.svg",burgerSrc="assets/icons/burger-menu.svg",onNavigate,className}){
@@ -9,9 +10,7 @@ export function FullTopNav({desktopSize="desktop-plus",links=NAV_LINKS,logoSrc="
     <div className="tn__left">
       <img className="tn__logo" src={logoSrc} alt="Mixpanel"/>
       {isDesktop&&<div className="tn__links">{links.map(l=>(
-        <button key={l.label} className="tn__link" onClick={()=>onNavigate&&onNavigate(l.label)}>{l.label}
-          {l.dropdown&&<span className="tn__caret"><img src={caretSrc} alt=""/></span>}
-        </button>))}
+        <NavLink key={l.label} caret={!!l.dropdown} onClick={e=>{if(onNavigate){e.preventDefault();onNavigate(l.label);}}}>{l.label}</NavLink>))}
       </div>}
     </div>
     <div className="tn__right">

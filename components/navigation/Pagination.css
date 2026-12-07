@@ -1,0 +1,72 @@
+/* Pagination — Figma 06 Pagination + 04 SmArrow (RoundIconButton sm).
+   B4 page numbers, min 16x24, 4px apart; 16px from each arrow.
+   Other pages sit at 80%; the current page is 100%. Hover underlines. */
+
+.pagination {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--generic-spacing-x-sm);
+}
+
+.pagination__pages {
+  display: flex;
+  align-items: center;
+  gap: var(--inset-pagination-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pagination__page,
+.pagination__ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 24px;
+  font: var(--body-b4);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+.pagination__page {
+  padding: 0;
+  border: none;
+  border-radius: var(--border-radius-link);
+  background: none;
+  color: var(--interactive-component-pagination-on-light-fg-muted);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.pagination__page:hover {
+  text-decoration: underline;
+}
+
+.pagination__page:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.pagination__page--current {
+  color: var(--interactive-component-pagination-on-light-fg-default);
+  cursor: default;
+}
+
+.pagination__page--current:hover {
+  text-decoration: none;
+}
+
+.pagination__ellipsis {
+  color: var(--interactive-component-pagination-on-light-fg-default);
+}
+
+/* On dark */
+
+.pagination--on-dark .pagination__page {
+  color: var(--interactive-component-pagination-on-dark-fg-muted);
+}
+
+.pagination--on-dark .pagination__page--current,
+.pagination--on-dark .pagination__ellipsis {
+  color: var(--interactive-component-pagination-on-dark-fg-default);
+}

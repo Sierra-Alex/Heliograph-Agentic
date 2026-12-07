@@ -1,0 +1,42 @@
+/* ---- Avatar ---- */
+
+.avatar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--border-radius-pill);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.avatar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 var(--standard) var(--interactive-component-avatar-on-light-border-ring);
+  pointer-events: none;
+}
+
+.avatar__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.avatar--overflow {
+  background: var(--interactive-component-avatar-on-light-bg-overflow);
+}
+
+.avatar__count {
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--interactive-component-avatar-on-light-fg-truncated);
+  white-space: nowrap;
+}

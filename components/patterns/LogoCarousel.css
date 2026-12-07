@@ -52,8 +52,32 @@
   flex-shrink: 0;
   width: 112px;
   height: 27px;
-  border-radius: var(--border-radius-controls);
+  border-radius: var(--border-radius-control);
   background: var(--surface-muted);
+}
+
+/* Real logos: the slot sizes to the logo (hidden img) and paints the logo as a
+   mask filled with the surface's logo colour, so any SVG takes the token colour. */
+.lc__logo--img {
+  position: relative;
+  width: auto;
+  background: none;
+}
+
+.lc__logo--img img {
+  display: block;
+  height: 100%;
+  width: auto;
+  visibility: hidden;
+}
+
+.lc__logo--img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--lc-logo-color);
+  -webkit-mask: var(--lc-logo) center / contain no-repeat;
+  mask: var(--lc-logo) center / contain no-repeat;
 }
 
 /* ---- Stack sizing ---- */
@@ -83,6 +107,10 @@
   opacity: 1;
 }
 
+.lc--light .lc__logo--img {
+  --lc-logo-color: var(--text-on-light-headline);
+}
+
 /* ---- Theme: dark ---- */
 
 .lc--dark .lc__headline {
@@ -94,5 +122,11 @@
 }
 
 .lc--dark .lc__logo {
-  background: #ffffff;
+  background: var(--surface-light);
+}
+
+.lc--dark .lc__logo--img {
+  --lc-logo-color: var(--text-on-dark-body);
+  background: none;
+  opacity: 1;
 }

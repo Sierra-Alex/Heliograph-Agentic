@@ -1,0 +1,32 @@
+/* ---- AvatarGroup: glass pill ---- */
+
+.avatar-group {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--generic-spacing-xx-sm);
+  padding: var(--inset-avatar-group-padding);
+  border-radius: var(--border-radius-pill);
+  background: var(--interactive-component-avatar-group-on-light-bg);
+  border: var(--standard) solid var(--interactive-component-avatar-group-on-light-border);
+  box-shadow: inset 0.78px 1.56px 3.13px var(--interactive-component-avatar-group-on-light-highlight);
+  box-sizing: border-box;
+}
+
+.avatar-group--headline {
+  padding-right: var(--generic-spacing-x-sm);
+}
+
+.avatar-group__stack {
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--inset-avatar-group-step);
+  align-items: center;
+  padding-right: var(--inset-avatar-group-overlap);
+}
+
+.avatar-group__headline {
+  font: var(--body-b4);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-headline);
+  white-space: nowrap;
+}

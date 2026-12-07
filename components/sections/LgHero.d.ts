@@ -12,6 +12,10 @@ export interface LgHeroProps {
   subhead?: string;
   /** @default true */
   includeNav?: boolean;
+  /** Show the secondary button in the lockup. @default true */
+  includeSecondary?: boolean;
+  /** Customer logos for the strip under the lockup (passed to LogoCarousel). */
+  logos?: { src: string; alt: string }[];
   /** Replaces the image placeholder. */
   children?: React.ReactNode;
   className?: string;

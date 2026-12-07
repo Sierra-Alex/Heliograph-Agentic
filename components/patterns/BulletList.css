@@ -14,7 +14,7 @@
 .blist__rule {
   align-self: stretch;
   height: var(--thin);
-  background: rgba(0, 0, 0, 0.2);
+  background: var(--divider-strong-on-light);
 }
 
 .blist__items {

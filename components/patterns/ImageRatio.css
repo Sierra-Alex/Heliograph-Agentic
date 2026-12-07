@@ -6,6 +6,12 @@
   background: var(--surface-muted);
 }
 
+/* Empty well: a square pattern signalling "image goes here". Cards and
+   sections use this placeholder, so changing it here cascades everywhere. */
+.imr--empty {
+  background: repeating-conic-gradient(var(--surface-muted) 0% 25%, var(--surface-light) 0% 50%) 0 0 / 16px 16px;
+}
+
 .imr--1-1 { aspect-ratio: 1 / 1; }
 .imr--1-2 { aspect-ratio: 2 / 1; }
 

@@ -1,0 +1,54 @@
+/* InlineBanner — Figma 02 InlineBanner. Full-width status message:
+   16px icon, B4-medium headline, B4 body. Colours alias the Tag hues:
+   information = purple, error = lava, warning = mustard, success = grass. */
+
+.inline-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--inset-inline-banner-icon-gap);
+  width: 100%;
+  padding: var(--inset-inline-banner-top-bottom) var(--inset-inline-banner-right-left);
+  border: var(--standard) solid;
+  border-radius: var(--border-radius-inline-banner);
+}
+
+/* The icon box is one B4 line tall so the icon centres on the first line. */
+.inline-banner__icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 1lh;
+  font: var(--body-b4);
+}
+
+.inline-banner__text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.inline-banner__headline {
+  margin: 0;
+  font: var(--body-b4-medium);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+.inline-banner__body {
+  font: var(--body-b4);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+.inline-banner__body > p {
+  margin: 0;
+}
+
+.inline-banner--information { background-color: var(--interactive-component-inline-banner-on-light-information-fill); border-color: var(--interactive-component-inline-banner-on-light-information-border); color: var(--interactive-component-inline-banner-on-light-information-text); }
+.inline-banner--error { background-color: var(--interactive-component-inline-banner-on-light-error-fill); border-color: var(--interactive-component-inline-banner-on-light-error-border); color: var(--interactive-component-inline-banner-on-light-error-text); }
+.inline-banner--warning { background-color: var(--interactive-component-inline-banner-on-light-warning-fill); border-color: var(--interactive-component-inline-banner-on-light-warning-border); color: var(--interactive-component-inline-banner-on-light-warning-text); }
+.inline-banner--success { background-color: var(--interactive-component-inline-banner-on-light-success-fill); border-color: var(--interactive-component-inline-banner-on-light-success-border); color: var(--interactive-component-inline-banner-on-light-success-text); }
+
+.inline-banner--on-dark.inline-banner--information { background-color: var(--interactive-component-inline-banner-on-dark-information-fill); border-color: var(--interactive-component-inline-banner-on-dark-information-border); color: var(--interactive-component-inline-banner-on-dark-information-text); }
+.inline-banner--on-dark.inline-banner--error { background-color: var(--interactive-component-inline-banner-on-dark-error-fill); border-color: var(--interactive-component-inline-banner-on-dark-error-border); color: var(--interactive-component-inline-banner-on-dark-error-text); }
+.inline-banner--on-dark.inline-banner--warning { background-color: var(--interactive-component-inline-banner-on-dark-warning-fill); border-color: var(--interactive-component-inline-banner-on-dark-warning-border); color: var(--interactive-component-inline-banner-on-dark-warning-text); }
+.inline-banner--on-dark.inline-banner--success { background-color: var(--interactive-component-inline-banner-on-dark-success-fill); border-color: var(--interactive-component-inline-banner-on-dark-success-border); color: var(--interactive-component-inline-banner-on-dark-success-text); }

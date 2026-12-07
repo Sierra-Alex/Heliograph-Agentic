@@ -1,6 +1,8 @@
 /* Heliograph component styles — copied verbatim from mixpanel/Heliograph src/components. */
 @import url('core/Button.css');
 @import url('core/Tag.css');
+@import url('core/ControlButton.css');
+@import url('core/Link.css');
 @import url('core/NavLink.css');
 @import url('core/LogoMark.css');
 @import url('core/CircleCheck.css');
@@ -13,6 +15,27 @@
 @import url('forms/Radio.css');
 @import url('forms/Toggle.css');
 @import url('forms/TextInput.css');
+@import url('forms/SearchField.css');
+@import url('forms/PhoneInput.css');
+@import url('forms/NumberInput.css');
+@import url('forms/SegmentedController.css');
+@import url('core/IconTile.css');
+@import url('navigation/Tabs.css');
+@import url('navigation/MenuItem.css');
+@import url('navigation/DropdownMenu.css');
+@import url('navigation/ContextMenu.css');
+@import url('navigation/Breadcrumb.css');
+@import url('navigation/Pagination.css');
+@import url('navigation/FooterLink.css');
+@import url('feedback/Tooltip.css');
+@import url('feedback/InlineBanner.css');
+@import url('feedback/Toast.css');
+@import url('feedback/LinearProgressBar.css');
+@import url('feedback/SteppedProgressBar.css');
+@import url('core/Avatar.css');
+@import url('patterns/AvatarGroup.css');
+@import url('data/Table.css');
+@import url('data/FeatureTableRow.css');
 @import url('patterns/CoreTypeLockups.css');
 @import url('patterns/HorizontalCoreType.css');
 @import url('patterns/LgResourceCards.css');

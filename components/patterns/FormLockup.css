@@ -5,15 +5,15 @@
   flex-direction: column;
   max-width: 670px;
   border-radius: var(--border-radius-sm-outer);
-  box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.5), 0 4px 30px 0 rgba(176, 148, 255, 0.2);
+  box-shadow: var(--elevation-form-on-light);
 }
 
 .fl__container {
   align-self: stretch;
   padding: var(--generic-spacing-md);
   border-radius: var(--border-radius-sm-outer);
-  background: var(--colors-absolute-white);
-  box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.06);
+  background: var(--surface-light);
+  box-shadow: var(--elevation-form-field);
 }
 
 .fl__form {

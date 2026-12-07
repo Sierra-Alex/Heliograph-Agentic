@@ -1,0 +1,157 @@
+/* Tabs — Figma 01 Tab (tab-end-left / center / tab-end-right pieces).
+   36px joined tabs, 8/10 padding, B5. Neighbours share one 1px border;
+   a hovered/active/focused tab redraws its left edge with a 1px shadow. */
+
+.tabs {
+  display: inline-flex;
+}
+
+.tabs__tab {
+  position: relative;
+  margin: 0;
+  padding: var(--generic-spacing-xx-sm) var(--inset-segmented-right-left);
+  border: var(--standard) solid var(--interactive-component-tab-on-light-border-default);
+  border-radius: 0;
+  background-color: var(--interactive-component-tab-on-light-bg-default);
+  color: var(--interactive-component-tab-on-light-fg-default);
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
+}
+
+.tabs__tab + .tabs__tab {
+  border-left-width: 0;
+}
+
+.tabs__tab:first-child {
+  border-radius: var(--border-radius-control) 0 0 var(--border-radius-control);
+}
+
+.tabs__tab:last-child {
+  border-radius: 0 var(--border-radius-control) var(--border-radius-control) 0;
+}
+
+.tabs__tab:only-child {
+  border-radius: var(--border-radius-control);
+}
+
+.tabs__tab:hover {
+  z-index: 1;
+  background-color: var(--interactive-component-tab-on-light-bg-hover);
+  border-color: var(--interactive-component-tab-on-light-border-hover);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-light-border-hover);
+}
+
+.tabs__tab:active {
+  z-index: 1;
+  background-color: var(--interactive-component-tab-on-light-bg-pressed);
+  border-color: var(--interactive-component-tab-on-light-border-pressed);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-light-border-pressed);
+}
+
+.tabs__tab--active,
+.tabs__tab--active:hover {
+  z-index: 1;
+  background-color: var(--interactive-component-tab-on-light-bg-active);
+  border-color: var(--interactive-component-tab-on-light-border-active);
+  color: var(--interactive-component-tab-on-light-fg-active);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-light-border-active);
+}
+
+.tabs__tab--error,
+.tabs__tab--error:hover {
+  z-index: 1;
+  background-color: var(--interactive-component-tab-on-light-bg-error);
+  border-color: var(--interactive-component-tab-on-light-border-error);
+  color: var(--interactive-component-tab-on-light-fg-error);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-light-border-error);
+}
+
+.tabs__tab:focus-visible {
+  z-index: 2;
+  outline: none;
+  background-color: var(--interactive-component-tab-on-light-bg-focus);
+  border-color: var(--interactive-component-tab-on-light-border-focus);
+  color: var(--interactive-component-tab-on-light-fg-focus);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-light-border-focus), var(--focus);
+}
+
+.tabs__tab:disabled,
+.tabs__tab:disabled:hover {
+  z-index: 0;
+  background-color: var(--interactive-component-tab-on-light-bg-disabled);
+  border-color: var(--interactive-component-tab-on-light-border-disabled);
+  color: var(--interactive-component-tab-on-light-fg-disabled);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* The first tab keeps its own left border, so it never needs the edge shadow. */
+.tabs .tabs__tab:first-child:not(:focus-visible) {
+  box-shadow: none;
+}
+
+.tabs .tabs__tab:first-child:focus-visible {
+  box-shadow: var(--focus);
+}
+
+/* ---- On dark ----
+   Figma hides the default and hover fills on dark (the bound tokens would be
+   unreadable), so both stay transparent here. */
+
+.tabs--on-dark .tabs__tab {
+  background-color: transparent;
+  border-color: var(--interactive-component-tab-on-dark-border-default);
+  color: var(--interactive-component-tab-on-dark-fg-default);
+}
+
+.tabs--on-dark .tabs__tab:hover {
+  background-color: transparent;
+  border-color: var(--interactive-component-tab-on-dark-border-hover);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-dark-border-hover);
+}
+
+.tabs--on-dark .tabs__tab:active {
+  background-color: var(--interactive-component-tab-on-dark-bg-pressed);
+  border-color: var(--interactive-component-tab-on-dark-border-pressed);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-dark-border-pressed);
+}
+
+.tabs--on-dark .tabs__tab--active,
+.tabs--on-dark .tabs__tab--active:hover {
+  background-color: var(--interactive-component-tab-on-dark-bg-active);
+  border-color: var(--interactive-component-tab-on-dark-border-active);
+  color: var(--interactive-component-tab-on-dark-fg-active);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-dark-border-active);
+}
+
+.tabs--on-dark .tabs__tab--error,
+.tabs--on-dark .tabs__tab--error:hover {
+  background-color: var(--interactive-component-tab-on-dark-bg-error);
+  border-color: var(--interactive-component-tab-on-dark-border-error);
+  color: var(--interactive-component-tab-on-dark-fg-error);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-dark-border-error);
+}
+
+.tabs--on-dark .tabs__tab:focus-visible {
+  background-color: var(--interactive-component-tab-on-dark-bg-focus);
+  border-color: var(--interactive-component-tab-on-dark-border-focus);
+  color: var(--interactive-component-tab-on-dark-fg-focus);
+  box-shadow: -1px 0 0 0 var(--interactive-component-tab-on-dark-border-focus), var(--focus);
+}
+
+.tabs--on-dark .tabs__tab:disabled,
+.tabs--on-dark .tabs__tab:disabled:hover {
+  background-color: var(--interactive-component-tab-on-dark-bg-disabled);
+  border-color: var(--interactive-component-tab-on-dark-border-disabled);
+  color: var(--interactive-component-tab-on-dark-fg-disabled);
+  box-shadow: none;
+}
+
+.tabs.tabs--on-dark .tabs__tab:first-child:not(:focus-visible) {
+  box-shadow: none;
+}

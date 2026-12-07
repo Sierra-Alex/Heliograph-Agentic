@@ -45,8 +45,8 @@
 .ac__logo-placeholder {
   width: 112px;
   height: 27px;
-  background: var(--surface-muted);
-  border-radius: var(--border-radius-controls);
+  background: var(--placeholder-on-light);
+  border-radius: var(--border-radius-control);
   flex-shrink: 0;
 }
 
@@ -62,7 +62,7 @@
   width: 112px;
   height: 27px;
   background: var(--surface-muted);
-  border-radius: var(--border-radius-controls);
+  border-radius: var(--border-radius-control);
 }
 
 .ac__quote-body {
@@ -173,7 +173,7 @@
 /* ---- On Dark ---- */
 
 .ac--on-dark .ac__logos-label { color: var(--text-on-dark-body); }
-.ac--on-dark .ac__logo-placeholder { background: rgba(255, 255, 255, 0.1); }
+.ac--on-dark .ac__logo-placeholder { background: var(--placeholder-on-dark); }
 .ac--on-dark .ac__quote-text { color: var(--text-on-dark-body); }
 .ac--on-dark .ac__quote-sep,
 .ac--on-dark .ac__quote-title { color: var(--text-on-dark-body); }

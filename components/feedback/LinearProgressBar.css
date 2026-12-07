@@ -1,0 +1,43 @@
+/* LinearProgressBar — Figma 04 LinearProgressBar. Centred B5 label,
+   8px gap, 3px pill track with a solid indicator. */
+
+.linear-progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--generic-spacing-xx-sm);
+  width: 100%;
+}
+
+.linear-progress__label {
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--interactive-component-linear-progress-bar-on-light-fg-label);
+}
+
+.linear-progress__track {
+  width: 100%;
+  height: 3px;
+  border-radius: var(--border-radius-progress);
+  background-color: var(--interactive-component-linear-progress-bar-on-light-bg-track);
+  overflow: hidden;
+}
+
+.linear-progress__indicator {
+  height: 100%;
+  border-radius: var(--border-radius-progress);
+  background-color: var(--interactive-component-linear-progress-bar-on-light-fill-indicator);
+  transition: width 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.linear-progress--on-dark .linear-progress__label {
+  color: var(--interactive-component-linear-progress-bar-on-dark-fg-label);
+}
+
+.linear-progress--on-dark .linear-progress__track {
+  background-color: var(--interactive-component-linear-progress-bar-on-dark-bg-track);
+}
+
+.linear-progress--on-dark .linear-progress__indicator {
+  background-color: var(--interactive-component-linear-progress-bar-on-dark-fill-indicator);
+}

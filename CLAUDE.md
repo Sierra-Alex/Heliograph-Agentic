@@ -139,9 +139,12 @@ Never place more than four cards in a single row. If more, the row must wrap.
 Each component has four files: `Name.jsx`, `Name.css`, `Name.d.ts`, `Name.prompt.md`.
 
 Components are organised into:
-- **`components/core/`** — Button, Tag, NavLink, LogoMark, CircleCheck, TeamsIcon, RoundIconButton, RoundPlusButton, RoundMinusButton, PlayHead
-- **`components/forms/`** — Checkbox, Radio, Toggle, TextInput
-- **`components/patterns/`** — CoreTypeLockups, HorizontalCoreType, AddedContent, LgResourceCards, MdResourceCards, SmResourceCard, MdProductCards, LogoCarousel, FAQ, ButtonLockup, Stat, ImageRatio, ContentCard, FormLockup, CarouselStep, LayoutGrid, CustomerLogo, HeroImage, BulletList, SmProductCard
+- **`components/core/`** — Button, ControlButton, Tag, Link, NavLink, LogoMark, CircleCheck, TeamsIcon, RoundIconButton, RoundPlusButton, RoundMinusButton, PlayHead, IconTile, Avatar
+- **`components/forms/`** — Checkbox, Radio, Toggle, TextInput, SearchField, PhoneInput, NumberInput, SegmentedController
+- **`components/navigation/`** — Tabs, MenuItem, DropdownMenu, ContextMenu, Breadcrumb, Pagination, FooterLink
+- **`components/feedback/`** — Tooltip, InlineBanner, Toast, LinearProgressBar, SteppedProgressBar
+- **`components/data/`** — Table (with TableHeaderCell, TableRow, TableCell), FeatureTableRow
+- **`components/patterns/`** — CoreTypeLockups, HorizontalCoreType, AddedContent, LgResourceCards, MdResourceCards, SmResourceCard, MdProductCards, LogoCarousel, FAQ, ButtonLockup, Stat, ImageRatio, ContentCard, FormLockup, CarouselStep, LayoutGrid, CustomerLogo, HeroImage, BulletList, SmProductCard, AvatarGroup
 - **`components/sections/`** — FullTopNav, LimitedTopNav, Footer, SmHero, LgHero, MdProductCardLockup, ZLayout, LgProductSection, SmContentCardLockup, FAQs, Quotes, StatLockup, VideoLockup, LgContentCallout, LgProductCard
 
 ### Update checklist
@@ -169,6 +172,9 @@ tokens/                 <- Style Dictionary output + source tokens.json
 components/
   core/                 <- atomic UI elements
   forms/                <- form controls
+  navigation/           <- tabs, menus, breadcrumb, pagination
+  feedback/             <- tooltip, banners, toasts, progress
+  data/                 <- tables, plan comparison rows
   patterns/             <- composable content blocks
   sections/             <- full-width page sections
   components.css        <- imports all component CSS

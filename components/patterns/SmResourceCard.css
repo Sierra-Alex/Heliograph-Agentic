@@ -31,12 +31,12 @@
   overflow: clip;
 }
 
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
 .src__image-placeholder {
   position: absolute;
   inset: 0;
-  background:
-    repeating-conic-gradient(var(--surface-muted) 0% 25%, var(--surface-light) 0% 50%) 0 0 / 16px 16px;
   border-radius: inherit;
+  aspect-ratio: auto;
 }
 
 /* ---- Icon ---- */
@@ -51,11 +51,11 @@
   width: 100%;
   height: 100%;
   background: var(--surface-muted);
-  border-radius: var(--border-radius-controls);
+  border-radius: var(--border-radius-control);
 }
 
 .src__icon-default {
-  color: var(--colors-gray-10);
+  color: var(--text-on-light-headline);
 }
 
 /* ---- Content ---- */
@@ -199,5 +199,5 @@
 .src--lava .src__icon-default,
 .src--mustard .src__icon-default,
 .src--grass .src__icon-default {
-  color: white;
+  color: var(--text-on-dark-link);
 }

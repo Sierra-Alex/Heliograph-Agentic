@@ -8,7 +8,7 @@
   border: 1px solid var(--interactive-component-text-input-border-default);
   border-radius: var(--border-radius-control);
   background-color: var(--interactive-component-text-input-bg-default);
-  padding: 0 12px;
+  padding: 0 var(--inset-input-compact-right-left);
   transition:
     background-color 0.15s,
     border-color 0.15s;
@@ -19,13 +19,10 @@
   border: none;
   outline: none;
   background: transparent;
-  font-family: var(--font-family-primary), system-ui, sans-serif;
-  font-weight: var(--font-weight-regular);
-  font-size: 12px;
-  letter-spacing: 0.24px;
-  line-height: 1.68;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
   color: var(--interactive-component-text-input-fg-default);
-  caret-color: #7856ff;
+  caret-color: var(--interactive-component-text-input-border-focus);
 }
 
 .text-input__field::placeholder {
@@ -34,7 +31,7 @@
 
 .text-input__icon {
   flex-shrink: 0;
-  margin-left: 8px;
+  margin-left: var(--generic-spacing-xx-sm);
 }
 
 /* ---- Hover ---- */
@@ -47,7 +44,7 @@
 
 .text-input:focus-within {
   border-color: var(--interactive-component-text-input-border-focus);
-  box-shadow: 0px 0px 0px 4px rgba(120, 86, 255, 0.3);
+  box-shadow: var(--focus);
   overflow: clip;
 }
 
@@ -72,6 +69,10 @@
   border-color: var(--interactive-component-text-input-border-error);
 }
 
+.text-input--error .text-input__field {
+  color: var(--interactive-component-text-input-fg-error);
+}
+
 /* ---- Disabled ---- */
 
 .text-input--disabled {
@@ -87,4 +88,60 @@
 .text-input--disabled .text-input__field {
   color: var(--interactive-component-text-input-fg-disabled);
   cursor: not-allowed;
+}
+
+/* ---- On dark (Figma 04 TextInput, On Dark=True) ----
+   Shared by SearchField, PhoneInput and NumberInput, which reuse this shell. */
+
+.text-input--on-dark {
+  background-color: var(--interactive-component-text-input-on-dark-bg-default);
+  border-color: var(--interactive-component-text-input-on-dark-border-default);
+}
+
+.text-input--on-dark .text-input__field {
+  color: var(--interactive-component-text-input-on-dark-fg-default);
+}
+
+.text-input--on-dark .text-input__field::placeholder {
+  color: var(--interactive-component-text-input-on-dark-fg-placeholder);
+}
+
+.text-input--on-dark:hover {
+  background-color: var(--interactive-component-text-input-on-dark-bg-hover);
+  border-color: var(--interactive-component-text-input-on-dark-border-hover);
+}
+
+.text-input--on-dark:focus-within {
+  background-color: var(--interactive-component-text-input-on-dark-bg-focus);
+  border-color: var(--interactive-component-text-input-on-dark-border-focus);
+}
+
+.text-input--on-dark.text-input--valid,
+.text-input--on-dark.text-input--valid:hover {
+  background-color: var(--interactive-component-text-input-on-dark-bg-valid);
+  border-color: var(--interactive-component-text-input-on-dark-border-valid);
+}
+
+.text-input--on-dark.text-input--error,
+.text-input--on-dark.text-input--error:hover {
+  background-color: var(--interactive-component-text-input-on-dark-bg-error);
+  border-color: var(--interactive-component-text-input-on-dark-border-error);
+}
+
+.text-input--on-dark.text-input--error .text-input__field {
+  color: var(--interactive-component-text-input-on-dark-fg-error);
+}
+
+.text-input--on-dark.text-input--disabled,
+.text-input--on-dark.text-input--disabled:hover {
+  background-color: var(--interactive-component-text-input-on-dark-bg-disabled);
+  border-color: var(--interactive-component-text-input-on-dark-border-disabled);
+}
+
+.text-input--on-dark.text-input--disabled .text-input__field {
+  color: var(--interactive-component-text-input-on-dark-fg-disabled);
+}
+
+.text-input--on-dark.text-input--disabled .text-input__field::placeholder {
+  color: var(--interactive-component-text-input-on-dark-fg-disabled);
 }

@@ -20,11 +20,12 @@
   overflow: clip;
 }
 
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
 .mrc__image-placeholder {
   position: absolute;
   inset: 0;
-  background: var(--surface-muted);
   border-radius: inherit;
+  aspect-ratio: auto;
 }
 
 /* ---- Content ---- */

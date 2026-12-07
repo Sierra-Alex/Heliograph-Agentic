@@ -82,4 +82,65 @@
   --thin: 0.5px; /* @kind spacing */
   --standard: 1px; /* @kind spacing */
   --none: 0px; /* @kind spacing */
+  /* Added in token QA (hand-written until Style Dictionary is re-run) */
+  --elevation-form-on-light: 0 0 0 8px rgba(255, 255, 255, 0.5), 0 4px 30px 0 rgba(176, 148, 255, 0.2);
+  --elevation-form-field: 0 0 6px 0 rgba(0, 0, 0, 0.06);
+  --elevation-menu: 0 4px 6px 0 rgba(27, 11, 59, 0.1);
+  --border-radius-image: 24px;
+  --inset-navlink-icon-gap: 4px; /* @kind spacing */
+  --inset-quote-attribution-gap: 6px; /* @kind spacing */
+  --inset-input-compact-right-left: 12px; /* @kind spacing */
+  --inset-toggle-track: 2px; /* @kind spacing */
+  --inset-link-right-left: 4px; /* @kind spacing */
+  --border-radius-link: 2px; /* @kind spacing */
+  --inset-control-button-top-bottom: 8px; /* @kind spacing */
+  --inset-control-button-left: 9px; /* @kind spacing */
+  --inset-control-button-right: 11px; /* @kind spacing */
+  --inset-control-button-compact-right: 9px; /* @kind spacing */
+  --inset-control-button-caret-right-left: 6px; /* @kind spacing */
+  --inset-control-button-icon-gap: 6px; /* @kind spacing */
+  --inset-control-button-divider: 0.5px; /* @kind spacing */
+  --inset-phone-input-left: 6px; /* @kind spacing */
+  --inset-country-select-right: 8px; /* @kind spacing */
+  --inset-country-trigger-top-bottom: 2px; /* @kind spacing */
+  --inset-country-trigger-right-left: 6px; /* @kind spacing */
+  --inset-country-trigger-gap: 6px; /* @kind spacing */
+  --inset-number-input-right: 6px; /* @kind spacing */
+  --inset-number-input-gap: 8px; /* @kind spacing */
+  --inset-stepper-gap: 2px; /* @kind spacing */
+  --inset-segmented-top-bottom: 8px; /* @kind spacing */
+  --inset-segmented-right-left: 10px; /* @kind spacing */
+  --border-radius-flag: 2px; /* @kind spacing */
+  --inset-pagination-gap: 4px; /* @kind spacing */
+  --inset-menu-item-padding: 4px; /* @kind spacing */
+  --inset-menu-item-gap: 6px; /* @kind spacing */
+  --inset-stepped-progress-gap: 4px; /* @kind spacing */
+  --border-radius-accordion-item: 16px;
+  --border-radius-feature-table-row: 4px;
+  --inset-table-header-cell-right-left: 12px; /* @kind spacing */
+  --inset-table-header-cell-icon-gap: 6px; /* @kind spacing */
+  --inset-table-cell-right-left: 12px; /* @kind spacing */
+  --inset-table-row-right-left: 12px; /* @kind spacing */
+  --inset-accordion-item-padding: 16px; /* @kind spacing */
+  --inset-accordion-item-content-gap: 10px; /* @kind spacing */
+  --inset-feature-table-row-padding: 24px; /* @kind spacing */
+  --inset-feature-table-row-icon-gap: 8px; /* @kind spacing */
+  --inset-avatar-group-padding: 4px; /* @kind spacing */
+  --inset-avatar-group-overlap: 12px; /* @kind spacing */
+  --inset-avatar-group-step: 20px; /* @kind spacing */
+  --border-radius-tooltip: 4px; /* @kind spacing */
+  --border-radius-inline-banner: 4px; /* @kind spacing */
+  --border-radius-toast: 4px; /* @kind spacing */
+  --border-radius-progress: 100px; /* @kind spacing */
+  --inset-tooltip-top-bottom: 8px; /* @kind spacing */
+  --inset-tooltip-right-left: 16px; /* @kind spacing */
+  --inset-tooltip-content-gap: 10px; /* @kind spacing */
+  --inset-inline-banner-top-bottom: 12px; /* @kind spacing */
+  --inset-inline-banner-right-left: 16px; /* @kind spacing */
+  --inset-inline-banner-icon-gap: 6px; /* @kind spacing */
+  --inset-toast-padding: 8px; /* @kind spacing */
+  --inset-toast-icon-gap: 8px; /* @kind spacing */
+  --border-radius-toast-icon: 4px; /* @kind spacing */
+  --inset-stat-suffix-offset: 6px; /* @kind spacing */
+  --footer-column-gap: 37px; /* @kind spacing */
 }

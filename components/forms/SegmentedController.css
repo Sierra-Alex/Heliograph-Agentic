@@ -1,0 +1,125 @@
+/* SegmentedController — Figma 03 Control > SegmentedController.
+   Segments after the first drop their left border so neighbours share one
+   1px line. A hovered, selected or focused segment redraws its left edge
+   with a 1px shadow in its own border colour, so it reads on all four sides. */
+
+.segmented-controller {
+  display: inline-flex;
+}
+
+.segmented-controller__option {
+  position: relative;
+  margin: 0;
+  padding: var(--inset-segmented-top-bottom) var(--inset-segmented-right-left);
+  border: 1px solid var(--interactive-component-segmented-control-on-light-border-default);
+  border-radius: 0;
+  background-color: var(--interactive-component-segmented-control-on-light-bg-default);
+  color: var(--interactive-component-segmented-control-on-light-fg-default);
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
+}
+
+.segmented-controller__option + .segmented-controller__option {
+  border-left-width: 0;
+}
+
+.segmented-controller__option:first-child {
+  border-radius: var(--border-radius-control) 0 0 var(--border-radius-control);
+}
+
+.segmented-controller__option:last-child {
+  border-radius: 0 var(--border-radius-control) var(--border-radius-control) 0;
+}
+
+.segmented-controller__option:only-child {
+  border-radius: var(--border-radius-control);
+}
+
+.segmented-controller__option:hover {
+  z-index: 1;
+  border-color: var(--interactive-component-segmented-control-on-light-border-hover);
+  box-shadow: -1px 0 0 0 var(--interactive-component-segmented-control-on-light-border-hover);
+}
+
+.segmented-controller__option--selected {
+  z-index: 1;
+  background-color: var(--interactive-component-segmented-control-on-light-bg-selected);
+  border-color: var(--interactive-component-segmented-control-on-light-border-selected);
+  box-shadow: -1px 0 0 0 var(--interactive-component-segmented-control-on-light-border-selected);
+}
+
+.segmented-controller__option:focus-visible {
+  z-index: 2;
+  outline: none;
+  border-color: var(--interactive-component-segmented-control-on-light-border-focus);
+  box-shadow: -1px 0 0 0 var(--interactive-component-segmented-control-on-light-border-focus), var(--focus);
+}
+
+.segmented-controller--error .segmented-controller__option {
+  background-color: var(--interactive-component-segmented-control-on-light-bg-error);
+  border-color: var(--interactive-component-segmented-control-on-light-border-error);
+  box-shadow: none;
+}
+
+.segmented-controller__option:disabled,
+.segmented-controller__option:disabled:hover {
+  z-index: 0;
+  background-color: var(--interactive-component-segmented-control-on-light-bg-disabled);
+  border-color: var(--interactive-component-segmented-control-on-light-border-disabled);
+  color: var(--interactive-component-segmented-control-on-light-fg-disabled);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* ---- On dark ---- */
+
+.segmented-controller--on-dark .segmented-controller__option {
+  background-color: var(--interactive-component-segmented-control-on-dark-bg-default);
+  border-color: var(--interactive-component-segmented-control-on-dark-border-default);
+  color: var(--interactive-component-segmented-control-on-dark-fg-default);
+}
+
+.segmented-controller--on-dark .segmented-controller__option:hover {
+  border-color: var(--interactive-component-segmented-control-on-dark-border-hover);
+  box-shadow: -1px 0 0 0 var(--interactive-component-segmented-control-on-dark-border-hover);
+}
+
+.segmented-controller--on-dark .segmented-controller__option--selected {
+  background-color: var(--interactive-component-segmented-control-on-dark-bg-selected);
+  border-color: var(--interactive-component-segmented-control-on-dark-border-selected);
+  box-shadow: -1px 0 0 0 var(--interactive-component-segmented-control-on-dark-border-selected);
+}
+
+.segmented-controller--on-dark .segmented-controller__option:focus-visible {
+  border-color: var(--interactive-component-segmented-control-on-dark-border-focus);
+  box-shadow: -1px 0 0 0 var(--interactive-component-segmented-control-on-dark-border-focus), var(--focus);
+}
+
+.segmented-controller--on-dark.segmented-controller--error .segmented-controller__option {
+  background-color: var(--interactive-component-segmented-control-on-dark-bg-error);
+  border-color: var(--interactive-component-segmented-control-on-dark-border-error);
+  box-shadow: none;
+}
+
+.segmented-controller--on-dark .segmented-controller__option:disabled,
+.segmented-controller--on-dark .segmented-controller__option:disabled:hover {
+  background-color: var(--interactive-component-segmented-control-on-dark-bg-disabled);
+  border-color: var(--interactive-component-segmented-control-on-dark-border-disabled);
+  color: var(--interactive-component-segmented-control-on-dark-fg-disabled);
+}
+
+/* The first segment keeps its own left border, so it never needs the
+   left-edge shadow. */
+.segmented-controller .segmented-controller__option:first-child:hover,
+.segmented-controller .segmented-controller__option--selected:first-child {
+  box-shadow: none;
+}
+
+.segmented-controller .segmented-controller__option:first-child:focus-visible {
+  box-shadow: var(--focus);
+}

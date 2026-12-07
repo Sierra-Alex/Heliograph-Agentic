@@ -1,5 +1,6 @@
 import React from "react";
 import { Button } from "../core/Button.jsx";
+import { ImageRatio } from "./ImageRatio.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 const DARK=new Set(["purple","pool","mint","lava","mustard","grass"]);
 const ICONS={
@@ -41,7 +42,7 @@ function IconSvg({name}){const paths=ICONS[name]||ICONS.diamond;return <svg clas
 export function SmResourceCard({color="gray",bigImage=true,icon="diamond",includeButton=true,headline="Headline goes here",subhead="Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",primaryLabel="Click Me",secondaryLabel="Click Me",children,className}){
   const isDark=DARK.has(color);
   return (<div className={cx("src","src--"+color,bigImage?"src--big-image":"src--icon",className)}>
-    {bigImage&&<div className="src__image">{children||<div className="src__image-placeholder"/>}</div>}
+    {bigImage&&<div className="src__image">{children||<ImageRatio className="src__image-placeholder" aria-hidden="true"/>}</div>}
     <div className="src__content">
       {!bigImage&&<div className="src__icon">{children||<IconSvg name={icon}/>}</div>}
       <div className="src__lockup">

@@ -1,0 +1,138 @@
+/* ControlButton — Figma "10 ControlButton" (Heliograph-Agentic 13114:20600)
+   A 32px square-cornered control for in-product toolbars. Four layouts:
+   icon + label, icon only, and split (icon + label or label alone) with a
+   chevron segment. Each half of a split hovers and presses on its own; focus
+   rings the whole control. */
+
+.cb {
+  display: inline-flex;
+  align-items: stretch;
+  min-height: 32px;
+  border-radius: var(--border-radius-control);
+  color: var(--interactive-component-control-button-on-light-text);
+}
+
+.cb__main,
+.cb__caret {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  border: none;
+  border-radius: var(--border-radius-control);
+  background-color: var(--interactive-component-control-button-on-light-fill-default);
+  color: inherit;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.15s;
+}
+
+.cb__main {
+  gap: var(--inset-control-button-icon-gap);
+  padding: var(--inset-control-button-top-bottom) var(--inset-control-button-right)
+    var(--inset-control-button-top-bottom) var(--inset-control-button-left);
+}
+
+.cb__label {
+  font: var(--component-button-sm-button);
+  letter-spacing: var(--letter-spacing-0);
+  white-space: nowrap;
+}
+
+.cb__icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.cb__icon > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cb__icon--mask {
+  background-color: currentColor;
+  mask: var(--cb-icon) center / contain no-repeat;
+  -webkit-mask: var(--cb-icon) center / contain no-repeat;
+}
+
+/* ---- Icon only ---- */
+
+.cb--icon-only .cb__main {
+  padding: var(--inset-control-button-top-bottom) var(--inset-control-button-compact-right)
+    var(--inset-control-button-top-bottom) var(--inset-control-button-left);
+}
+
+/* ---- Split ---- */
+
+.cb--split .cb__main {
+  padding-right: var(--inset-control-button-compact-right);
+  border-radius: var(--border-radius-control) 0 0 var(--border-radius-control);
+}
+
+.cb__caret {
+  padding: var(--inset-control-button-top-bottom) var(--inset-control-button-caret-right-left);
+  border-radius: 0 var(--border-radius-control) var(--border-radius-control) 0;
+  box-shadow: inset var(--inset-control-button-divider) 0 0 0 var(--interactive-component-control-button-on-light-divider-line);
+}
+
+.cb__chevron {
+  flex-shrink: 0;
+}
+
+/* ---- States (on light) ---- */
+
+.cb__main:hover:not(:disabled),
+.cb__caret:hover:not(:disabled) {
+  background-color: var(--interactive-component-control-button-on-light-fill-hover);
+}
+
+.cb__main:active:not(:disabled),
+.cb__caret:active:not(:disabled) {
+  background-color: var(--interactive-component-control-button-on-light-fill-pressed);
+}
+
+.cb:has(:focus-visible) {
+  outline: 1px solid var(--interactive-component-control-button-on-light-border-focus);
+  box-shadow: var(--focus);
+}
+
+/* ---- On dark ---- */
+
+.cb--on-dark {
+  color: var(--interactive-component-control-button-on-dark-text);
+}
+
+.cb--on-dark .cb__main,
+.cb--on-dark .cb__caret {
+  background-color: var(--interactive-component-control-button-on-dark-fill-default);
+}
+
+.cb--on-dark .cb__caret {
+  box-shadow: inset var(--inset-control-button-divider) 0 0 0 var(--interactive-component-control-button-on-dark-divider-line);
+}
+
+.cb--on-dark .cb__main:hover:not(:disabled),
+.cb--on-dark .cb__caret:hover:not(:disabled) {
+  background-color: var(--interactive-component-control-button-on-dark-fill-hover);
+}
+
+.cb--on-dark .cb__main:active:not(:disabled),
+.cb--on-dark .cb__caret:active:not(:disabled) {
+  background-color: var(--interactive-component-control-button-on-dark-fill-pressed);
+}
+
+.cb--on-dark:has(:focus-visible) {
+  outline-color: var(--interactive-component-control-button-on-dark-border-focus);
+}
+
+/* ---- Disabled ---- */
+
+.cb--disabled {
+  opacity: calc(var(--alpha-60) / 100);
+}
+
+.cb--disabled .cb__main,
+.cb--disabled .cb__caret {
+  cursor: not-allowed;
+}

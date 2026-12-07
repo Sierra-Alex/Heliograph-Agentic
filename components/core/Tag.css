@@ -5,7 +5,7 @@
   align-items: center;
   border: var(--standard) solid currentColor;
   border-radius: var(--border-radius-tag);
-  letter-spacing: 0.02em;
+  letter-spacing: var(--letter-spacing-2);
   white-space: nowrap;
   /* Hug the label even when the tag is a flex/grid item, where the default
      align-items: stretch would otherwise blow it out to the container width.

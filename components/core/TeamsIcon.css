@@ -4,8 +4,8 @@
   flex-shrink: 0;
 }
 
-.teams-icon__side { fill: var(--colors-purple-06); }
-.teams-icon__lead { fill: var(--colors-purple-04); }
+.teams-icon__side { fill: var(--icon-teams-on-light-side); }
+.teams-icon__lead { fill: var(--icon-teams-on-light-lead); }
 
-.teams-icon--on-dark .teams-icon__side { fill: var(--colors-purple-03); }
-.teams-icon--on-dark .teams-icon__lead { fill: var(--colors-purple-05); }
+.teams-icon--on-dark .teams-icon__side { fill: var(--icon-teams-on-dark-side); }
+.teams-icon--on-dark .teams-icon__lead { fill: var(--icon-teams-on-dark-lead); }

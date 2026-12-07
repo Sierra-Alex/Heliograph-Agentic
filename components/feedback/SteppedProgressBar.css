@@ -1,0 +1,39 @@
+/* SteppedProgressBar — Figma 05 SteppedProgressBar (+ Segment).
+   40x3 pill segments, 4px apart. Active segments are solid; upcoming
+   ones are the track colour. `fill` stretches segments to the container. */
+
+.stepped-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--inset-stepped-progress-gap);
+}
+
+.stepped-progress--fill {
+  display: flex;
+  width: 100%;
+}
+
+.stepped-progress__segment {
+  width: 40px;
+  height: 3px;
+  border-radius: var(--border-radius-progress);
+  background-color: var(--interactive-component-stepped-progress-bar-on-light-fill-upcoming);
+  transition: background-color 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.stepped-progress--fill .stepped-progress__segment {
+  flex: 1 1 0;
+  width: auto;
+}
+
+.stepped-progress__segment--active {
+  background-color: var(--interactive-component-stepped-progress-bar-on-light-fill-active);
+}
+
+.stepped-progress--on-dark .stepped-progress__segment {
+  background-color: var(--interactive-component-stepped-progress-bar-on-dark-fill-upcoming);
+}
+
+.stepped-progress--on-dark .stepped-progress__segment--active {
+  background-color: var(--interactive-component-stepped-progress-bar-on-dark-fill-active);
+}

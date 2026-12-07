@@ -1,13 +1,17 @@
-/* FAQ item — Figma nodes 172:25756 (closed) / 172:25647 (open) */
+/* FAQ item / AccordionItem — Figma 172:25756, 172:25647, 13287:25073 */
 
 .faq-item {
   display: flex;
   flex-direction: column;
-  gap: var(--generic-spacing-xx-sm);
-  padding: var(--generic-spacing-x-sm);
-  border-radius: var(--border-radius-content);
-  background: var(--cards-on-light-fill-on-gray);
-  border: var(--standard) solid var(--cards-on-light-border);
+  padding: var(--inset-accordion-item-padding);
+  border-radius: var(--border-radius-accordion-item);
+  background: var(--interactive-component-accordion-item-on-light-bg-closed);
+  border: var(--standard) solid var(--interactive-component-accordion-item-on-light-border-default);
+  transition: background-color 0.15s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.15s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.faq-item--open {
+  background: var(--interactive-component-accordion-item-on-light-bg-open);
 }
 
 .faq-item__row {
@@ -18,11 +22,11 @@
   gap: var(--generic-spacing-x-sm);
   min-height: 32px;
   cursor: pointer;
+  outline: none;
 }
 
 .faq-item__question {
-  font: var(--body-b3);
-  font-weight: 500;
+  font: var(--body-b3-medium);
   letter-spacing: var(--letter-spacing-2);
   color: var(--text-on-light-headline);
 }
@@ -39,14 +43,18 @@
 
 .faq-item__body-inner {
   overflow: hidden;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   gap: var(--generic-spacing-xx-sm);
 }
 
+/* The 8px row-to-rule gap lives inside the collapsing body so a closed item is exactly 64px. */
 .faq-item__rule {
-  height: var(--thin);
-  background: var(--divider-on-light);
+  flex: none;
+  height: var(--standard);
+  margin-top: var(--generic-spacing-xx-sm);
+  background: var(--interactive-component-accordion-item-on-light-border-default);
 }
 
 .faq-item__answer {
@@ -57,19 +65,63 @@
   text-wrap: pretty;
 }
 
+/* ---- States (light) ---- */
+
+.faq-item:not(.faq-item--disabled):hover {
+  background: var(--interactive-component-accordion-item-on-light-bg-hover);
+}
+
+.faq-item:not(.faq-item--disabled):has(.faq-item__row:active) {
+  background: var(--interactive-component-accordion-item-on-light-bg-pressed);
+}
+
+.faq-item:has(.faq-item__row:focus-visible) {
+  border-color: var(--interactive-component-accordion-item-on-light-border-focus);
+  box-shadow: var(--focus);
+}
+
+.faq-item--disabled .faq-item__row {
+  cursor: default;
+}
+
+.faq-item--disabled .faq-item__row,
+.faq-item--disabled .faq-item__body {
+  opacity: calc(var(--alpha-60) / 100);
+}
+
+/* The round control stays at its standard fill; the card carries the state. */
+.faq-item__row .rpb,
+.faq-item__row .rmb {
+  pointer-events: none;
+}
+
+/* ---- On dark ---- */
+
 .faq-item--on-dark {
-  background: transparent;
-  border-color: var(--cards-on-dark-border);
+  background: var(--interactive-component-accordion-item-on-dark-bg-open);
+  border-color: var(--interactive-component-accordion-item-on-dark-border-default);
 }
 
 .faq-item--on-dark .faq-item__question {
-  color: var(--colors-absolute-white);
+  color: var(--text-on-dark-link);
 }
 
 .faq-item--on-dark .faq-item__rule {
-  background: var(--divider-on-dark);
+  background: var(--interactive-component-accordion-item-on-dark-border-default);
 }
 
 .faq-item--on-dark .faq-item__answer {
   color: var(--text-on-dark-body);
+}
+
+.faq-item--on-dark:not(.faq-item--disabled):hover {
+  background: var(--interactive-component-accordion-item-on-dark-bg-hover);
+}
+
+.faq-item--on-dark:not(.faq-item--disabled):has(.faq-item__row:active) {
+  background: var(--interactive-component-accordion-item-on-dark-bg-pressed);
+}
+
+.faq-item--on-dark:has(.faq-item__row:focus-visible) {
+  border-color: var(--interactive-component-accordion-item-on-dark-border-focus);
 }

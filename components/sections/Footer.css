@@ -103,7 +103,7 @@
 .footer__nav {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 37px;
+  gap: var(--footer-column-gap);
 }
 
 .footer__column {
@@ -120,7 +120,7 @@
 
 .footer__group-header {
   font: var(--body-b5);
-  color: var(--colors-absolute-alpha-70);
+  color: var(--text-on-dark-body);
   letter-spacing: var(--letter-spacing-2);
   padding: 0 var(--generic-spacing-xx-sm);
 }
@@ -139,13 +139,13 @@
   padding: var(--generic-spacing-xx-sm);
   border-radius: var(--border-radius-control);
   text-decoration: none;
-  color: var(--colors-absolute-white);
+  color: var(--text-on-dark-link);
   transition: opacity 0.15s;
 }
 
 .footer__link:hover {
-  background: var(--colors-absolute-alpha-10);
-  color: var(--colors-absolute-white);
+  background: var(--interactive-component-secondary-on-dark-fill-standard);
+  color: var(--text-on-dark-link);
 }
 
 .footer__link:hover .footer__link-arrow {
@@ -170,7 +170,7 @@
 }
 
 .footer__link--pill {
-  background: var(--colors-absolute-alpha-30);
+  background: var(--divider-on-dark);
   border-radius: var(--border-radius-pill);
   padding: var(--generic-spacing-xx-sm) var(--generic-spacing-x-sm);
 }
