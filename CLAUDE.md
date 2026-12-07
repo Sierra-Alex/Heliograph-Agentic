@@ -149,6 +149,8 @@ Components are organised into:
 
 ### Update checklist
 
+Before any work ships, run `QUALITY-CHECK.md` and report each line as pass, fail or n/a.
+
 When adding or modifying a component, update **all** of:
 1. `Name.jsx` — source component
 2. `Name.css` — styles
@@ -183,6 +185,7 @@ library-data.json       <- component metadata for index.html
 index.html              <- browsable library
 section.html            <- component preview viewer
 design-guidelines.md    <- living rules doc (append with "NEW-rule")
+QUALITY-CHECK.md        <- pass/fail list to run before work ships
 assets/icons/           <- SVG icons, fill="currentColor"
 assets/logos/           <- all logo variants (mark + wordmark)
 guidelines/             <- visual token/style reference cards for library
