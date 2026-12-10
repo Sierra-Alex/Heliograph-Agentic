@@ -25,9 +25,6 @@
 }
 
 .hct__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
   flex-shrink: 0;
 }
 

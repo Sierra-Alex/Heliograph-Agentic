@@ -20,7 +20,7 @@
 .faqs__title {
   margin: 0;
   font: var(--headline-h3);
-  line-height: 1.5;
+  line-height: var(--line-height-relaxed);
   color: var(--text-on-light-headline);
   text-align: center;
 }
@@ -47,7 +47,7 @@
 .faqs--bg-dark.faqs--grass { background: var(--surface-grass-dark); }
 
 .faqs--bg-dark .faqs__title {
-  color: var(--colors-absolute-white);
+  color: var(--text-on-dark-link);
 }
 
 /* ---- Responsive ---- */

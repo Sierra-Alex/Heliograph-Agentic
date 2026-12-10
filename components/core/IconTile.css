@@ -1,0 +1,39 @@
+/* IconTile — Figma 01 IconTile. 48x48 tinted square holding a 24px icon.
+   Light: 20% hue tint. Dark: opaque 03 hue tint. Icon: 09 hue in both. */
+
+.icon-tile {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--border-radius-icon);
+  overflow: hidden;
+}
+
+.icon-tile > svg,
+.icon-tile__mask {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-tile__mask {
+  display: block;
+  background-color: currentColor;
+  mask: var(--icon-tile-src) center / contain no-repeat;
+}
+
+.icon-tile--purple { background-color: var(--icon-tile-on-light-purple-bg); color: var(--icon-tile-purple-icon); }
+.icon-tile--pool { background-color: var(--icon-tile-on-light-pool-bg); color: var(--icon-tile-pool-icon); }
+.icon-tile--mint { background-color: var(--icon-tile-on-light-mint-bg); color: var(--icon-tile-mint-icon); }
+.icon-tile--lava { background-color: var(--icon-tile-on-light-lava-bg); color: var(--icon-tile-lava-icon); }
+.icon-tile--mustard { background-color: var(--icon-tile-on-light-mustard-bg); color: var(--icon-tile-mustard-icon); }
+.icon-tile--grass { background-color: var(--icon-tile-on-light-grass-bg); color: var(--icon-tile-grass-icon); }
+
+.icon-tile--on-dark.icon-tile--purple { background-color: var(--icon-tile-on-dark-purple-bg); }
+.icon-tile--on-dark.icon-tile--pool { background-color: var(--icon-tile-on-dark-pool-bg); }
+.icon-tile--on-dark.icon-tile--mint { background-color: var(--icon-tile-on-dark-mint-bg); }
+.icon-tile--on-dark.icon-tile--lava { background-color: var(--icon-tile-on-dark-lava-bg); }
+.icon-tile--on-dark.icon-tile--mustard { background-color: var(--icon-tile-on-dark-mustard-bg); }
+.icon-tile--on-dark.icon-tile--grass { background-color: var(--icon-tile-on-dark-grass-bg); }

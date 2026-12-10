@@ -1,0 +1,134 @@
+/* NewsletterSignup — Figma 09 Newsletter Signup (13445:34796).
+   CoreTypeLockups (H4) + TextInput + sm Button. Centred or split with an image. */
+
+.nls {
+  display: flex;
+  gap: var(--generic-spacing-lg);
+  padding: var(--stack-section-inner) var(--layout-grid-desktop-plus-margin);
+  overflow: clip;
+}
+
+.nls--desktop { padding: var(--stack-section-inner) var(--layout-grid-desktop-margin); }
+.nls--tablet { padding: var(--stack-section-inner) var(--layout-grid-tablet-margin); }
+.nls--phone { padding: var(--stack-section-md) var(--layout-grid-phone-margin); }
+
+/* ---- Neutral surfaces ---- */
+
+.nls--light { background: var(--surface-light); }
+.nls--default { background: var(--surface-default); }
+.nls--muted { background: var(--surface-muted); }
+
+/* ---- Dark surfaces ---- */
+
+.nls--on-dark { background: var(--surface-purple-dark); }
+.nls--on-dark.nls--purple { background: var(--surface-purple-dark); }
+.nls--on-dark.nls--pool { background: var(--surface-pool-dark); }
+.nls--on-dark.nls--mint { background: var(--surface-mint-dark); }
+.nls--on-dark.nls--lava { background: var(--surface-lava-dark); }
+.nls--on-dark.nls--mustard { background: var(--surface-mustard-dark); }
+.nls--on-dark.nls--grass { background: var(--surface-grass-dark); }
+
+/* ---- Content ---- */
+
+.nls__content {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: var(--generic-spacing-sm);
+  min-width: 0;
+}
+
+.nls--centered {
+  justify-content: center;
+}
+
+.nls--centered .nls__content {
+  flex: 0 1 640px;
+  align-items: center;
+  gap: var(--generic-spacing-md);
+}
+
+.nls__signup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--generic-spacing-xx-sm);
+  width: 100%;
+  margin: 0;
+}
+
+.nls--centered .nls__signup {
+  max-width: 440px;
+}
+
+.nls__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.nls__row {
+  display: flex;
+  align-items: center;
+  gap: var(--generic-spacing-xx-sm);
+}
+
+.nls__row > .text-input {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.nls__row > .btn {
+  flex: none;
+}
+
+.nls__legal {
+  margin: 0;
+  font: var(--body-b5);
+  letter-spacing: var(--letter-spacing-2);
+  color: var(--text-on-light-body);
+}
+
+.nls--centered .nls__legal {
+  text-align: center;
+}
+
+.nls--on-dark .nls__legal {
+  color: var(--text-on-dark-body);
+}
+
+/* ---- Split image ---- */
+
+.nls--split {
+  align-items: center;
+}
+
+.nls__media {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: var(--border-radius-content);
+  overflow: clip;
+}
+
+/* ---- Tablet / phone: split stacks ---- */
+
+.nls--split.nls--tablet,
+.nls--split.nls--phone {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.nls--phone .nls__row {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.nls--phone .nls__row > .text-input {
+  flex: none;
+}
+
+.nls--phone .nls__row > .btn {
+  align-self: flex-start;
+}

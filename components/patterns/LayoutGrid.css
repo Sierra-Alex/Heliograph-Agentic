@@ -36,5 +36,5 @@
 
 .lg--overlay .lg__col {
   min-height: 100%;
-  background: var(--colors-purple-alpha-20, rgba(120, 86, 255, 0.2));
+  background: var(--overlay-layout-grid);
 }

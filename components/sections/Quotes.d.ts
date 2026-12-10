@@ -4,10 +4,10 @@ export interface QuotesProps extends React.HTMLAttributes<HTMLElement> {
   color?: "purple" | "pool" | "mint" | "lava" | "mustard" | "grass";
   /** Page surface. @default "dark" */
   pageBackground?: "light" | "standard" | "muted" | "dark";
-  quotes?: { quote: string; name: string; role?: string }[];
+  quotes?: { quote: string; name: string; role?: string; /** Customer logo shown as this quote's selector. */ logo?: string; company?: string }[];
   /** Index shown on first render. @default 0 */
   active?: number;
-  /** Customer logos acting as the carousel's selectors. @default 3 */
+  /** Placeholder selector count when no quote has a `logo`. @default 3 */
   logoCount?: number;
   onSelect?: (index: number) => void;
   /** Video or image panel beside the quote. */

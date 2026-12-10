@@ -35,7 +35,7 @@
 }
 
 .rpb:not(.rpb--on-dark):focus-visible {
-  box-shadow: inset 0 0 0 1px var(--interactive-component-secondary-on-light-focus-border), 0 0 0 4px rgba(120, 86, 255, 0.3);
+  box-shadow: inset 0 0 0 1px var(--interactive-component-secondary-on-light-focus-border), var(--focus);
   overflow: clip;
 }
 
@@ -51,7 +51,7 @@
 }
 
 .rpb.rpb--on-dark:focus-visible {
-  box-shadow: inset 0 0 0 1px var(--interactive-component-tertiary-on-dark-border-focus), 0 0 0 4px rgba(120, 86, 255, 0.3);
+  box-shadow: inset 0 0 0 1px var(--interactive-component-tertiary-on-dark-border-focus), var(--focus);
   overflow: clip;
 }
 
@@ -60,4 +60,14 @@
 .rpb:disabled {
   opacity: calc(var(--alpha-60) / 100);
   cursor: not-allowed;
+}
+
+/* ---- Pressed (Figma: secondary fill-pressed) ---- */
+
+.rpb:not(.rpb--on-dark):active:not(:disabled) {
+  background-color: var(--interactive-component-secondary-on-light-fill-pressed);
+}
+
+.rpb.rpb--on-dark:active:not(:disabled) {
+  background-color: var(--interactive-component-secondary-on-dark-fill-pressed);
 }

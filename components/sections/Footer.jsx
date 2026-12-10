@@ -1,5 +1,6 @@
 import React from "react";
 import { CoreTypeLockups } from "../patterns/CoreTypeLockups.jsx";
+import { FooterLink } from "../navigation/FooterLink.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 const FOOTER_NAV=[
 [{header:"PLATFORM",links:[{text:"Product Analytics"},{text:"Web Analytics"},{text:"Mobile Analytics"},{text:"Experiments"},{text:"Metric Trends"},{text:"Session Replay"},{text:"Security & Privacy"},{text:"Pricing",pill:true}]},
@@ -13,13 +14,12 @@ const FOOTER_NAV=[
 [{header:"TEMPLATES",links:[{text:"About Us"},{text:"Company KPIs"},{text:"Feature Launch"},{text:"Lifecycle Cohort Analysis"},{text:"Ecommerce"},{text:"Marketing KPIs"},{text:"Web Analytics"},{text:"AI Company KPIs"}]},
  {header:"COMPARE US",links:[{text:"Amplitude"},{text:"Heap"},{text:"Pendo"},{text:"Google Analytics"},{text:"Fullstory"},{text:"Adobe Analytics"},{text:"Statsig"}]}]];
 const LEGAL_LINKS=["Privacy Program","Legal","Security","Your Privacy Rights"];
-function FooterArrow(){return(<svg className="footer__link-arrow" width="5.103" height="7.777" viewBox="0 0 5.103 7.777" fill="none" aria-hidden="true"><path d="M5.10275 3.89767L0.922637 7.77651L0 6.87271L2.52313 4.61319L3.39722 3.88867L2.52313 3.16333L0 0.922636L0.922637 0L5.10275 3.89767Z" fill="currentColor"/></svg>);}
 function FooterLinkItem({text,pill}){
-  const a=(<a href="#" className={cx("footer__link",pill&&"footer__link--pill")}><span className="footer__link-text">{text}</span><FooterArrow/></a>);
-  return pill?<div className="footer__link-pill-wrap">{a}</div>:a;
+  return <FooterLink variant={pill?"button":"default"}>{text}</FooterLink>;
 }
 export function Footer({color="purple",includeCta=true,fullNav=true,desktopSize="desktop-plus",ctaHeadline="Headline goes here",ctaSubhead="Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",logoSrc="assets/logos/main-logo-absolute-white.svg",className}){
   return (<div className={cx("footer","footer--"+color,"footer--"+desktopSize,!fullNav&&"footer--compact",className)}>
+    <div className="footer__fluted" aria-hidden="true"/>
     {includeCta&&<div className="footer__cta">
       <CoreTypeLockups heading="H2" alignment="center" button tag={false} includeSecondary desktopSize={desktopSize} headline={ctaHeadline} subhead={ctaSubhead}/>
     </div>}

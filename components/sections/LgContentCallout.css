@@ -40,8 +40,15 @@
   aspect-ratio: 3 / 4;
   overflow: hidden;
   border-radius: var(--border-radius-sm-outer);
-  background:
-    repeating-conic-gradient(var(--surface-muted) 0% 25%, var(--surface-light) 0% 50%) 0 0 / 16px 16px;
+  position: relative;
+}
+
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
+.lrc__placeholder {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: inherit;
 }
 
 .lrc__image > img {

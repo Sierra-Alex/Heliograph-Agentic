@@ -17,7 +17,7 @@
   align-self: stretch;
   min-height: 480px;
   padding: var(--generic-spacing-lg);
-  border-radius: 32px;
+  border-radius: var(--border-radius-image);
   overflow: hidden;
   background: var(--surface-muted);
 }
@@ -28,12 +28,12 @@
 .hero-img--gradient.hero-img--lava .hero-img__inner { background: var(--container-fill-gradient-product-card-lava); }
 .hero-img--gradient.hero-img--mustard .hero-img__inner { background: var(--container-fill-gradient-product-card-mustard); }
 
-.hero-img--image.hero-img--purple .hero-img__inner { background: var(--surface-purple-light, var(--colors-purple-02)); }
-.hero-img--image.hero-img--pool .hero-img__inner { background: var(--colors-pool-02); }
-.hero-img--image.hero-img--mint .hero-img__inner { background: var(--colors-mint-02); }
-.hero-img--image.hero-img--lava .hero-img__inner { background: var(--colors-lava-02); }
-.hero-img--image.hero-img--mustard .hero-img__inner { background: var(--colors-mustard-02); }
-.hero-img--image.hero-img--grass .hero-img__inner { background: var(--colors-grass-02); }
+.hero-img--image.hero-img--purple .hero-img__inner { background: var(--surface-purple-light); }
+.hero-img--image.hero-img--pool .hero-img__inner { background: var(--surface-pool-light); }
+.hero-img--image.hero-img--mint .hero-img__inner { background: var(--surface-mint-light); }
+.hero-img--image.hero-img--lava .hero-img__inner { background: var(--surface-lava-light); }
+.hero-img--image.hero-img--mustard .hero-img__inner { background: var(--surface-mustard-light); }
+.hero-img--image.hero-img--grass .hero-img__inner { background: var(--surface-grass-light); }
 
 .hero-img__inner > img {
   display: block;

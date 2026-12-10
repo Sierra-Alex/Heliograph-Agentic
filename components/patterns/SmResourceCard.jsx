@@ -1,5 +1,6 @@
 import React from "react";
-import { Button } from "../core/Button.jsx";
+import { CoreTypeLockups } from "./CoreTypeLockups.jsx";
+import { ImageRatio } from "./ImageRatio.jsx";
 const cx=(...a)=>a.filter(Boolean).join(" ");
 const DARK=new Set(["purple","pool","mint","lava","mustard","grass"]);
 const ICONS={
@@ -41,19 +42,10 @@ function IconSvg({name}){const paths=ICONS[name]||ICONS.diamond;return <svg clas
 export function SmResourceCard({color="gray",bigImage=true,icon="diamond",includeButton=true,headline="Headline goes here",subhead="Bacon ipsum dolor amet flank brisket prosciutto, pork swine ham strip steak boudin bacon.",primaryLabel="Click Me",secondaryLabel="Click Me",children,className}){
   const isDark=DARK.has(color);
   return (<div className={cx("src","src--"+color,bigImage?"src--big-image":"src--icon",className)}>
-    {bigImage&&<div className="src__image">{children||<div className="src__image-placeholder"/>}</div>}
+    {bigImage&&<div className="src__image">{children||<ImageRatio className="src__image-placeholder" aria-hidden="true"/>}</div>}
     <div className="src__content">
       {!bigImage&&<div className="src__icon">{children||<IconSvg name={icon}/>}</div>}
-      <div className="src__lockup">
-        <div className="src__text">
-          <h6 className={cx("src__headline",isDark&&"src__headline--"+color)}>{headline}</h6>
-          <p className={cx("src__subhead",isDark&&"src__subhead--dark")}>{subhead}</p>
-        </div>
-        {includeButton&&<div className="src__actions">
-          <Button variant="primary" size="sm" onDark={isDark}>{primaryLabel}</Button>
-          <Button variant="secondary" size="sm" onDark={isDark}>{secondaryLabel}</Button>
-        </div>}
-      </div>
+      <CoreTypeLockups className="src__lockup" heading="H6" alignment="left" hue={isDark?color:"purple"} onDark={isDark} headline={headline} subhead={subhead} button={includeButton} primaryLabel={primaryLabel} secondaryLabel={secondaryLabel}/>
     </div>
   </div>);
 }

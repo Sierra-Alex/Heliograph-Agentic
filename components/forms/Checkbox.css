@@ -41,7 +41,7 @@
 
 .checkbox__input:focus-visible + .checkbox__box {
   border-color: var(--interactive-component-checkbox-border-focus);
-  box-shadow: 0px 0px 0px 4px rgba(120, 86, 255, 0.3);
+  box-shadow: var(--focus);
   overflow: clip;
 }
 

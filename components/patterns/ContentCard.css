@@ -37,7 +37,6 @@
 .cc__headline {
   margin: 0;
   font: var(--headline-h5);
-  line-height: 1.4;
   color: var(--text-on-light-headline);
   text-wrap: pretty;
 }

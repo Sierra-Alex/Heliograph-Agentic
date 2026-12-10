@@ -8,6 +8,7 @@ export interface FullTopNavProps {
   links?: { label: string; dropdown?: boolean }[];
   /** Path to the Mixpanel wordmark. @default "assets/logo.svg" — pass a path relative to YOUR page */
   logoSrc?: string;
+  /** @deprecated Ignored. Links render with the NavLink core component, which draws its own caret. */
   caretSrc?: string;
   burgerSrc?: string;
   onNavigate?: (label: string) => void;

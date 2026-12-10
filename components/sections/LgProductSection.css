@@ -51,6 +51,15 @@
   aspect-ratio: 2 / 1;
   border-radius: var(--border-radius-content);
   overflow: hidden;
+  position: relative;
+}
+
+/* Empty state comes from the ImageRatio pattern (imr--empty). */
+.lps__placeholder {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: inherit;
 }
 
 .lps__panel--purple { background: var(--container-fill-gradient-product-card-purple); }

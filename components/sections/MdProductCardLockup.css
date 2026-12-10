@@ -122,7 +122,7 @@
   flex: none;
 }
 
-.mpcl--phone .pc__headline {
+.mpcl--phone .pc__lockup .ctl__headline {
   font: var(--headline-h5);
   letter-spacing: var(--letter-spacing-0);
 }

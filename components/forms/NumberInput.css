@@ -1,0 +1,114 @@
+/* NumberInput = TextInput shell (.text-input) + a two-button stepper.
+   Figma 03 Control > NumberInput and StepButton (24x24). */
+
+.number-input {
+  gap: var(--inset-number-input-gap);
+  padding: 0 var(--inset-number-input-right) 0 var(--inset-input-compact-right-left);
+}
+
+.number-input .text-input__icon {
+  margin-left: 0;
+}
+
+/* Shell focus ring only when the number field itself has focus. */
+.number-input:not(.text-input--error):not(.text-input--valid):focus-within:not(:has(.text-input__field:focus)) {
+  border-color: var(--interactive-component-text-input-border-default);
+  box-shadow: none;
+}
+
+.number-input.text-input--on-dark:not(.text-input--error):not(.text-input--valid):focus-within:not(:has(.text-input__field:focus)) {
+  border-color: var(--interactive-component-text-input-on-dark-border-default);
+}
+
+/* Hide native spinners: the stepper replaces them. */
+.number-input__field {
+  appearance: textfield;
+  min-width: 0;
+}
+
+.number-input__field::-webkit-inner-spin-button,
+.number-input__field::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.number-input__stepper {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--inset-stepper-gap);
+}
+
+.number-input__divider {
+  width: 1px;
+  height: 20px;
+  background-color: var(--interactive-component-text-input-border-default);
+}
+
+.text-input--on-dark .number-input__divider {
+  background-color: var(--interactive-component-text-input-on-dark-border-default);
+}
+
+/* ---- StepButton ---- */
+
+.step-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  border-radius: var(--border-radius-control);
+  background-color: transparent;
+  color: var(--interactive-component-step-button-on-light-icon-default);
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.step-button:hover {
+  background-color: var(--interactive-component-step-button-on-light-bg-hover);
+}
+
+.step-button:active {
+  background-color: var(--interactive-component-step-button-on-light-bg-pressed);
+}
+
+.step-button:focus-visible {
+  outline: none;
+  background-color: var(--interactive-component-step-button-on-light-bg-focus);
+  color: var(--interactive-component-step-button-on-light-icon-focus);
+  box-shadow: inset 0 0 0 1px var(--interactive-component-step-button-on-light-border-focus), var(--focus);
+}
+
+.step-button:disabled {
+  background-color: transparent;
+  opacity: calc(var(--alpha-40) / 100);
+  cursor: not-allowed;
+}
+
+/* On dark */
+
+.text-input--on-dark .step-button {
+  color: var(--interactive-component-step-button-on-dark-icon-default);
+}
+
+.text-input--on-dark .step-button:hover {
+  background-color: var(--interactive-component-step-button-on-dark-bg-hover);
+}
+
+.text-input--on-dark .step-button:active {
+  background-color: var(--interactive-component-step-button-on-dark-bg-pressed);
+}
+
+.text-input--on-dark .step-button:focus-visible {
+  background-color: transparent;
+  color: var(--interactive-component-step-button-on-dark-icon-focus);
+  box-shadow: inset 0 0 0 1px var(--interactive-component-step-button-on-dark-border-focus), var(--focus);
+}
+
+.text-input--on-dark .step-button:disabled {
+  background-color: transparent;
+  color: var(--interactive-component-step-button-on-dark-icon-disabled);
+  opacity: 1;
+}

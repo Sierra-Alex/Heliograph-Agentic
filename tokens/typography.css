@@ -57,4 +57,5 @@
   --component-tag-sm-tag: 400 12px/0.75 garnett; /* @kind font */
   --component-form-label: 500 16px/1.6 garnett; /* @kind font */
   --component-form-placeholder: 400 16px/1.6 garnett; /* @kind font */
+  --line-height-relaxed: 1.5; /* @kind font */
 }

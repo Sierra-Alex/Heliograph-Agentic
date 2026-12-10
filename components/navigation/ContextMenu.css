@@ -1,0 +1,17 @@
+/* ContextMenu — Figma 04 ContextMenu. Same panel as DropdownMenu
+   (.menu-panel in DropdownMenu.css) with its own token family; rows
+   usually carry a 16px leading icon. */
+
+.context-menu {
+  border-color: var(--interactive-component-context-menu-on-light-border-default);
+  background-color: var(--interactive-component-context-menu-on-light-bg-surface);
+}
+
+.context-menu .menu-item {
+  color: var(--interactive-component-context-menu-on-light-fg-default);
+}
+
+.context-menu .menu-item__icon,
+.context-menu .menu-item__chevron {
+  color: var(--interactive-component-context-menu-on-light-fill-icon);
+}

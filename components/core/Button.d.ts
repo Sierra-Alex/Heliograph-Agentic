@@ -8,5 +8,7 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
   size?: "lg" | "sm";
   /** Invert for placement on a dark surface. @default false */
   onDark?: boolean;
+  /** Replace the label with a 16px spinner, keep the button width, and block clicks. Primary and secondary only. @default false */
+  loading?: boolean;
 }
 export function Button(props: ButtonProps): JSX.Element;

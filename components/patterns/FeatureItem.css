@@ -1,0 +1,27 @@
+/* FeatureItem — Figma "Feature / …" rows in 10 FeatureGrid and FeatureRows.
+   IconTile + CoreTypeLockups (H6, no buttons). Transparent: the section sets the surface. */
+
+.fitem {
+  display: flex;
+  gap: var(--generic-spacing-x-sm);
+  min-width: 0;
+}
+
+.fitem--stacked {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.fitem--inline {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.fitem__icon {
+  flex: none;
+}
+
+.fitem__lockup {
+  flex: 1 1 0;
+  min-width: 0;
+}

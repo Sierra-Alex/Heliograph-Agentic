@@ -1,0 +1,96 @@
+{
+  "title": "Session Replay for Product Teams",
+  "description": "Watch real user sessions next to the metrics they move, inside Mixpanel.",
+  "hue": "purple",
+  "sections": [
+    {
+      "component": "LimitedTopNav",
+      "props": {
+        "desktopSize": "primary",
+        "primaryLabel": "Book a Demo"
+      }
+    },
+    {
+      "component": "SmHero",
+      "props": {
+        "includeNav": false,
+        "tagText": "Session Replay",
+        "headline": "See the session behind every metric",
+        "subhead": "Click any point on a chart to watch the real user journeys that produced it."
+      },
+      "media": {
+        "spot": "session-replay"
+      }
+    },
+    {
+      "component": "StatLockup",
+      "props": {
+        "pageBackground": "muted",
+        "numberOfStats": 3,
+        "stats": [
+          {
+            "value": "40",
+            "suffix": "%",
+            "description": "Faster time to root cause"
+          },
+          {
+            "value": "3",
+            "suffix": "x",
+            "description": "More experiments shipped per quarter"
+          },
+          {
+            "value": "9",
+            "suffix": "K+",
+            "description": "Teams already using Mixpanel"
+          }
+        ]
+      }
+    },
+    {
+      "component": "ZLayout",
+      "props": {
+        "imagePosition": "right",
+        "tagText": "Analytics",
+        "headline": "Start from the number, not the recording",
+        "subhead": "Every chart links straight to the sessions behind it, so you never scrub through hours of footage."
+      },
+      "media": {
+        "spot": "analytics"
+      }
+    },
+    {
+      "component": "ZLayout",
+      "props": {
+        "imagePosition": "left",
+        "tagText": "Experiments",
+        "headline": "Watch how each variant really behaves",
+        "subhead": "Filter replays by experiment group to see why one variant converts and the other stalls."
+      },
+      "media": {
+        "spot": "experiments"
+      }
+    },
+    {
+      "component": "FAQs",
+      "props": {
+        "items": [
+          {
+            "question": "Does Session Replay work on mobile apps?",
+            "answer": "Yes. Replay supports web, iOS and Android SDKs."
+          },
+          {
+            "question": "How is user privacy protected?",
+            "answer": "Text inputs are masked by default and you control which elements are recorded."
+          }
+        ]
+      }
+    },
+    {
+      "component": "Footer",
+      "props": {
+        "ctaHeadline": "See your product through your users' eyes",
+        "ctaSubhead": "Book a 30-minute walkthrough with a Mixpanel product specialist."
+      }
+    }
+  ]
+}

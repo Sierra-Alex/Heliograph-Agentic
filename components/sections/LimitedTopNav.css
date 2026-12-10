@@ -6,7 +6,7 @@
   justify-content: space-between;
   height: 64px;
   padding: var(--generic-spacing-x-sm) var(--layout-grid-desktop-plus-margin);
-  background: var(--colors-absolute-alpha-80);
+  background: var(--surface-light-translucent);
   backdrop-filter: blur(var(--blur-18));
   -webkit-backdrop-filter: blur(var(--blur-18));
   border-bottom: var(--thin) solid var(--divider-on-light);
@@ -57,12 +57,6 @@
 }
 
 /* ---- Button group ---- */
-
-.ltn__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--generic-spacing-xx-sm);
-}
 
 /* ---- Responsive ---- */
 

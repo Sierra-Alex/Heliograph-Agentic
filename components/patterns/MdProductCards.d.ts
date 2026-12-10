@@ -14,6 +14,9 @@ export interface MdProductCardsProps {
   subhead?: string;
   primaryLabel?: string;
   secondaryLabel?: string;
+  /** Product screenshot shown on the gradient well. */
+  image?: string;
+  imageAlt?: string;
   className?: string;
 }
 export function MdProductCards(props: MdProductCardsProps): JSX.Element;

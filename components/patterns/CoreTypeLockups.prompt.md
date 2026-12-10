@@ -15,3 +15,7 @@ Pass `onDark` and `hue` together. The hue drives the tag color and the on-dark h
 <CoreTypeLockup heading="H3" hue="pool" tag tagText="Warehouse" onDark
   headline="Your warehouse, your truth" subhead="Sync tables from Snowflake." />
 ```
+
+## Composition
+
+Nests Tag for the eyebrow and ButtonLockup for the button row. Headline and subhead render only when set. Restyle through those components, not by re-creating their markup.

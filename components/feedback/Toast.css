@@ -1,0 +1,93 @@
+/* Toast — Figma 03 Toast. 24px tinted icon tile, B4-medium headline,
+   B4 subhead, optional close. Hues match InlineBanner. */
+
+.toast {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--inset-toast-icon-gap);
+  width: 100%;
+  padding: var(--inset-toast-padding);
+  border: var(--standard) solid;
+  border-radius: var(--border-radius-toast);
+}
+
+.toast__icon-row {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 1lh;
+  font: var(--body-b4);
+}
+
+.toast__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--border-radius-toast-icon);
+}
+
+.toast__text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.toast__headline {
+  margin: 0;
+  font: var(--body-b4-medium);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+.toast__body {
+  font: var(--body-b4);
+  letter-spacing: var(--letter-spacing-2);
+}
+
+.toast__body > p {
+  margin: 0;
+}
+
+.toast__close {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: none;
+  border-radius: var(--border-radius-link);
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.toast__close:active {
+  opacity: calc(var(--alpha-80) / 100);
+}
+
+.toast__close:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.toast--information { background-color: var(--interactive-component-toast-on-light-information-fill); border-color: var(--interactive-component-toast-on-light-information-border); color: var(--interactive-component-toast-on-light-information-text); }
+.toast--success { background-color: var(--interactive-component-toast-on-light-success-fill); border-color: var(--interactive-component-toast-on-light-success-border); color: var(--interactive-component-toast-on-light-success-text); }
+.toast--warning { background-color: var(--interactive-component-toast-on-light-warning-fill); border-color: var(--interactive-component-toast-on-light-warning-border); color: var(--interactive-component-toast-on-light-warning-text); }
+.toast--error { background-color: var(--interactive-component-toast-on-light-error-fill); border-color: var(--interactive-component-toast-on-light-error-border); color: var(--interactive-component-toast-on-light-error-text); }
+.toast--information .toast__icon { background-color: var(--interactive-component-toast-on-light-information-surface); }
+.toast--success .toast__icon { background-color: var(--interactive-component-toast-on-light-success-surface); }
+.toast--warning .toast__icon { background-color: var(--interactive-component-toast-on-light-warning-surface); }
+.toast--error .toast__icon { background-color: var(--interactive-component-toast-on-light-error-surface); }
+
+.toast--on-dark.toast--information { background-color: var(--interactive-component-toast-on-dark-information-fill); border-color: var(--interactive-component-toast-on-dark-information-border); color: var(--interactive-component-toast-on-dark-information-text); }
+.toast--on-dark.toast--success { background-color: var(--interactive-component-toast-on-dark-success-fill); border-color: var(--interactive-component-toast-on-dark-success-border); color: var(--interactive-component-toast-on-dark-success-text); }
+.toast--on-dark.toast--warning { background-color: var(--interactive-component-toast-on-dark-warning-fill); border-color: var(--interactive-component-toast-on-dark-warning-border); color: var(--interactive-component-toast-on-dark-warning-text); }
+.toast--on-dark.toast--error { background-color: var(--interactive-component-toast-on-dark-error-fill); border-color: var(--interactive-component-toast-on-dark-error-border); color: var(--interactive-component-toast-on-dark-error-text); }
+.toast--on-dark.toast--information .toast__icon { background-color: var(--interactive-component-toast-on-dark-information-surface); }
+.toast--on-dark.toast--success .toast__icon { background-color: var(--interactive-component-toast-on-dark-success-surface); }
+.toast--on-dark.toast--warning .toast__icon { background-color: var(--interactive-component-toast-on-dark-warning-surface); }
+.toast--on-dark.toast--error .toast__icon { background-color: var(--interactive-component-toast-on-dark-error-surface); }

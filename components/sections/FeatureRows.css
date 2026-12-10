@@ -1,0 +1,74 @@
+/* FeatureRows — Figma Section (13361:26141). H3 lockup with buttons beside a
+   divided list of inline FeatureItems. Stacks from tablet down. */
+
+.frows {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--stack-section-inner);
+  padding: var(--stack-section-lg) var(--layout-grid-desktop-plus-margin);
+  overflow: clip;
+}
+
+.frows--desktop { padding: var(--stack-section-lg) var(--layout-grid-desktop-margin); }
+.frows--tablet {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--generic-spacing-lg);
+  padding: var(--stack-section-lg) var(--layout-grid-tablet-margin);
+}
+.frows--phone {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--generic-spacing-lg);
+  padding: var(--stack-section-md) var(--layout-grid-phone-margin);
+}
+
+/* ---- Neutral surfaces ---- */
+
+.frows--light { background: var(--surface-light); }
+.frows--default { background: var(--surface-default); }
+.frows--muted { background: var(--surface-muted); }
+
+/* ---- Dark surfaces ---- */
+
+.frows--on-dark { background: var(--surface-purple-dark); }
+.frows--on-dark.frows--purple { background: var(--surface-purple-dark); }
+.frows--on-dark.frows--pool { background: var(--surface-pool-dark); }
+.frows--on-dark.frows--mint { background: var(--surface-mint-dark); }
+.frows--on-dark.frows--lava { background: var(--surface-lava-dark); }
+.frows--on-dark.frows--mustard { background: var(--surface-mustard-dark); }
+.frows--on-dark.frows--grass { background: var(--surface-grass-dark); }
+
+/* ---- Columns ---- */
+
+.frows__intro,
+.frows__list {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.frows__list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.frows__row {
+  padding: var(--generic-spacing-sm) 0;
+  border-top: var(--standard) solid var(--divider-on-light);
+}
+
+.frows__row:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.frows__row:last-child {
+  padding-bottom: 0;
+}
+
+.frows--on-dark .frows__row {
+  border-top-color: var(--divider-on-dark);
+}

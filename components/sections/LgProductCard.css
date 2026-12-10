@@ -102,6 +102,14 @@
   position: relative;
 }
 
+/* Empty state: the ImageRatio pattern's placeholder fills the whole well. */
+.lpc__placeholder {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+  border-radius: inherit;
+}
+
 .lpc--purple .lpc__image { background: var(--container-fill-gradient-product-card-purple); }
 .lpc--pool .lpc__image { background: var(--container-fill-gradient-product-card-pool); }
 .lpc--mint .lpc__image { background: var(--container-fill-gradient-product-card-mint); }
